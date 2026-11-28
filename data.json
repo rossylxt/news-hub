@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-11-28T10:00:20.958736+00:00",
+  "generated_at": "2026-11-28T18:00:10.621147+00:00",
   "news": [
+    {
+      "id": "ai_cn-49140238bee6",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "source_url": "https://www.qbitai.com/2026/11/513577.html",
+      "publish_time": "2026-11-28T14:38:56+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8fcd4c89e2e4",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "summary": "这两天转投Gemini的有福了！",
+      "source_url": "https://www.qbitai.com/2026/11/513555.html",
+      "publish_time": "2026-11-28T14:29:15+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-437b7ac8fee5",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "source_url": "https://www.qbitai.com/2026/11/513535.html",
+      "publish_time": "2026-11-28T14:12:50+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-7ab0c32bc920",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "summary": "这还只是热身",
+      "source_url": "https://www.qbitai.com/2026/11/513507.html",
+      "publish_time": "2026-11-28T12:53:02+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-ca94cda2c768",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "summary": "六种检查全通过",
+      "source_url": "https://www.qbitai.com/2026/11/513484.html",
+      "publish_time": "2026-11-28T12:42:37+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-9bf8ea8d0125",
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "summary": "为了证明黎曼猜想，他已经准备了十几年",
+      "source_url": "https://www.qbitai.com/2026/11/513463.html",
+      "publish_time": "2026-11-28T12:25:48+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-072dff35f67a",
       "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
@@ -883,78 +955,6 @@
       "summary": "美国AI音乐平台Suno宣布推出视觉创作工具Visuals",
       "source_url": "https://www.qbitai.com/2026/11/511722.html",
       "publish_time": "2026-11-20T12:18:01+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-5f84b3f8f611",
-      "title": "给万卡国产芯装个“超级外挂”！清华团队要造最强国产Token工厂",
-      "summary": "联合华为昇腾，五年冲刺十万卡",
-      "source_url": "https://www.qbitai.com/2026/11/511679.html",
-      "publish_time": "2026-11-20T08:59:15+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-52367669c8af",
-      "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-      "summary": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
-      "source_url": "https://www.qbitai.com/2026/11/511610.html",
-      "publish_time": "2026-11-20T08:04:58+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-31033da2486c",
-      "title": "新浪新闻·2026探索大会在京举行 虚实交融共探智能时代共生新图景",
-      "summary": "11月19日，由微博与新浪新闻联合主办的“新浪新闻·2026探索大会”在北京举办。",
-      "source_url": "https://www.qbitai.com/2026/11/511603.html",
-      "publish_time": "2026-11-20T06:16:06+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-9afec8418174",
-      "title": "双系统决策+双层自进化，Agnes让Agent效率最高提速14倍，成本骤降至1/27！",
-      "summary": "已开源Agnes Harness",
-      "source_url": "https://www.qbitai.com/2026/11/511582.html",
-      "publish_time": "2026-11-20T05:24:11+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-9e6501576988",
-      "title": "具身机器人进入真机时代，华为云CloudRobo开始组队发力了",
-      "summary": "一批卡可以轮流服务多家公司，一次适配也能让更多团队受益。算力不必家家从头买，工程上的坑也不用家家重新踩。",
-      "source_url": "https://www.qbitai.com/2026/11/511426.html",
-      "publish_time": "2026-11-20T01:07:38+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-26fe97944430",
-      "title": "影视飓风、Manus、影石、OPPO……极客公园创新大会 2027 嘉宾阵容更新！",
-      "summary": "「Revaluation 价值，另有答案」",
-      "source_url": "https://www.qbitai.com/2026/11/511258.html",
-      "publish_time": "2026-11-19T08:43:10+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -7274,106 +7274,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-a9d117d28589",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "皇家贝蒂斯",
-      "away_team": "巴列卡诺",
-      "match_time": "2026-11-28T13:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-c6933e58bb33",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "美因茨05",
-      "away_team": "柏林联合",
-      "match_time": "2026-11-28T14:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-0f797f87e079",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "汉堡",
-      "away_team": "拜仁慕尼黑",
-      "match_time": "2026-11-28T14:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-c8369e79788c",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "曼联",
-      "away_team": "布伦特福德",
-      "match_time": "2026-11-28T15:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-dd74ad71baeb",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "马拉加",
-      "away_team": "毕尔巴鄂竞技",
-      "match_time": "2026-11-28T15:15:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-4f3144a9a575",
-      "sport": "football",
-      "competition": "法甲",
-      "home_team": "昂热",
-      "away_team": "朗斯",
-      "match_time": "2026-11-28T16:15:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-bdca3d9da5f7",
-      "sport": "football",
-      "competition": "意甲",
-      "home_team": "都灵",
-      "away_team": "拉齐奥",
-      "match_time": "2026-11-28T17:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-d1b6cfbadd56",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "伊普斯维奇",
-      "away_team": "阿斯顿维拉",
-      "match_time": "2026-11-28T17:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-2f429535adda",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "埃尔切",
-      "away_team": "马德里竞技",
-      "match_time": "2026-11-28T17:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-987dd6f96c8d",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "斯图加特",
-      "away_team": "法兰克福",
-      "match_time": "2026-11-28T17:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-fb-29016e3a2121",
       "sport": "football",
       "competition": "意甲",
@@ -7400,6 +7300,146 @@
       "home_team": "皇家马德里",
       "away_team": "阿拉维斯",
       "match_time": "2026-11-28T20:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-c10d8d29176d",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "孟菲斯灰熊",
+      "away_team": "洛杉矶湖人",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718209",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-7c958d64ec07",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "圣安东尼奥马刺",
+      "away_team": "波士顿凯尔特人",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718210",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-4421a6f8353f",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "犹他爵士",
+      "away_team": "菲尼克斯太阳",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718211",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-cc3365b0940b",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "克利夫兰骑士",
+      "away_team": "迈阿密热火",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718212",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-9311d9a9b608",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "底特律活塞",
+      "away_team": "奥兰多魔术",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718213",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-fecf1e9346ed",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "纽约尼克斯",
+      "away_team": "亚特兰大老鹰",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718214",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-81a9f637dd8e",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "多伦多猛龙",
+      "away_team": "丹佛掘金",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718215",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-6a9bd87e6aa4",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "波特兰开拓者",
+      "away_team": "新奥尔良鹈鹕",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718216",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-658db817f4e7",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "金州勇士",
+      "away_team": "洛杉矶快船",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718217",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-df2f32376b43",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "萨克拉门托国王",
+      "away_team": "明尼苏达森林狼",
+      "match_time": "2026-11-29T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718218",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-61b7c1f66be0",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "乌迪内斯",
+      "away_team": "佛罗伦萨",
+      "match_time": "2026-11-29T11:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-3ddbacd06c41",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "埃弗顿",
+      "away_team": "利物浦",
+      "match_time": "2026-11-29T12:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-0ca301a3c0b5",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "瓦伦西亚",
+      "away_team": "奥萨苏纳",
+      "match_time": "2026-11-29T13:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-7a02f116b4b5",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "萨索洛",
+      "away_team": "那不勒斯",
+      "match_time": "2026-11-29T14:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     }
