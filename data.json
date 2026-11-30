@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-11-29T23:52:31.099149+00:00",
+  "generated_at": "2026-11-30T06:58:54.918952+00:00",
   "news": [
+    {
+      "id": "ai_cn-1366a5356df5",
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "summary": "无须传统仿真器或真机，练好后直接部署",
+      "source_url": "https://www.qbitai.com/2026/11/513865.html",
+      "publish_time": "2026-11-30T06:34:16+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-090548ae0923",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+      "source_url": "https://www.qbitai.com/2026/11/513838.html",
+      "publish_time": "2026-11-30T06:06:27+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-e51cf7995785",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "summary": "AI在数学领域开无双了……",
+      "source_url": "https://www.qbitai.com/2026/11/513824.html",
+      "publish_time": "2026-11-30T03:49:14+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5a89934dbbb4",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+      "source_url": "https://www.qbitai.com/2026/11/513820.html",
+      "publish_time": "2026-11-30T03:41:09+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8fbb74bce43a",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "summary": "原生货运物理AI",
+      "source_url": "https://www.qbitai.com/2026/11/513789.html",
+      "publish_time": "2026-11-30T00:41:41+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-acc0a84e9f07",
       "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
@@ -902,63 +962,27 @@
       ]
     },
     {
-      "id": "ai_cn-d02b7cbcded3",
-      "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-      "summary": "用葡萄糖发电控制血糖。",
-      "source_url": "https://www.qbitai.com/2026/11/511904.html",
-      "publish_time": "2026-11-22T06:21:47+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-944f2102adf2",
+      "title": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+      "summary": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。",
+      "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "publish_time": "2026-11-29T21:54:57+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-84f91d04025f",
-      "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/11/511870.html",
-      "publish_time": "2026-11-22T06:03:54+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-865ce5501845",
+      "title": "无论您如何使用人工智能，都不要用它来偷偷录下您的约会对象",
+      "summary": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。",
+      "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "publish_time": "2026-11-29T21:29:31+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-8776fb9d6f2e",
-      "title": "AI给乐队现场搓MV，这是黑客松还是音乐节啊",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/11/511855.html",
-      "publish_time": "2026-11-21T14:14:09+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-3a892b39abf3",
-      "title": "中国计算，走出新的登峰之路",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/11/511849.html",
-      "publish_time": "2026-11-21T14:09:59+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-907cbc4a5404",
-      "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/11/511841.html",
-      "publish_time": "2026-11-21T11:40:11+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
@@ -1891,30 +1915,6 @@
       "summary": "谷歌的Gemini更新将延长聊天记录的保留时间，该更新将在未来几周内在全球范围内推出。",
       "source_url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
       "publish_time": "2026-11-17T18:48:23+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-c2083d7c9f56",
-      "title": "随着决策模型的使用激增，定制化是否将成为下一个前沿领域？",
-      "summary": "Sqwish Labs在决策模型方面有了新的突破：使用您自己的数据来训练模型，以最大限度地发挥其功能。",
-      "source_url": "https://techcrunch.com/2026/11/17/as-decision-model-use-skyrockets-is-customization-is-the-next-frontier/",
-      "publish_time": "2026-11-17T18:10:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-9ae58745782c",
-      "title": "Pedestal AI筹集470万美元，用于供应链的代理化",
-      "summary": "该公司使用智能体AI来使供应链更快、更可靠。",
-      "source_url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-      "publish_time": "2026-11-17T18:04:16+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,246 @@
       ]
     },
     {
+      "id": "jp_football_euro-98129275501c",
+      "title": "上田绮世再次来到德奎普……参加费耶诺德的告别仪式（10张）",
+      "summary": "11月29日，前锋上田绮世参加了在荷甲联赛第14轮对阵阿贾克斯的比赛前举行的费耶诺德告别仪式。上田在费耶诺德效力了大约3个赛季，直到今年夏天。在2025-26赛季，他还荣膺荷甲联赛的最佳射手。●海外球员指南●法国法甲联赛2026-27赛季专…",
+      "source_url": "https://web.gekisaka.jp/photonews/world/detail/?464317-464317-pn",
+      "publish_time": "2026-11-30T04:25:51+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "上田綺世が再びデ・カイプに... フェイエノールトのお別れセレモニーに参加(10枚)",
+      "_raw_summary": "FW上田綺世は29日、エールディヴィジ第14節アヤックス戦前に行われたフェイエノールトのお別れセレモニーに参加した。上田は今夏までの約3シーズンの間フェイエノールトでプレー。2025-26シーズンにはエールディビジ得点王にも輝いた。●海外組ガイド●フランス・リーグアン2026-27特集●オランダ・エールディビジ2026-27特集▶お笑いコンビ「ヤーレンズ」がサッカーをしゃべり倒すポッド"
+    },
+    {
+      "id": "jp_football_euro-bf9c6343e38c",
+      "title": "里昂vs摩纳哥比赛记录",
+      "summary": "【法国甲级联赛第12轮】（格鲁帕玛体育场）里昂 1-3（上半场 1-1）摩纳哥[里昂]中村敬斗（第 15 分钟）[摩纳哥]马蒂斯·阿布林（第 23 分钟）、班德尔松（第 71 分钟）、福拉林·巴洛贡（第 90 分钟+10）[里昂]欧内斯特·…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464290-464290-fl",
+      "publish_time": "2026-11-30T04:12:03+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "リヨンvsモナコ 試合記録",
+      "_raw_summary": "【フランス・リーグアン第12節】(グルパマ スタジアム)リヨン 1-3(前半1-1)モナコ[リ]中村敬斗(15分)[モ]マティス・アブリン(23分)、バンデルソン(71分)、フォラリン・バログン(90分+10)[リ]アーネスト・ヌアマ(64分)、K. Boudache(87分)[モ]バンデルソン(34分)、エリック・ダイアー(58分)├リヨン中村敬斗が"
+    },
+    {
+      "id": "jp_football_euro-fd82bffe1902",
+      "title": "U-17日本队队长是鹿岛的后卫元砂晏翔仁·乌登巴（8张照片）",
+      "summary": "日本U-17国家队于20日进行了U-17世界杯首场对阵哥伦比亚的比赛的前一天训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463528-463528-pn",
+      "publish_time": "2026-11-30T00:31:18+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-be41c50ab656",
+      "title": "休假归来活力满满的U-17日本队（36张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464307-464307-pn",
+      "publish_time": "2026-11-30T00:26:34+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-edf8c9ca73a6",
+      "title": "休整期结束后，U-17日本队开始训练！！ 备战U-17世界杯32强对阵韩国的比赛（28张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464306-464306-pn",
+      "publish_time": "2026-11-30T00:00:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-9d780519ea6d",
+      "title": "U-17日本队向着淘汰赛进发！！ 神户U-18中场里见汰福、柏U-18中场五十岚陵、川崎F U-18中场木村风斗（12张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464304-464304-pn",
+      "publish_time": "2026-11-29T23:41:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-51bd1677423d",
+      "title": "U-17日本队向着淘汰赛进发！！ FC东京U-18的中场球员中岛璃久和后卫球员桥本凜来（8张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464303-464303-pn",
+      "publish_time": "2026-11-29T23:40:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-335109fb9333",
+      "title": "U-17日本队向着淘汰赛进发！！ 名古屋U-18的后卫竹内悠三和后卫鲛岛充辉（8张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464301-464301-pn",
+      "publish_time": "2026-11-29T23:39:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-d69c3d5a89b8",
+      "title": "U-17日本队向着淘汰赛进发！！ 大阪钢巴青年队的中场球员冈本新大和中场球员藤本祥辉（8张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464299-464299-pn",
+      "publish_time": "2026-11-29T23:38:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-469f794f314b",
+      "title": "U-17日本队开始备战淘汰赛！！ 从高中体育联合会走向世界的尚志高中中场星宗介、大成高中守门员高桥恒辉、帝京长冈高中守门员木田莲人（12 张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464298-464298-pn",
+      "publish_time": "2026-11-29T23:37:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-493aebcc11ac",
+      "title": "U-17日本队为晋级淘汰赛而奋力拼搏！！ 在J1联赛中签下职业合同的浦和中场和田武士、大阪樱花后卫埃泽莫奎·奇梅泽·海、鹿岛后卫元砂晏翔仁·乌登巴（12张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464297-464297-pn",
+      "publish_time": "2026-11-29T23:36:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-db7b5dc29464",
+      "title": "U-17日本队向着淘汰赛进发！！ 小组赛第3轮进球组合，横滨FC的斋藤翔和藤枝的中场北原槙（8张）",
+      "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464296-464296-pn",
+      "publish_time": "2026-11-29T23:35:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-8b0be47ad86d",
+      "title": "前锋斋藤翔（横滨FC）势头正盛，即将出战韩国，“射门很重要。”他还向卡塔尔媒体透露了力荐“国王卡兹”的原因。",
+      "summary": "在小组赛最后一轮中，继首场比赛的1粒进球之后又攻入2球，士气高涨地迎来了淘汰赛。U-17日本队的前锋斋藤翔（横滨FC）在感受到对阵洪都拉斯的比赛中“多次射门的结果”的同时，也打算在32强赛对阵韩国的比赛中积极争取进球。 在必须取胜且要争取大…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464295-464295-fl",
+      "publish_time": "2026-11-29T22:52:59+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-5a2eec76030e",
+      "title": "中村敬斗先拔头筹，南野拓实上演绝杀！ 两名日本球员均首发出场，并在“同时被换下”，这场对决最终由摩纳哥获胜",
+      "summary": "[11月29日 法甲联赛第12轮 里昂 1-3 摩纳哥] 法甲联赛于29日进行了第12轮的比赛，中场球员南野拓实所在的摩纳哥队以3-1的比分击败了中场球员中村敬斗所在的里昂队。上半场第 15 分钟，中村在加盟后打入了联赛首球，里昂率先得分，…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464294-464294-fl",
+      "publish_time": "2026-11-29T22:25:49+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "中村敬斗が先制ゴールも、南野拓実が逆転弾を演出! 揃って先発で“同時交代”の日本人対決はモナコに軍配",
+      "_raw_summary": "[11.29 リーグアン第12節 リヨン 1-3 モナコ] リーグアンは29日、第12節を行い、MF南野拓実所属のモナコがMF中村敬斗所属のリヨンを3-1で破った。前半15分に中村が加入後リーグ戦初ゴールを記録し、リヨンが先制したが、そこからモナコが猛反撃。後半26分に南野のクロスから決勝点が決まった。 リーグ・アンで実現した日本代表対決。先にインパクトを残したのは左サイドハーフで先発し"
+    },
+    {
+      "id": "jp_football_euro-3141bf003c70",
+      "title": "与U-17世界杯小组赛总排名第二的强敌韩国队的一场比赛……誓言报去年一箭之仇的门将大下幸诚（鹿岛青年队）表示：“不能在同一对手身上输两次。”",
+      "summary": "在与本届赛事得分能力排名并列第二的对手的对决中，他将成为最后的屏障。U-17日本队门将大下幸诚（鹿岛青年队）准备在U-17世界杯淘汰赛首轮的日韩大战中报去年落败的一箭之仇。 大下在小组赛的所有比赛中都守门，3场比赛失3球。在首场对阵哥伦比亚…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464293-464293-fl",
+      "publish_time": "2026-11-29T22:15:41+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-ea4763fdb711",
+      "title": "久保建英时隔3场比赛再次首发，喜多壱也本赛季首次进入替补席……皇家社会不敌塞维利亚，官方赛事三连败",
+      "summary": "[11月29日 西甲联赛第14轮 皇家社会 2-4 塞维利亚] 西甲联赛于29日在各地举行了第14轮的比赛，中场球员久保建英所在的皇家社会以2-4不敌塞维利亚。久保时隔 3 场正式比赛再次首发，但由于射门感觉不佳，在下半场第 27 分钟被换…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464292-464292-fl",
+      "publish_time": "2026-11-29T22:00:31+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "久保建英が3試合ぶり先発、喜多壱也は今季初ベンチ入りも…ソシエダはセビージャに敗れて公式戦3連敗",
+      "_raw_summary": "[11.29 ラ・リーガ第14節 ソシエダ 2-4 セビージャ] ラ・リーガは29日、第14節を各地で行い、MF久保建英所属のソシエダがセビージャに2-4で敗れた。久保は公式戦3試合ぶりに先発出場したが、シュートのフィーリングが合わないまま後半27分に途中交代。なお、Bチーム所属のU-21日本代表DF喜多壱也も今季ベンチ入りしたが、出番はなかった。 試合は前半2分、早くもスコアが動いた。"
+    },
+    {
+      "id": "jp_football_euro-95075f9df4e2",
+      "title": "皇家社会vs塞维利亚首发阵容公布",
+      "summary": "[11.29 西甲第14轮]（阿诺埃塔球场）※29:00开球[皇家社会]首发阵容：门将 1 阿莱克斯·雷米罗；后卫 2 琼·阿兰布鲁、6 琼·马丁、17 塞尔希奥·戈麦斯、19 马马杜·萨尔；中场 4 琼·戈罗查特吉、11 贡萨洛·格德斯、…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464279-464279-fl",
+      "publish_time": "2026-11-29T21:07:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "ソシエダvsセビージャ スタメン発表",
+      "_raw_summary": "[11.29 ラ・リーガ第14節](アノエタ)※29:00開始[ソシエダ]先発GK 1 アレックス・レミロDF 2 ジョン・アランブルDF 6 ジョン・マルティンDF 17 セルヒオ・ゴメスDF 19 ママドゥ・サールMF 4 ジョン・ゴロチャテギMF 11 ゴンサロ・ゲデスMF 14 久保建英MF 18 カルロス・ソレールMF 24 ルカ・ス"
+    },
+    {
+      "id": "jp_football_euro-a6a6d1bd90bb",
+      "title": "里昂的中村敬斗在本赛季的联赛中打入了首粒进球！ 在与南野的日本球员对决中，上演精彩的内切射门",
+      "summary": "[11月29日 法甲联赛第12轮 里昂-摩纳哥] 里昂的中场球员中村敬斗于29日作为左边前卫首发出场，参加了法甲联赛第12轮对阵摩纳哥的比赛，并在上半场打入了本赛季联赛的首粒进球，帮助球队取得领先。 当时是上半场第 15 分钟，比分仍为 0…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464283-464283-fl",
+      "publish_time": "2026-11-29T20:31:30+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "リヨン中村敬斗が今季リーグ戦初ゴール! 南野との日本人対決で鮮やかカットイン弾",
+      "_raw_summary": "[11.29 リーグアン第12節 リヨン-モナコ] リヨン所属のMF中村敬斗が29日、リーグアン第12節モナコ戦に左サイドハーフで先発出場し、前半に今季のリーグ戦初ゴール目となる先制点を決めた。 0-0で迎えた前半15分だった。リヨンはテンポの良いパスワークで左のスペースを崩すと、MFアブネル・ビニシウスの縦パスに中村が反応。鋭いドリブルで右に持ち運び、ペナルティエリア右まで切れ込むと、"
+    },
+    {
+      "id": "jp_football_euro-5519b0aeb526",
+      "title": "U-17日本队为日韩大战备战！！ 前一天休息，短暂放松，在轻松愉快的氛围中进行训练",
+      "summary": "U-17日本队在休整后于29日开始备战U-17世界杯淘汰赛首轮对阵韩国的比赛。 日本队在小组赛中遭遇两连败，但在小组赛最后一轮以 7-0 大胜洪都拉斯，跻身各小组第三名中成绩最好的 8 支球队之列，晋级淘汰赛。尽管总体排名第 31 位，但仍…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464276-464276-fl",
+      "publish_time": "2026-11-29T17:35:20+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
       "id": "jp_football_euro-eb2217357597",
       "title": "镰田大地首发出任前腰的垫底球队水晶宫，在与升班马的连续对阵中失利，陷入6连败的泥潭……以联赛最快速度达到30个失球",
       "summary": "[11月29日 英超联赛第12轮 水晶宫 2-3 赫尔城] 英超联赛于29日进行了第12轮的比赛，中场球员镰田大地和后卫球员富安健洋效力的水晶宫以2-3不敌中场球员守田英正效力的赫尔城。继上一轮对阵考文垂的比赛（●2-3）之后，球队在与升班…",
@@ -3648,241 +3888,99 @@
       ]
     },
     {
-      "id": "jp_football_euro-943fdba2f795",
-      "title": "里尔vs拜仁比赛记录",
-      "summary": "【欧洲冠军联赛小组赛第5轮】（皮埃尔·莫鲁瓦体育场）里尔 2-1（上半场0-1）拜仁[里]上田绮世（第62分钟）、乌龙球（第65分钟）[拜]达约·乌帕梅卡诺（第15分钟）[里]D. 安切洛蒂（第59分钟）【拜仁】孔拉德·莱默（第53分钟）观…",
-      "source_url": "https://web.gekisaka.jp/news/ucl/detail/?463978-463978-fl",
-      "publish_time": "2026-11-26T03:26:07+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-6fa9ae89e9ea",
+      "title": "尤文🙅‍♂️ 索洛斯，雅沙里留队，佩里西奇-罗马，瓦诺利的命运：早间新闻 ☀️",
+      "summary": "意甲联赛第13轮将于今晚结束，在这一轮比赛中，除尤文图斯外，豪门球队基本都保持了原有排名。拉齐奥、罗马、国际米兰和科莫均获胜，而米兰……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/juve-rloth-jashari-stays-perisic-063900418.html",
+      "publish_time": "2026-11-30T06:39:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "リールvsバイエルン 試合記録",
-      "_raw_summary": "【欧州CLリーグフェーズ第5節】(スタッド ピエール=モロワ)リール 2-1(前半0-1)バイエルン[リ]上田綺世(62分)、オウンゴール(65分)[バ]ダヨ・ウパメカノ(15分)[リ]D. Ancelotti(59分)[バ]コンラッド・ライマー(53分)観衆:46,074人└日本代表FW上田綺世がバイエルン相手に同点ゴール! リールは逆転で今季CL初白星<出"
-    },
-    {
-      "id": "jp_football_euro-6bdf7e4bd433",
-      "title": "主场已超过一年未尝胜绩……旗手怜央效力的伯恩利创下英格兰足球史上主场24场不胜的最差纪录",
-      "summary": "中场球员旗手怜央所在的伯恩利创下了一项耻辱性的纪录。 在25日举行的英格兰足球乙级联赛第17轮比赛中，伯恩利队在主场迎战中场球员岩田智辉所在的伯明翰队。上半场第 7 分钟被对方先入一球，下半场第 7 分钟又因乌龙球失球，最终以 0-2 落败…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464015-464015-fl",
-      "publish_time": "2026-11-26T03:04:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "本拠地で1年以上勝利なし…旗手怜央所属のバーンリーがホーム24戦未勝利のイングランド史上ワースト記録",
-      "_raw_summary": "MF旗手怜央が所属するバーンリーが不名誉な記録を作ってしまった。 バーンリーは25日に行われたイングランド2部リーグ第17節で、MF岩田智輝が所属するバーミンガムとホームで対戦。前半7分に先制を許すと、後半7分にはオウンゴールで失点し、0-2で敗れた。旗手は先発して後半18分までプレー。岩田はフル出場した。 英『スカイスポーツ』などによると、この敗戦でバーンリーはホームでのリーグ戦が2"
-    },
-    {
-      "id": "jp_football_euro-7bda0b51050c",
-      "title": "“还没有达到100%的状态” 上田绮世为击败拜仁做出贡献，里尔主教练盛赞其得分能力",
-      "summary": "里尔主教练达维德·安切洛蒂盛赞了日本国家队前锋上田绮世的得分能力。俱乐部官方网站发布了赛后评论。 在 11 月 25 日举行的欧洲冠军联赛（欧冠）联赛阶段第 5 轮比赛中，里尔以 2-1 的比分逆转击败了拜仁。在下半场第2分钟，当球队落后1…",
-      "source_url": "https://web.gekisaka.jp/news/ucl/detail/?463989-463989-fl",
-      "publish_time": "2026-11-26T01:55:55+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "「まだ100%の状態ではない」バイエルン撃破に貢献した上田綺世、リール指揮官が決定力を絶賛",
-      "_raw_summary": "リールのダビデ・アンチェロッティ監督が、日本代表FW上田綺世の決定力を絶賛した。クラブ公式サイトが試合後のコメントを伝えている。 リールは25日に行われたUEFAチャンピオンズリーグ(欧州CL)のリーグフェーズ第5節で、バイエルンに2-1で逆転勝利した。1点を追う後半2分に上田がゴールネットを揺らしたが、VARの介入によって取り消しに。しかし同17分に改めて右足で同点ゴールを決め、同2"
-    },
-    {
-      "id": "jp_football_euro-91337e4ffe10",
-      "title": "“接触非常轻微”“判罚略显严苛”面对“幽灵进球”仍不气馁，为击败拜仁做出贡献的上田绮世受到法国媒体的高度评价",
-      "summary": "法国媒体盛赞里尔队日本国脚前锋上田绮世的出色表现。 在 11 月 25 日举行的欧洲冠军联赛（欧冠）联赛阶段第 5 轮比赛中，里尔以 2-1 的比分逆转击败了拜仁。上田在伤愈复出后首次首发，于下半场第17分钟打入扳平比分的进球，为球队取得本…",
-      "source_url": "https://web.gekisaka.jp/news/ucl/detail/?463990-463990-fl",
-      "publish_time": "2026-11-26T01:29:25+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "「接触はごくわずか」「やや厳しい判定」幻弾にもめげずバイエルン撃破に貢献した上田綺世に仏メディアが高評価",
-      "_raw_summary": "リールの日本代表FW上田綺世の活躍をフランスメディアが称えている。 リールは25日に行われたUEFAチャンピオンズリーグ(欧州CL)のリーグフェーズ第5節で、バイエルンに2-1で逆転勝利。負傷からの復帰後初先発となった上田は、後半17分に同点ゴールを決め、今大会初勝利に大きく貢献した。 上田は後半2分にもゴールネットを揺らしていた。FKからDFダヨ・ウパメカノが頭でボールを戻そうとした"
-    },
-    {
-      "id": "jp_football_euro-e59b5afb6285",
-      "title": "中场和田武士（浦和）呼吁球队拿出勇气，谈到小组出线：“只能全力以赴，然后等待结果。”",
-      "summary": "“要做的事情很明确，所以没有什么好想的。只能全力以赴，然后等待结果。”U-17日本队副队长、中场和田武士（浦和）谈到了对必须取胜的洪都拉斯之战的决心。 日本队需要3分才能以小组第3名的身份晋级。在存在着开场阶段就失球这一明显的问题的情况下，…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463975-463975-fl",
-      "publish_time": "2026-11-26T00:06:07+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-7177b3b136c1",
-      "title": "用手和脚传球，充满活力！！ U-17日本队为小组赛最后一轮进行训练（30张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463987-463987-pn",
-      "publish_time": "2026-11-25T23:20:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-368ae0db09d9",
+      "title": "在布瓦迪在阿森纳的表现之后，曼城找到了中场一直欠缺的东西",
+      "summary": "进入最近的国际比赛日，曼城的中场确实存在一个需要填补的空缺。曼城的对手正乐于从中路突入空当……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/manchester-city-found-exactly-midfield-062000517.html",
+      "publish_time": "2026-11-30T06:20:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-462eed845adb",
-      "title": "日本U-17国家队踏上决定命运的第三场比赛……对阵塞尔维亚的替补阵容（25张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463986-463986-pn",
-      "publish_time": "2026-11-25T23:15:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-559e62fc63d5",
+      "title": "对阵阿森纳的比赛中，已经有迹象表明曼城将走出最近的低谷。",
+      "summary": "在昨天于酋长球场与阿森纳以 2-2 战平之后，曼城目前已在英超联赛中五场不胜。恩佐·马雷斯卡的球队仍在磨合中……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/signs-were-against-arsenal-manchester-060500067.html",
+      "publish_time": "2026-11-30T06:05:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-db510a0bd60c",
-      "title": "日本U-17国家队踏上决定命运的第三场比赛……对阵塞尔维亚的替补出场阵容（25张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463985-463985-pn",
-      "publish_time": "2026-11-25T23:15:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-425f51ed288e",
+      "title": "弱队威尔士力争击败“强队”挪威",
+      "summary": "威尔士前锋马雷德·格里菲斯（Mared Griffiths）认为，他们能够在世界杯附加赛中爆冷击败“强队”挪威，首回合比赛将于周二在加的夫进行。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/underdogs-wales-aim-down-top-052004678.html",
+      "publish_time": "2026-11-30T05:20:04+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-f90cc94bf4cb",
-      "title": "U-17日本队踏上决定命运的第三场比赛……对阵塞尔维亚的首发阵容：影锋与前锋（15张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463984-463984-pn",
-      "publish_time": "2026-11-25T23:10:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-2a087977dfc0",
+      "title": "🚨 官方消息：2026年秋季联赛半决赛对阵确定",
+      "summary": "经过一周紧张的四分之一决赛，2026年秋季联赛半决赛对阵情况已确定。托卢卡队战胜阿特拉斯队，蒙特雷队战胜美洲队，奇瓦斯队战胜帕丘卡队，最近克鲁斯·阿苏尔队战胜……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/official-apertura-2026-semi-finals-051400501.html",
+      "publish_time": "2026-11-30T05:14:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-e2c5f70a6e32",
-      "title": "U-17日本队踏上决定命运的第三场比赛……对阵塞尔维亚的首发阵容：中前卫和边翼卫（20张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463983-463983-pn",
-      "publish_time": "2026-11-25T23:10:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-d025b8f4821b",
+      "title": "利物浦在与埃弗顿的德比战中错失良机，以平局收场，留下遗憾。",
+      "summary": "埃弗顿 1-1 利物浦：在多米尼克·索博斯洛伊早早破门后，杰里米·弗里蓬的失误凸显了右后卫对罗纳德·阿劳霍的依赖，后者因本周发烧而无法首发。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
+      "publish_time": "2026-11-30T03:17:41+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-6c59382c18fb",
-      "title": "U-17日本队踏上决定命运的第三场比赛……对阵塞尔维亚的首发阵容：中后卫和守门员（20张）",
-      "summary": "U-17日本队于25日进行了备战U-17世界杯第三场比赛的训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?463982-463982-pn",
-      "publish_time": "2026-11-25T23:10:00+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-9ffbbde2d341",
+      "title": "聚焦G-7争夺战和G-8希望；查看最新的巴甲积分榜",
+      "summary": "2026年巴甲联赛现在只剩下一轮了。本周日（29日），冠军球队登场亮相，内马尔在下午的比赛中发挥了关键作用。随后是三场紧张激烈的比赛……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/g-7-race-focus-hopes-003300359.html",
+      "publish_time": "2026-11-30T00:33:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-5c1b899faa2c",
-      "title": "日本国家队前锋上田绮世攻入扳平拜仁的进球！ 里尔逆转取胜，迎来本赛季欧冠首胜",
-      "summary": "[11月25日 欧洲冠军联赛第5轮 里尔 2-1 拜仁] 欧洲冠军联赛（欧冠）联赛阶段第5轮于25日举行，主场迎战拜仁（德国）的里尔（法国）以2-1的比分上演逆转好戏。重返首发阵容的日本国家队前锋上田绮世在下半场第17分钟打入扳平进球，并在…",
-      "source_url": "https://web.gekisaka.jp/news/ucl/detail/?463977-463977-fl",
-      "publish_time": "2026-11-25T22:35:11+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-b5699c523ac9",
+      "title": "曼联考虑在 1 月份引进托特纳姆热刺前锋理查利森",
+      "summary": "曼联可能在1月份转会期签下埃弗顿前锋理查利森。本赛季，曼联的防守表现是英超联赛中第二差的，在12场比赛中丢了惊人的27个球……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/manchester-united-considering-january-move-000000105.html",
+      "publish_time": "2026-11-30T00:00:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "日本代表FW上田綺世がバイエルン相手に同点ゴール! リールは逆転で今季CL初白星",
-      "_raw_summary": "[11.25 欧州CL第5節 リール 2-1 バイエルン] UEFAチャンピオンズリーグ(欧州CL)リーグフェーズ第5節が25日に開催され、ホームにバイエルン(ドイツ)を迎えたリール(フランス)は2-1の逆転勝利を収めた。スタメン復帰の日本代表FW上田綺世は後半17分に同点ゴールを決め、同32分に途中交代。バイエルンの同代表DF伊藤洋輝も先発起用され、後半31分までプレーした。 先制した"
-    },
-    {
-      "id": "jp_football_euro-664f9051c0af",
-      "title": "在U-17世界杯上实现相遇的中场里见汰福（神户U-18）：“最终还需要个人发挥作用”，以激活存在问题的模式化进攻",
-      "summary": "面对出乎意料的两连败，球队仍要向前看，力争小组出线。前锋线上唯一连续两场首发出场的中场球员里见汰福（神户U-18）在展望与洪都拉斯的比赛时充满信心地表示：“只能相信我们会在下一场比赛中获胜，并以小组第三名的成绩晋级。” 里见在首场比赛中作为…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463981-463981-fl",
-      "publish_time": "2026-11-25T22:10:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-268fd34f497e",
-      "title": "在球队遭遇两连败的困境下给予支持……高三早出生的门将高桥恒辉（大成）：“只踢3场比赛就结束太可惜了。”",
-      "summary": "在遭遇两连败、即将迎来小组赛最后一轮之际，U-17日本队门将高桥恒辉（大成高中/东京V内定）作为球队中年龄较大的球员，准备激励身处困境的球队。 到目前为止，日本队是由门将大下幸诚（鹿岛青年队）把守球门，高桥则在替补席上观看了两场比赛。球队作…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463976-463976-fl",
-      "publish_time": "2026-11-25T22:09:36+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-9a44cb44ea56",
-      "title": "通过苦练的人盯人防守封锁韩国的U-15日本国家队后卫丸冈仁（大阪樱花U-15），其哥哥是升入大阪钢巴一线队的后卫，“我想踢大阪德比”",
-      "summary": "U-15日本队后卫丸冈仁（大阪樱花U-15）在与U-15韩国队进行的中韩交流赛中，从下半场开始以右后卫的身份出场。他与实力强劲的对方边锋一对一对抗，为球队创造了扭转比赛局面的节奏。 与他对位的是前锋刘时润，从上半场中段开始，他不断上演犀利的…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463972-463972-fl",
-      "publish_time": "2026-11-25T21:35:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-4f8667c53898",
-      "title": "U-15日本国家队前锋木屋飒斗（札幌U-15）受到队友进球的鼓舞，“我也想进球！”在首次入选国家队的首场比赛中攻入首球！",
-      "summary": "在首次以年龄组国家队身份迎来的首场国际比赛——日韩交流赛中，U-15日本国家队的前锋木屋飒斗（札幌U-15）突然取得了进球。 在U-15日本队对阵韩国队的比赛中，木屋从下半场开始上场，在下半场第28分钟，他接到了中场球员野口壱斗（索雷索熊本…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463970-463970-fl",
-      "publish_time": "2026-11-25T21:30:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-b51accc7dbcb",
-      "title": "为了增强进攻的魄力，后卫埃泽莫奎·奇梅泽海（大阪樱花）表示：“我能展现出多少自己的优点。”",
-      "summary": "以进攻的心态迎接一场显然必须取胜的比赛。日本U-17国家队后卫埃泽莫奎·奇梅泽·海（大阪樱花）在展望与洪都拉斯的比赛时表示：“我们要向前推进，但不要急躁，要稳扎稳打地争取胜利。” 埃泽莫奎将出现在三后卫的左路，他的身体素质和推进力都是他的利…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463973-463973-fl",
-      "publish_time": "2026-11-25T21:08:55+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-f51cf43133d8",
-      "title": "从久攻不下而告负的比赛到必须取胜的比赛，再到可能需要进多个球的最后一战……中场北原槙（藤枝）：“注重单箭头前锋和双影子前锋之间的关系”",
-      "summary": "带着王牌的责任感去争取胜利。U-17日本队的中场北原槙（藤枝）充满干劲地表示：“如果就这么结束的话，会感觉非常意犹未尽。”他决心拿下决定命运的小组赛最后一场比赛，从而晋级淘汰赛。 身披 10 号球衣的北原在首场比赛中贡献了 1 次助攻，在第…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463962-463962-fl",
-      "publish_time": "2026-11-25T15:57:30+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-77d4c9d5c6af",
-      "title": "U-17日本队以21人全员阵容重新开始小组赛最后一场比赛……在遭遇两连败的困境下，球员们还召开了内部会议，“大家的态度没有改变”。",
-      "summary": "U-17日本队在U-17世界杯L组遭遇两连败后的第二天，即25日进行了训练。据称，上午还召开了球员内部会议，在为小组赛最后一场比赛（将是检验球队真正实力的比赛）统一目标的同时，重新出发。 日本队在首场对阵哥伦比亚的比赛中以 1-2 落败，第…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463961-463961-fl",
-      "publish_time": "2026-11-25T14:23:56+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
@@ -4750,97 +4848,97 @@
       ]
     },
     {
-      "id": "football_intl-ae28ee7bd3e5",
-      "title": "德克兰·赖斯 injury news, latest update: Mikel Arteta gives update on Arsenal star out vs Manchester City",
-      "summary": "德克兰·赖斯 misses Arsenal vs Manchester City with an injury, and Mikel Arteta has given more details.",
-      "source_url": "https://sports.yahoo.com/soccer/articles/declan-rice-injury-news-latest-154037779.html",
-      "publish_time": "2026-11-29T15:40:37+00:00",
-      "category": "football_intl",
+      "id": "nba-1cd3909ea41a",
+      "title": "前圣约翰大学篮球明星 Zuby Ejiofor 在麦迪逊广场花园的返校赛中表现出色",
+      "summary": "埃吉奥福在回到母校的第一场比赛中表现得像他自己，在老鹰队大胜尼克斯队的比赛中，他凭借出色的身体素质影响了比赛。",
+      "source_url": "https://sports.yahoo.com/mens-college-basketball/articles/former-st-john-basketball-star-060608348.html",
+      "publish_time": "2026-11-30T06:06:08+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-ba18f4f5d219",
-      "title": "埃弗顿对利物浦的比赛会在电视上直播吗？英超默西塞德德比的直播频道及观看方式",
-      "summary": "利物浦周三晚在比利时参加了欧冠客场比赛，因此默西塞德德比将在周日较早的时间进行。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/everton-v-liverpool-tv-channel-060000779.html",
-      "publish_time": "2026-11-29T06:00:00+00:00",
-      "category": "football_intl",
+      "id": "nba-e5d84c1e6b47",
+      "title": "OG 阿努诺比在尼克斯队伤愈复出后的表现令人失望",
+      "summary": "尼克斯队被老鹰队痛宰，尼克斯队防守悍将上场32分钟，拿下10分。",
+      "source_url": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
+      "publish_time": "2026-11-30T05:44:04+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-9597c3ceb86e",
-      "title": "卡迪夫是如何改变斯旺西德比战的走向的",
-      "summary": "卡迪夫城曾是南威尔士德比中表现不佳的弱队，但他们正在改变与对手斯旺西城的对阵格局。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/cardiff-changing-swansea-derby-narrative-100756780.html",
-      "publish_time": "2026-11-29T05:52:27+00:00",
-      "category": "football_intl",
+      "id": "nba-f1885199d4d6",
+      "title": "MSG球迷向祖比·埃吉奥福回报喜爱，这位前圣约翰大学明星球员在老鹰队中崭露头角",
+      "summary": "有一段时间，这感觉不像是一场客场比赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
+      "publish_time": "2026-11-30T05:23:11+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-763621ecc1c3",
-      "title": "曼城对阵阿森纳：恩佐·马雷斯卡将如何排兵布阵，迎接这场严峻的考验？",
-      "summary": "对于一支在各项赛事中过去七场比赛仅赢下一场的球队来说，曼城今天将面临本赛季 arguably 最严峻的考验。恩佐·马雷斯卡的球队将在酋长球场迎战阿森纳……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/manchester-city-vs-arsenal-enzo-040100705.html",
-      "publish_time": "2026-11-29T04:01:00+00:00",
-      "category": "football_intl",
+      "id": "nba-7cef37bcc3ba",
+      "title": "湖人球员警告辱骂卢卡·东契奇的对方球迷",
+      "summary": "田纳西州孟菲斯——周日，湖人队在第四节中段被灰熊队以88比88追平比分，痛失23分的领先优势。场内球迷……",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-players-offer-warning-opposing-044104088.html",
+      "publish_time": "2026-11-30T04:41:04+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-16e0ccee7590",
-      "title": "😳 博塔弗戈再次失利，巴伊亚晋级解放者杯，球队困境加深",
-      "summary": "巴甲第 37 轮比赛于本周六（28 日）继续进行，博塔弗戈与巴伊亚上演了一场关键对决。蒂特的“光荣之队”上场时希望能够缓解保级压力。塞尼的“三色军团”……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/botafogo-lose-again-see-bahia-020000631.html",
-      "publish_time": "2026-11-29T02:00:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-48d430934b6d",
-      "title": "👀科洛科洛在纪念体育场与拉塞雷纳战平，结束本赛季主场征程",
-      "summary": "在2026年智利甲级联赛倒数第二轮的比赛中，智利卫冕冠军科洛科洛在纪念体育场与拉塞雷纳体育队以2-2战平，这是他们本年度的最后一场主场比赛。进球和……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/colo-colo-sign-off-monumental-015500661.html",
-      "publish_time": "2026-11-29T01:55:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-a44985f9a9bb",
-      "title": "纳什维尔足球俱乐部在常规赛赢得美国职业足球大联盟（MLS）的支持者盾后，因在季后赛中惨败给辛辛那提足球俱乐部而被淘汰。",
-      "summary": "辛辛那提上周客场击败纳什维尔，然后在周六主场以2-0锁定系列赛胜利。",
-      "source_url": "https://sports.yahoo.com/soccer/article/nashville-sc-bounced-from-playoffs-in-stunning-loss-to-fc-cincinnati-after-winning-mls-supporters-shield-in-regular-season-014828468.html",
-      "publish_time": "2026-11-29T01:48:28+00:00",
-      "category": "football_intl",
+      "id": "nba-7d55fcfe8c4a",
+      "title": "Yaxel Lendeborg 助攻 Gui Santos，勇士队在终场前绝杀快船队",
+      "summary": "在一众NBA蓝筹新秀中，Yaxel Lendeborg成功脱颖而出。这位金州勇士队的新秀在周日晚上又为自己日益壮大的传奇添上了浓墨重彩的一笔。",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
+      "publish_time": "2026-11-30T03:59:21+00:00",
+      "category": "nba",
       "is_important": true,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-08b89844d242",
-      "title": "埃利·瓦希谈论他在尼斯足球俱乐部的未来：“感受到被爱很重要。”",
-      "summary": "在尼斯队以 4-1 战胜特鲁瓦队的比赛中，埃利·瓦伊上演了本赛季的第二次帽子戏法。这使他在本赛季的进球数达到 9 个。在他之前在尼斯队的租借期和当前……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/elye-wahi-ogc-nice-future-003900623.html",
-      "publish_time": "2026-11-29T00:39:00+00:00",
-      "category": "football_intl",
+      "id": "nba-8b8ff54dbdbb",
+      "title": "犹他爵士队出人意料地签下后卫",
+      "summary": "犹他爵士队正在寻求帮助，这是一个有趣的举动。",
+      "source_url": "https://sports.yahoo.com/nba/articles/utah-jazz-surprise-guard-signing-032304934.html",
+      "publish_time": "2026-11-30T03:23:04+00:00",
+      "category": "nba",
       "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-a166976c6dad",
+      "title": "J·J·雷迪克 calls 卢卡·东契奇 ‘the best player in the world’ after late-game heroics",
+      "summary": "Lakers coach J·J·雷迪克 has made it clear that he doesn’t want to discuss the MVP race until at least 50 games into the s…",
+      "source_url": "https://sports.yahoo.com/nba/articles/jj-redick-calls-luka-doncic-012155611.html",
+      "publish_time": "2026-11-30T01:21:55+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-6b71a91c28ed",
+      "title": "扬尼斯·阿德托昆博 sets Heat's bench record with 36 points after late scratch (Achilles) from starting lineup",
+      "summary": "扬尼斯·阿德托昆博 was a late scratch from the starting lineup Sunday with what the Miami Heat announced was \"left Ac…",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/giannis-antetokounmpo-sets-heats-bench-record-with-36-points-after-late-scratch-achilles-from-starting-lineup-004821491.html",
+      "publish_time": "2026-11-30T00:48:21+00:00",
+      "category": "nba",
+      "is_important": true,
       "tags": [
         "Yahoo Sports"
       ]
@@ -5703,102 +5801,6 @@
       "summary": "我会因此招来很多山猫队球迷的仇恨，而我也罪有应得。",
       "source_url": "https://sports.yahoo.com/nba/articles/wolves-ice-ice-jimmy-130000938.html",
       "publish_time": "2026-11-27T13:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-4ae6b6e767bd",
-      "title": "开放话题：向格雷格·波波维奇致谢",
-      "summary": "关于黑色星期五的一些思考",
-      "source_url": "https://sports.yahoo.com/nba/articles/open-thread-gratitude-gregg-popovich-120000172.html",
-      "publish_time": "2026-11-27T12:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-f68ac8f7bef9",
-      "title": "NBA 杯赛程表观察：谁晋级、谁出局，以及每周五的比赛意味着什么",
-      "summary": "NBA 杯小组赛的最后一天将上演 11 场精彩纷呈的比赛。以下是截至周五的NBA杯积分榜。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-bracket-watch-whos-110816968.html",
-      "publish_time": "2026-11-27T11:08:16+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-5cefce7cd304",
-      "title": "Luka 黯然失色，化学反应势不可挡：湖人队真的这么厉害吗？",
-      "summary": "赛季才刚刚开始，但在经过阵容的大幅调整和休赛期的团队磨合后，东契奇的表现已达到MVP的水准，而湖人队也看起来很有竞争力。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lights-luka-contagious-chemistry-lakers-110022468.html",
-      "publish_time": "2026-11-27T11:00:22+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-48566a8a27df",
-      "title": "比赛预览：圣安东尼奥马刺队对阵洛杉矶湖人队",
-      "summary": "马刺队本赛季首次在弗罗斯特银行中心迎战洛杉矶湖人队",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000385.html",
-      "publish_time": "2026-11-27T08:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b006cc49f150",
-      "title": "湖人对阵马刺前瞻：一场重要的首场考验",
-      "summary": "湖人队本赛季最严峻的考验之一将在周五对阵马刺队。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-vs-spurs-preview-big-064039008.html",
-      "publish_time": "2026-11-27T06:40:39+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-61257b95bac8",
-      "title": "尼克斯的连胜势头并未阻止迈克·布朗对球队直言不讳：“我们还没有达到目标。”",
-      "summary": "迈克·布朗不会让他的尼克斯队感到轻松。",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-win-streak-doesn-t-050410784.html",
-      "publish_time": "2026-11-27T05:04:10+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0857a1d5e870",
-      "title": "比赛预览：尼克斯对热火，2026年11月27日",
-      "summary": "尼克斯队希望在对阵老对手迈阿密队时延续连胜势头。",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-heat-050000822.html",
-      "publish_time": "2026-11-27T05:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0f6cc216ec11",
-      "title": "Egor Demin 的出色表现让篮网队意犹未尽",
-      "summary": "在感恩节这天，苦苦挣扎的篮网队至少可以为Egor Dëmin的强势反弹感到高兴，这可能是他本赛季打得最好的一场比赛。",
-      "source_url": "https://sports.yahoo.com/nba/articles/egor-demin-standout-outing-leaves-043153002.html",
-      "publish_time": "2026-11-27T04:31:53+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7288,76 +7290,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-nba-1feb1ffda28c",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "夏洛特黄蜂",
-      "away_team": "华盛顿奇才",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718219",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-cd705247c91c",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "底特律活塞",
-      "away_team": "丹佛掘金",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718220",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-7d2abfc22c6e",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "布鲁克林篮网",
-      "away_team": "俄克拉荷马城雷霆",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718221",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-36216d033263",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "休斯顿火箭",
-      "away_team": "洛杉矶湖人",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718222",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-5d323a3ec6b0",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "达拉斯独行侠",
-      "away_team": "波士顿凯尔特人",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718223",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-ce1a76335ec6",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "密尔沃基雄鹿",
-      "away_team": "圣安东尼奥马刺",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718224",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-0fb3cae59553",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "萨克拉门托国王",
-      "away_team": "新奥尔良鹈鹕",
-      "match_time": "2026-11-30T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718225",
-      "tags": []
-    },
-    {
       "id": "mp-fb-1707689b541f",
       "sport": "football",
       "competition": "意甲",
@@ -7475,6 +7407,76 @@
       "away_team": "孟菲斯灰熊",
       "match_time": "2026-12-02T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/21718234",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-db1b1941efe1",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "费城76人",
+      "away_team": "丹佛掘金",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718235",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-a33d0ff25c7f",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "波士顿凯尔特人",
+      "away_team": "夏洛特黄蜂",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718236",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-c7f1379a10f0",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "达拉斯独行侠",
+      "away_team": "奥兰多魔术",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718237",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-690b9f70b460",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "密尔沃基雄鹿",
+      "away_team": "纽约尼克斯",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718238",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-c52b02c291f1",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "新奥尔良鹈鹕",
+      "away_team": "洛杉矶湖人",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718240",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-5f9b59101d08",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "俄克拉荷马城雷霆",
+      "away_team": "布鲁克林篮网",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718241",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-2f3b62ee0e53",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "菲尼克斯太阳",
+      "away_team": "萨克拉门托国王",
+      "match_time": "2026-12-02T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718242",
       "tags": []
     }
   ]
