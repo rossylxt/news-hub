@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-11-30T20:57:37.059210+00:00",
+  "generated_at": "2026-12-01T10:33:39.461041+00:00",
   "news": [
+    {
+      "id": "ai_cn-8040e07514b1",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "source_url": "https://www.qbitai.com/2026/12/514193.html",
+      "publish_time": "2026-12-01T09:39:13+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-09d96b8fd8bc",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "source_url": "https://www.qbitai.com/2026/12/514133.html",
+      "publish_time": "2026-12-01T09:25:58+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-3c318ae6c4d9",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "source_url": "https://www.qbitai.com/2026/12/514127.html",
+      "publish_time": "2026-12-01T05:02:59+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-2ad754550530",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "source_url": "https://www.qbitai.com/2026/12/514115.html",
+      "publish_time": "2026-12-01T04:01:15+00:00",
+      "category": "ai_cn",
+      "is_important": true,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-4733adddbfa2",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "source_url": "https://www.qbitai.com/2026/12/514071.html",
+      "publish_time": "2026-12-01T03:45:57+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-e7c9a617ce74",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "summary": "不必从头训模型",
+      "source_url": "https://www.qbitai.com/2026/12/514038.html",
+      "publish_time": "2026-12-01T00:40:23+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-77f9fe177e77",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "source_url": "https://www.qbitai.com/2026/12/514008.html",
+      "publish_time": "2026-12-01T00:33:12+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-6726d98cb579",
       "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
@@ -878,87 +962,159 @@
       ]
     },
     {
-      "id": "ai_cn-2db63213f4ed",
-      "title": "“得Agent开发者，得天下”，70+技术大咖共探AI技术演进与生态变革，2026奇点智能技术大会圆满收官！",
-      "summary": "「2026 奇点智能技术大会」与「2026 C++ 及系统软件技术大会」在北京万达文华酒店成功举办。",
-      "source_url": "https://www.qbitai.com/2026/11/512297.html",
-      "publish_time": "2026-11-24T02:36:08+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-8db21c52b2f4",
+      "title": "在风险投资机构对Soket的AI模型雄心壮志望而却步之后，印度领投了其2700万美元的融资轮",
+      "summary": "Soket AI已在洽谈融资超过2亿美元，其目标是在2027年开发一个万亿参数的人工智能模型。",
+      "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publish_time": "2026-12-01T08:30:00+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-ec7532e0ec3b",
-      "title": "具身行业，终于等来了自己的通用智能时刻",
-      "summary": "行业苦等多年的预训练通用智能，终于有了答案",
-      "source_url": "https://www.qbitai.com/2026/11/512264.html",
-      "publish_time": "2026-11-24T01:51:56+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-4c7465e3d9e0",
+      "title": "人工智能整合初创公司Aries Global从General Catalyst获得5亿美元非摊薄融资",
+      "summary": "Aries收购成熟的软件公司并用人工智能对其进行改造，计划利用新资金来寻求规模更大的交易。",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publish_time": "2026-12-01T08:00:00+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-a19cd7cd7311",
-      "title": "老黄回归现场盛况空前！员工人山人海夹道欢迎，“哪里领入职电脑”",
-      "summary": "离职员工：我可能走早了",
-      "source_url": "https://www.qbitai.com/2026/11/512252.html",
-      "publish_time": "2026-11-24T01:32:37+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-c6ad67448680",
+      "title": "OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节",
+      "summary": "在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能加以限制，但没有提出政府的作用或执法措施。",
+      "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "publish_time": "2026-11-30T21:17:40+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-3628f3dc7759",
-      "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-      "summary": "零Token成本，断网也能自由Vibe Coding",
-      "source_url": "https://www.qbitai.com/2026/11/512195.html",
-      "publish_time": "2026-11-23T11:01:15+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-acd6906d6a9a",
+      "title": "OpenAI的最新模型破解了一个历史谜团。这对未来来说是一个警示。",
+      "summary": "OpenAI的最新模型找到了1808年一本匿名素描本背后鲜为人知的法国贵族。",
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "publish_time": "2026-11-30T20:09:28+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-a94ba195c0a3",
-      "title": "XROGO郑随兵：机器人不能只在视频里，终究要进入工厂“真干活”",
-      "summary": "企业核心需求不是交付设备，而是能持续上岗的劳动力",
-      "source_url": "https://www.qbitai.com/2026/11/512179.html",
-      "publish_time": "2026-11-23T09:10:08+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-24b907e80d48",
+      "title": "由人工智能驱动的新化学发现为“外星科学”指明了方向",
+      "summary": "Google和Molecule.one利用人工智能发现了一种具有商业意义的化学反应，展示了自动化实验室在从药物发现到材料科学等各个领域颠覆一切的潜力。",
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "publish_time": "2026-11-30T17:00:00+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-210b2d6f086e",
-      "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
-      "summary": "阿福大升级：让模型像医生一样思考",
-      "source_url": "https://www.qbitai.com/2026/11/512017.html",
-      "publish_time": "2026-11-23T07:42:01+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-f3d15cb1efc4",
+      "title": "谷歌对有争议的人工智能训练政策作出让步",
+      "summary": "这一政策的撤销是在消费者权益倡导者提出批评以及一家律师事务所对谷歌人工智能训练做法进行调查之后作出的。",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "publish_time": "2026-11-30T16:44:41+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-87a21e5c120a",
-      "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-      "summary": "一个完全由AI组成的科学家社会，是什么样？",
-      "source_url": "https://www.qbitai.com/2026/11/512004.html",
-      "publish_time": "2026-11-23T06:59:38+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-e4fb80341473",
+      "title": "英伟达通过新招聘和跟踪要求加强芯片管控",
+      "summary": "该公司表示：“我们期待与国会和政府合作，打击走私和转用行为。”",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "publish_time": "2026-11-30T16:15:45+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-ca4c7e16ac51",
+      "title": "Anthropic推迟推出下一代人工智能模型，Amodei呼吁立法以放缓前沿技术的发展",
+      "summary": "Anthropic将下一代模型的预训练推迟了六周，但批评人士表示，该公司的游说活动和泄露的法案草案却讲述了另一个故事。",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "publish_time": "2026-11-30T15:59:45+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-68cb453f0cfe",
+      "title": "台湾技嘉表示，据报道在中国生产的Nvidia服务器已运往马来西亚",
+      "summary": "技嘉表示，据报道在中国发现的英伟达AI服务器最初是运往马来西亚的一家客户的。",
+      "source_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "publish_time": "2026-11-30T15:45:19+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-090b7bccd051",
+      "title": "苹果与新闻出版商达成协议，以使Siri人工智能更加实用",
+      "summary": "正当其他人工智能公司因使用新闻内容而面临诉讼之际，苹果正与各大媒体品牌和地方媒体建立合作伙伴关系。",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "publish_time": "2026-11-30T15:05:53+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-4653c68c6e63",
+      "title": "这家初创公司利用人工智能从太空中预测建筑物和桥梁的坍塌",
+      "summary": "Caelus Space 使用人工智能和卫星图像来检测微小的结构变化。",
+      "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "publish_time": "2026-11-30T14:23:06+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-ef1e405a4f6b",
+      "title": "新一代CPU初创公司Nuvacore估值达22亿美元",
+      "summary": "这家成立仅八个月的初创公司在Coatue的领投下完成了2亿美元的A轮融资。",
+      "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "publish_time": "2026-11-30T14:11:43+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-60279c4a7523",
+      "title": "亚马逊推出原生于人工智能的文档、电子表格和幻灯片，向微软和谷歌发起挑战",
+      "summary": "AWS 表示，这些工具中名为 Quick 的 AI 代理可以在这些工具中发挥积极作用。",
+      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "publish_time": "2026-11-30T13:47:50+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
       ]
     },
     {
@@ -1759,162 +1915,6 @@
       "summary": "Anthropic在上市之际面临着巨大的计算承诺，但即使Anthropic失去领先地位，其最大的基础设施合作伙伴（包括亚马逊和谷歌）仍可继续从人工智能中获利。",
       "source_url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
       "publish_time": "2026-11-19T14:54:39+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-02881da1b9dc",
-      "title": "Superhuman 将其 Go 助手推广到各个角落",
-      "summary": "Superhuman 正在将 Go 打造成其核心代理，并使其在 Docs 和 Mail 中可用。",
-      "source_url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
-      "publish_time": "2026-11-19T14:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-0f46293e3612",
-      "title": "微软首席执行官萨蒂亚·纳德拉解释了他为何要求6万名员工离职",
-      "summary": "微软首席执行官萨蒂亚·纳德拉（Satya Nadella）解释了他为何在10月份向6万名员工提供买断方案，实质上是敦促他们自愿离职，而不是通过另一次大规模裁员来削减员工队伍。简短的答案是人工智能，但并不是您想象的那样。",
-      "source_url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "publish_time": "2026-11-19T00:42:56+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-5d67ac67da7b",
-      "title": "在人们对人工智能网络攻击的担忧中，萨蒂亚·纳德拉表示，许多关键基础设施“无法修补”",
-      "summary": "微软首席执行官淡化了最近的Outlook服务中断事件，同时指出，人工智能既为保障大部分互联世界带来了机遇，也带来了新的挑战。",
-      "source_url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "publish_time": "2026-11-18T23:45:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-576b29b1a213",
-      "title": "埃隆·马斯克表示，罢免黄仁勋就像“把迈克尔·乔丹踢出你的球队”",
-      "summary": "“我不认为[黄仁勋]对美国不忠。”马斯克说。",
-      "source_url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/",
-      "publish_time": "2026-11-18T23:25:17+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-5ac4e453ed83",
-      "title": "黄仁勋离职后，微软首席执行官萨蒂亚·纳德拉（Satya Nadella）仍对英伟达充满信心",
-      "summary": "微软首席执行官萨蒂亚·纳德拉（Satya Nadella）对黄仁勋的继任者科莱特·克雷斯（Colette Kress）表示有信心，后者目前担任英伟达的临时首席执行官。",
-      "source_url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
-      "publish_time": "2026-11-18T23:17:28+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-fac74cc95111",
-      "title": "萨蒂亚·纳德拉预测，人工智能代理将重塑互联网经济",
-      "summary": "微软首席执行官表示，人工智能代理可能会颠覆以广告为驱动的商业模式，迫使亚马逊等公司重新思考如何争夺客户。",
-      "source_url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "publish_time": "2026-11-18T22:58:11+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-dcfcb32bd475",
-      "title": "Anthropic的IPO价格为每股83美元，高于预期区间",
-      "summary": "据报道，备受期待的首次公开募股（IPO）将公司按全面摊薄后的估值定为1.5万亿美元。",
-      "source_url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "publish_time": "2026-11-18T22:11:15+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-76d6931534fa",
-      "title": "Nvidia未提交例行SEC报告，引发了一些奇怪的猜测",
-      "summary": "一位华尔街分析师深入探究了英伟达出人意料地宣布数周内不会提交其正式季度业绩文件10-Q的原因。",
-      "source_url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
-      "publish_time": "2026-11-18T21:57:40+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-33520312c7be",
-      "title": "帕尔默·拉奇警告称，由人工智能驱动的网络攻击正超越防御措施：“是时候开始行动了”",
-      "summary": "Anduril的联合创始人表示，过时的技术正使系统容易受到新一波人工智能驱动的攻击。",
-      "source_url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "publish_time": "2026-11-18T21:34:13+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-f91436576411",
-      "title": "帕尔默·拉奇认为中国“对黄仁勋的下台感到兴奋”，因此他希望被罢免的英伟达首席执行官能够官复原职。",
-      "summary": "Anduril的首席执行官在谈到被罢免的英伟达掌门人黄仁勋时表示：“将他踢出局会削弱美国的实力。”",
-      "source_url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
-      "publish_time": "2026-11-18T21:31:21+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-4744f1cb7fc5",
-      "title": "Model ML 筹集 2.5 亿美元，用于自动化投资银行业务的繁琐工作",
-      "summary": "这家初创公司表示，其代理人了解银行家和顾问正在处理的交易的全部背景，并且当新情况影响到他们的分析时，可以自动更新财务模型和演示文稿。",
-      "source_url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-      "publish_time": "2026-11-17T19:32:11+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-8668252c7cb1",
-      "title": "Google 扩大了对 Gemini Tasks 的访问权限，该功能可帮助用户处理通话和购物",
-      "summary": "Gemini 的任务模式可以帮助用户协调通话、登录网站，甚至代用户购物。",
-      "source_url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-      "publish_time": "2026-11-17T19:02:20+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-715304121f3d",
-      "title": "即使关闭历史记录，Google 也会将 Gemini 聊天记录保留 2 个月，而非之前的 72 小时",
-      "summary": "谷歌的Gemini更新将延长聊天记录的保留时间，该更新将在未来几周内在全球范围内推出。",
-      "source_url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-      "publish_time": "2026-11-17T18:48:23+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,140 @@
       ]
     },
     {
+      "id": "jp_football_euro-aad516dc749c",
+      "title": "富安健洋即将回归水晶宫……弗兰克主教练：“非常乐观。”",
+      "summary": "效力于水晶宫的后卫富安健洋似乎即将复出。托马斯·弗兰克主教练在11月30日为下一轮对阵切尔西的比赛召开的记者会上透露了这一消息。 弗兰克主教练在 11 月中旬的国际 A 级赛事窗口期间上任，虽然在欧足联欧洲联赛中战胜了皇家社会，但在英超联赛…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?464366-464366-fl",
+      "publish_time": "2026-12-01T06:39:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "冨安健洋がクリスタル・パレスでまもなく復帰か…フランク監督「とても前向きだ」",
+      "_raw_summary": "クリスタル・パレスに所属しているDF冨安健洋の復帰が近づいているようだ。トーマス・フランク監督が11月30日、次節チェルシー戦に向けた記者会見で明かした。 11月中旬の国際Aマッチウインドー中に就任したフランク監督はUEFAヨーロッパリーグのソシエダ戦こそ勝利したものの、プレミアリーグでは昇格組コベントリー、ハル・シティに2連敗。3バックから4バックにシステムを変えて戦いながら、最下位"
+    },
+    {
+      "id": "jp_football_euro-f520e0a8cbe1",
+      "title": "U-17日本国家队备战日韩大战花絮（30张）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464355-464355-pn",
+      "publish_time": "2026-12-01T00:21:17+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-f2f5d5a61185",
+      "title": "U-17日本国家队在日韩大战前一天进行了训练（13张）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464354-464354-pn",
+      "publish_time": "2026-12-01T00:15:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-d3dfc3652468",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前锋斋藤翔和高木瑛人在前一天进行训练（6 张照片）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464351-464351-pn",
+      "publish_time": "2026-12-01T00:13:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-7197bf2173ab",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前一天进行训练的中场球员岩土空、和田武士、星宗介、里见汰福、木村风斗（15张）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464350-464350-pn",
+      "publish_time": "2026-12-01T00:11:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-cc80e9e5f59c",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前一天进行训练的中场球员五十岚陵、冈本新大、北原槙、中岛璃久、藤本祥辉（15张）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464349-464349-pn",
+      "publish_time": "2026-12-01T00:08:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-b62df943b6f7",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前一天进行训练的后卫竹内悠三、埃泽莫奎·奇梅泽海、仓桥幸晖（9张）",
+      "summary": "U-17日本队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464348-464348-pn",
+      "publish_time": "2026-12-01T00:06:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-bff312781e2d",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前一天进行训练的后卫桥本凛来、元砂晏翔仁·乌登巴、鲛岛充辉（9张）",
+      "summary": "日本U-17国家队于30日进行了针对U-17世界杯决赛阶段第一轮对阵韩国的比赛的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464347-464347-pn",
+      "publish_time": "2026-12-01T00:00:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-a3d940b86d25",
+      "title": "今晚U-17世界杯将上演日韩大战！！ 前一天进行训练的守门员大下幸诚、木田莲人和高桥恒辉（9张）",
+      "summary": "U-17日本队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464346-464346-pn",
+      "publish_time": "2026-11-30T23:58:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-b24d1c476588",
+      "title": "萨尔茨堡内定前锋、后卫竹内悠三（名古屋U-18）对U-17世界杯日韩大战表示：“作为亚洲杯冠军，我们绝对不能输。”",
+      "summary": "U-17日本国家队的高一后卫竹内悠三（名古屋U-18）虽然是破格入选，但迄今为止已参加了U-17世界杯的所有比赛。在 11 月 1 日的淘汰赛首轮中，日本队与韩国队展开激烈对决。作为U17亚洲杯冠军，面对这场亚洲对决，他斗志昂扬地表示：“作…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464345-464345-fl",
+      "publish_time": "2026-11-30T22:31:43+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-fad0508ac484",
+      "title": "U-17世界杯小组赛全场首发中唯一一名场上球员……中场球员木村风斗（川崎前锋U-18）对韩国队比赛充满斗志：“如果不赢，晋级就没有意义。”",
+      "summary": "他是 U-17 日本国家队中唯一一位在小组赛所有比赛中都首发出场的非守门员球员。中场球员木村风斗（川崎F U-18）也表现出了连续4场首发的意愿，在谈到决赛阶段淘汰赛首轮对阵韩国的比赛时，他坚定地表示：“能够从小组赛中突围出来固然是好事，但…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464344-464344-fl",
+      "publish_time": "2026-11-30T21:50:49+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
       "id": "jp_football_euro-6dbc0878217a",
       "title": "U-17世界杯32强赛中上演的“真刀真枪”日韩大战……小野率领的日本队“气势十足”，展现出日本的优势",
       "summary": "11月30日，日本U-17国家队进行了U-17世界杯决赛阶段首轮对阵韩国队比赛的前一天训练。小野信义主教练在训练结束后接受了采访，谈到世界杯上将上演的这场亚洲对决时表示：“像这样认真对待的中韩大战并不多见。我们要全力以赴去赢下比赛。” 日本…",
@@ -2979,6 +3113,18 @@
       "summary": "日本U-17国家队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
       "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464306-464306-pn",
       "publish_time": "2026-11-30T00:00:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-63482ddb15fb",
+      "title": "U-17日本队向着淘汰赛进发！！ 鹿岛青年队门将大下幸诚、后卫仓桥幸晖、中场岩土空、前锋高木瑛人（16 张）",
+      "summary": "U-17日本队于29日进行了备战U-17世界杯决赛阶段首轮对阵韩国的训练。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464305-464305-pn",
+      "publish_time": "2026-11-29T23:42:38+00:00",
       "category": "jp_football_euro",
       "is_important": true,
       "tags": [
@@ -3512,6 +3658,18 @@
       ]
     },
     {
+      "id": "jp_football_euro-77d4c9d5c6af",
+      "title": "U-17日本队以21人全员阵容重新开始小组赛最后一场比赛……在遭遇两连败的困境下，还召开了球员内部会议，“大家的目光没有改变”",
+      "summary": "U-17日本队在U-17世界杯L组遭遇两连败后的第二天，即25日进行了训练。虽然看起来似乎还在为连败耿耿于怀，但据称上午球员们也召开了内部会议，在为小组赛最后一场事关成败的比赛统一目标的同时，重新振作起来。 日本队在首场比赛中以 1-2 输…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?463961-463961-fl",
+      "publish_time": "2026-11-27T22:29:48+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
       "id": "jp_football_euro-29f07a168559",
       "title": "日本U-17女足国家队从开局连败的“悬崖边缘”上演大逆转，成功晋级32强！！",
       "summary": "U-17世界杯于27日进行了小组赛最后一轮的比赛，U-17日本队凭借其他小组的比赛结果晋级32强。从开局两连败的绝境中奇迹般地生还。最后，球队的命运只能寄托于其他小组的结果，但在最后一轮以 7-0 的大胜成功晋级下一阶段。 U-17世界杯的…",
@@ -3732,164 +3890,112 @@
       ]
     },
     {
-      "id": "jp_football_euro-6f4eb4a35fdb",
-      "title": "大家一起向U-17世界杯的最重要赛事进发！！ 川崎前锋U-18中场木村风斗在前一天进行训练（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464064-464064-pn",
-      "publish_time": "2026-11-26T23:05:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-5e6fc537bc1c",
-      "title": "大家一起向U-17世界杯的最重要比赛进发！！ 前一天进行训练的G大阪青年队中场藤本祥辉（6 张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464063-464063-pn",
-      "publish_time": "2026-11-26T23:05:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-3be9563e302a",
-      "title": "大家一起向U-17世界杯的巅峰之战进发！！ 前一天进行训练的FC东京U-18中场中岛璃久（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464062-464062-pn",
-      "publish_time": "2026-11-26T23:05:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-cbaad29c43a9",
-      "title": "大家一起向U-17世界杯的最重要赛事进发！！ 前一天进行训练的FC东京U-18后卫桥本凛来（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464061-464061-pn",
-      "publish_time": "2026-11-26T23:02:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-7b23d063c64b",
-      "title": "大家一起向 U-17 世界杯的最重要赛事进发！！ 鹿岛后卫元砂晏翔仁·乌登巴前一天进行训练（6 张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464060-464060-pn",
-      "publish_time": "2026-11-26T23:02:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-bd9a37315ced",
-      "title": "大家一起向 U-17 世界杯的最重要比赛进发！！ C大阪后卫埃泽莫奎·奇梅泽·海前一天进行训练（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464059-464059-pn",
-      "publish_time": "2026-11-26T23:02:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-cd7c9c06a5a0",
-      "title": "全体出征U-17世界杯最重要的比赛！！ 前一天进行训练的名古屋U-18后卫鲛岛充辉（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464058-464058-pn",
-      "publish_time": "2026-11-26T23:01:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-f2dc0528d3ec",
-      "title": "全体出击，向 U-17 世界杯的最重要赛事进发！！ 鹿岛青年队后卫仓桥幸晖前一天进行训练（6 张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464057-464057-pn",
-      "publish_time": "2026-11-26T23:01:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-3868d88486a4",
-      "title": "大家一起向U-17世界杯的最重要比赛进发！！ 前一天进行训练的名古屋U-18后卫竹内悠三（6张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464056-464056-pn",
-      "publish_time": "2026-11-26T23:01:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-19c92b90af19",
-      "title": "大家一起向U-17世界杯的最重要一战进发！！ 前一天进行训练的大成高中守门员高桥恒辉和帝京长冈高中守门员木田莲人（8张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464055-464055-pn",
-      "publish_time": "2026-11-26T23:00:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-fc6b87147b3e",
-      "title": "大家一起向U-17世界杯的最重要赛事进发！！ 前一天进行训练的鹿岛青年队守门员大下幸诚（6 张）",
-      "summary": "日本U-17国家队于26日进行了U-17世界杯L组最后一轮比赛的备战训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464054-464054-pn",
-      "publish_time": "2026-11-26T23:00:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-6eb6f8796c84",
-      "title": "首发出任左中场的镰田大地在 3 个位置上表现活跃，打满全场！ 水晶宫逆转击败10人皇家社会，久保建英再次未获上场机会",
-      "summary": "[11月26日 欧罗巴联赛小组赛第5轮 水晶宫 2-1 皇家索西埃达] 11月26日，欧足联欧罗巴联赛（EL）小组赛第5轮在各地举行，中场球员镰田大地效力的水晶宫（英格兰）以2-1击败了中场球员久保建英效力的皇家索西埃达（西班牙）。镰田在左…",
-      "source_url": "https://web.gekisaka.jp/news/uel/detail/?464053-464053-fl",
-      "publish_time": "2026-11-26T21:59:32+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-ccbd099f5766",
+      "title": "巴黎圣日耳曼队看中罗马队新星罗德里戈·莫拉",
+      "summary": "由于夸拉茨赫利亚和杜埃受伤，巴黎圣日耳曼已准备好在1月份的转会窗口采取行动。这家法国俱乐部将寻找进攻型边锋，已有几位球员的名字浮出水面……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/psg-eyeing-roma-starlet-rodrigo-101000975.html",
+      "publish_time": "2026-12-01T10:10:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "左サイドハーフ先発の鎌田大地が3ポジションで躍動フル出場! クリスタル・パレスが10人ソシエダに逆転勝利、久保建英はまたも出番なし",
-      "_raw_summary": "[11.26 ELリーグフェーズ第5節 クリスタル・パレス 2-1 ソシエダ] UEFAヨーロッパリーグ(EL)は26日、リーグフェーズ第5節を各地で行い、MF鎌田大地所属のクリスタル・パレス(イングランド)がMF久保建英所属のソシエダ(スペイン)を2ー1で下した。鎌田は左サイドハーフ、トップ下、ボランチの3ポジションでフル出場。一方の久保はEL2試合連続で出番がなかった。 クリスタル・"
+        "Yahoo Sports"
+      ]
     },
     {
-      "id": "jp_football_euro-5493b4a9bf93",
-      "title": "中村敬斗在下半场开始时上场，以出色的推进力多次创造得分机会……里昂以 0:0 战平，在欧联杯中三场比赛未尝胜绩。",
-      "summary": "[11月26日 欧联杯小组赛第5轮 里昂 0-0 利勒斯特罗姆] 欧洲足球协会联盟欧洲联赛（欧联杯）于11月26日进行了第5轮的比赛。前锋中村敬斗所在的里昂队（法国）在主场迎战利勒斯特罗姆队（挪威），以 0-0 战平。中村最初坐在替补席上，…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464050-464050-fl",
-      "publish_time": "2026-11-26T21:55:52+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-bb20bdee9815",
+      "title": "曼城对英超职业裁判组织在阿森纳比赛后未道歉感到不满",
+      "summary": "曼城对未能在周日与阿森纳的平局中就裁判判罚迅速获得道歉感到不满，但他们将此事与曼彻斯特德比的判罚失误相提并论并不恰当。照片……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/manchester-city-upset-lack-pro-100700850.html",
+      "publish_time": "2026-12-01T10:07:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "中村敬斗は後半開始から出場、好推進力で決定機連発も…リヨンはスコアレスドローでEL3試合未勝利に",
-      "_raw_summary": "[11.26 ELリーグフェーズ第5節 リヨン 0-0 リレストレム] UEFAヨーロッパリーグ(EL)は26日に第5節を行った。FW中村敬斗が所属するリヨン(フランス)はホームでリレストレム(ノルウェー)と対戦し、0-0のドロー。ベンチスタートの中村は後半開始から出場した。 リヨンはここまで2勝1分1敗で13位。カルロス・ビセンス新監督の初陣となった21日のリーグアンのリール戦では1-"
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-eaad2e966c09",
+      "title": "意甲创历史新低：得分榜上没有意大利球员",
+      "summary": "尽管意甲联赛第 13 轮共打进了 22 个进球，但历史上首次没有意大利球员得分。在最近一轮意甲联赛中，得分球员中没有意大利球员，这……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/serie-hits-historic-low-no-100200970.html",
+      "publish_time": "2026-12-01T10:02:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-269e71cc5f46",
+      "title": "美国女足世界杯阵容预测：艾玛·海耶斯将带谁去巴西？",
+      "summary": "现在，美国队已经正式获得世界杯参赛资格，让我们先来看看谁可能会入选大名单。",
+      "source_url": "https://sports.yahoo.com/womens-college-basketball/articles/uswnt-world-cup-squad-projection-100020532.html",
+      "publish_time": "2026-12-01T10:00:20+00:00",
+      "category": "football_intl",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-84e17019a3ee",
+      "title": "尽管皇家马德里有意收购，但曼城对埃尔林·哈兰德留队充满信心",
+      "summary": "众所周知，皇家马德里一直在密切关注埃尔林·哈兰德在曼城的情况。这家西班牙首都豪门俱乐部长期以来一直青睐这位26岁的前锋，曾……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/manchester-city-fully-confident-erling-100000637.html",
+      "publish_time": "2026-12-01T10:00:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-9bc2f5460094",
+      "title": "拉比奥特是卡利亚里对阵AC米兰的MVP",
+      "summary": "一脚触球决定了比赛的胜负。在阿莫林执教的球队以 1-0 战胜卡利亚里，锁定第四名之后，AC 米兰球迷在 AC 米兰官方 App 上投票选出阿德里安·拉比奥特为卡利亚里对阵 AC 米兰的 MVP。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/rabiot-mvp-cagliari-vs-ac-100000845.html",
+      "publish_time": "2026-12-01T10:00:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-80a7fc6fd66b",
+      "title": "曼城的 115 项指控及其球员日益加深的担忧",
+      "summary": "BBC体育采访了多位与曼城队有关的消息人士，试图了解球员们对俱乐部面临的115项指控有何感受。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/man-citys-115-charges-growing-092035258.html",
+      "publish_time": "2026-12-01T09:56:47+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-1e90bbb5325e",
+      "title": "范戴克 provides injury update ahead of Liverpool’s clash with Sunderland",
+      "summary": "范戴克 fitness latest as Liverpool eye Sunderland and Chelsea testsLiverpool have enough problems without creat…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/virgil-van-dijk-provides-injury-085000125.html",
+      "publish_time": "2026-12-01T08:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f364120aead6",
+      "title": "La Liga AI excludes 裘德·贝林厄姆’s red card incident from review as CTA deems VAR decision clear",
+      "summary": "Real Madrid’s efforts to overturn 裘德·贝林厄姆’s dismissal against Alaves are at a very crucial point, as the Spanish…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/la-liga-ai-excludes-jude-072000417.html",
+      "publish_time": "2026-12-01T07:20:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
     },
     {
       "id": "football_intl-ee5c217d6515",
@@ -4744,108 +4850,84 @@
       ]
     },
     {
-      "id": "football_intl-710c19bb8f38",
-      "title": "热刺击败桑德兰，詹姆斯·麦迪逊直接从角球得分，进球精彩绝伦",
-      "summary": "麦迪逊成为英超联赛中首位直接通过角球破门的热刺球员",
-      "source_url": "https://sports.yahoo.com/soccer/articles/james-maddison-scores-spectacular-goal-161321332.html",
-      "publish_time": "2026-11-29T16:13:21+00:00",
-      "category": "football_intl",
+      "id": "nba-85b88aa3c37a",
+      "title": "卢卡·东契奇 says fan who shoved him shouldn't be banned for 'one moment'",
+      "summary": "Lakers star 卢卡·东契奇 says he sent an email to the fan that pushed him following the Lakers' loss to the San Antonio S…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-says-fan-shoved-053638105.html",
+      "publish_time": "2026-12-01T05:36:38+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-bdd172f58b4a",
-      "title": "球员评分 | 欧塞尔 0-2 马赛：阿明·古伊里和伊戈尔·帕伊绍助马赛登上法甲领奖台",
-      "summary": "法甲麦当劳联赛，第 12 轮，2026 年 11 月 29 日本场比赛这一次，马赛奥林匹克队没有被对手打个措手不及。在以 2-3 负于勒芒一周后，布鲁诺·热内西奥的球队重拾了……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/player-ratings-auxerre-0-2-160900758.html",
-      "publish_time": "2026-11-29T16:09:00+00:00",
-      "category": "football_intl",
+      "id": "nba-6e5fbc14ede4",
+      "title": "Lakers coach critical of refs officiating of 卢卡·东契奇: ‘Like football rules’",
+      "summary": "J·J·雷迪克 isn't pleased with how 卢卡·东契奇 is being officiated.",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-coach-critical-refs-officiating-053326744.html",
+      "publish_time": "2026-12-01T05:33:26+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-51916bcd0739",
-      "title": "斯旺西新帅是个幸运儿——威廉姆斯",
-      "summary": "阿什利·威廉姆斯表示，斯旺西城的新任主教练有机会在本赛季取得特别的成就，因为他正准备将帅印交给弗雷尔·亚历山德松。",
-      "source_url": "https://sports.yahoo.com/college-football/articles/swansea-boss-lucky-man-williams-160118137.html",
-      "publish_time": "2026-11-29T16:01:18+00:00",
-      "category": "football_intl",
+      "id": "nba-b4f1b4fa6cc7",
+      "title": "卢卡·东契奇 reveals he sent ‘private email’ to fan who shoved Lakers star",
+      "summary": "卢卡·东契奇 explained why he reached out to the fan who shoved him at Frost Bank Center on Friday — and made it clear to…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-reveals-sent-private-052012898.html",
+      "publish_time": "2026-12-01T05:20:12+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-41f6636612e9",
-      "title": "了解在皇家马德里输给阿拉维斯这场比赛中，穆里尼奥的战术赌博如何适得其反",
-      "summary": "何塞·穆里尼奥的执教能力毋庸置疑，但他重返皇家马德里并不意味着他的每一个决定都是正确的。周六在圣地亚哥·伯纳乌球场以 2-1 输给阿拉维斯……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/understanding-tactical-gamble-backfired-jose-160000808.html",
-      "publish_time": "2026-11-29T16:00:00+00:00",
-      "category": "football_intl",
+      "id": "nba-fa4fd6bbb91a",
+      "title": "卢卡·东契奇 delivers unforgettable birthday gift with courtside giveaway",
+      "summary": "卢卡·东契奇 has certainly had his fair share of moments interacting with fans attending games this season. Monday night’…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-delivers-unforgettable-birthday-034740299.html",
+      "publish_time": "2026-12-01T03:47:40+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-1d466fa3bcec",
-      "title": "意甲联赛官方阵容：罗马对蒙扎",
-      "summary": "多尼尔·马伦和罗德里戈·莫拉将重返首发阵容，罗马渴望在对阵古斯塔沃·瓦雷拉执教的不可预测的蒙扎时积蓄势头。比赛将于格林尼治标准时间17:00在罗马的奥林匹克体育场开球……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/serie-official-line-ups-roma-155600720.html",
-      "publish_time": "2026-11-29T15:56:00+00:00",
-      "category": "football_intl",
+      "id": "nba-c01d7a27f4a6",
+      "title": "卢卡·东契奇 and Lakers can't match Rockets' fourth-quarter surge in loss",
+      "summary": "卢卡·东契奇 finishes with 26 points, but the Lakers can't keep up with the Houston Rockets, dropping another game to one…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-cant-match-032900528.html",
+      "publish_time": "2026-12-01T03:29:00+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-8833e5b3a472",
-      "title": "意甲 | 萨索洛 0-0 那不勒斯：阿莱格里令人失望的平局",
-      "summary": "萨索洛在本赛季首次零封对手，结束了六连败的颓势。而那不勒斯在经历这场令人失望的平局和最后时刻的点球大战后，本赛季仍未能在意甲联赛中取得两连胜。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/serie-sassuolo-0-0-napoli-155300509.html",
-      "publish_time": "2026-11-29T15:53:00+00:00",
-      "category": "football_intl",
+      "id": "nba-a9f1d2efbc59",
+      "title": "NBA, Spurs make final call after 卢卡·东契奇 intervenes in fan-shove saga",
+      "summary": "卢卡·东契奇 reached out to the fan who pushed him in San Antonio.",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-spurs-final-call-luka-022348354.html",
+      "publish_time": "2026-12-01T02:23:48+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-ba3a18ec83de",
-      "title": "报道：利物浦球星因失宠即将离队",
-      "summary": "随着特雷·尼奥尼的合同决定即将做出，利物浦正在权衡瑞安·格拉文贝赫的未来。利物浦正面临一个重要的中场决定，瑞安·格拉文贝赫的长期未来正受到新的审视，而特雷……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/report-liverpool-star-set-depart-155000257.html",
-      "publish_time": "2026-11-29T15:50:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-ebae54d44d3f",
-      "title": "国米主帅苏西奇：“罗马队非常强大，但我们更强大。”",
-      "summary": "这是一场竞争激烈的意甲联赛，没有人愿意丢掉重要的积分。昨天，拉齐奥和国际米兰都成功取得了胜利。首先，拉齐奥在都灵以 2-1 获胜，然后是国际米兰……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/inter-sucic-roma-very-strong-154800384.html",
-      "publish_time": "2026-11-29T15:48:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-d526d8656d40",
-      "title": "卡迪夫城在德比战中失利，现实残酷无情",
-      "summary": "卡迪夫城在与斯旺西城的比赛中以 0-3 落败，球队阵容深度不足的问题暴露无遗，其防守也被称为“拙劣”。",
-      "source_url": "https://sports.yahoo.com/college-football/articles/reality-bites-pathetic-cardiff-derby-154637062.html",
-      "publish_time": "2026-11-29T15:46:37+00:00",
-      "category": "football_intl",
+      "id": "nba-5e60d122c565",
+      "title": "Vanessa Bryant denies claim that she didn't want 勒布朗·詹姆斯 at Kobe's memorial",
+      "summary": "Vanessa Bryant dened she had a role in 勒布朗·詹姆斯 not attending Kobe Bryant's memorial in Feburary 2020 after Bryant d…",
+      "source_url": "https://sports.yahoo.com/nba/articles/vanessa-bryant-denies-claim-she-011212563.html",
+      "publish_time": "2026-12-01T01:12:12+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -5721,90 +5803,6 @@
       "summary": "In one corner, there’s the 6-foot-8 Slovenian superstar 卢卡·东契奇 who recently surpassed Michael Jordan for the best s…",
       "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-versus-victor-wembanyama-180852006.html",
       "publish_time": "2026-11-27T18:08:52+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2d55c60f5957",
-      "title": "洛杉矶湖人队对阵圣安东尼奥马刺队：如何观看今晚的NBA比赛：在哪里观看直播、开赛时间等",
-      "summary": "如何观看今晚马刺对湖人的比赛——即使没有有线电视。",
-      "source_url": "https://sports.yahoo.com/nba/article/los-angeles-lakers-vs-san-antonio-spurs-how-to-watch-tonights-nba-game-where-to-stream-start-time-and-more-165046872.html",
-      "publish_time": "2026-11-27T16:50:46+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8ab19b5d8ddf",
-      "title": "Fantasy Basketball 周末主播：Matisse Thybulle 为湖人队严密防守",
-      "summary": "Matisse Thybulle 将带领 10 名选手在本周末进行直播。",
-      "source_url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-matisse-152322612.html",
-      "publish_time": "2026-11-27T15:23:22+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-32871bace6a9",
-      "title": "密尔沃基雄鹿队对阵底特律活塞队赛事预览与讨论帖：是时候重回正轨了",
-      "summary": "密尔沃基雄鹿队将在第四场NBA杯比赛中迎战阵容不整的底特律活塞队。",
-      "source_url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-detroit-pistons-150000186.html",
-      "publish_time": "2026-11-27T15:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-26133801fef9",
-      "title": "老鹰队的第二阵容正在为球队注入活力",
-      "summary": "老鹰队从替补席上的几名球员那里得到了巨大的贡献。",
-      "source_url": "https://sports.yahoo.com/nba/articles/hawks-second-unit-giving-team-141133021.html",
-      "publish_time": "2026-11-27T14:11:33+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-5ced16ea2c18",
-      "title": "Dunker Spot感恩节邮件袋",
-      "summary": "Nekias Duncan 和 Steve Jones 回答 NBA 和 WNBA 读者来信中的问题。",
-      "source_url": "https://sports.yahoo.com/nba/article/dunker-spot-thanksgiving-mailbag-140000784.html",
-      "publish_time": "2026-11-27T14:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-892547c93b31",
-      "title": "尼克斯公告：“有时，你的大脑或身体只需要一秒钟”",
-      "summary": "如果您冰箱里还有剩菜，恭喜您。这意味着您今天可以庆祝两次。首先，尼克斯队战胜了热火队。然后，再享用一轮热过的火鸡、芝士通心粉和土豆泥。这是昨天的帖子，稍稍补充了几段引言。迈克·布朗谈尼克斯队仍然 […]",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-haven-t-arrived-153000186.html",
-      "publish_time": "2026-11-27T13:50:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-cb361e9e1dd3",
-      "title": "恩比德出场成疑，布朗缺席，76人队将客场挑战步行者队，迎来NBA杯关键对决",
-      "summary": "周五晚上，76人队将迎来另一场NBA杯小组赛，他们将客场挑战印第安纳步行者队，但将缺少杰伦·布朗，也可能缺少乔尔·恩比德。",
-      "source_url": "https://sports.yahoo.com/nba/articles/embiid-questionable-brown-sixers-visit-133627651.html",
-      "publish_time": "2026-11-27T13:36:27+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7294,86 +7292,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-nba-2cd4cc06e168",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "克利夫兰骑士",
-      "away_team": "印第安纳步行者",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718226",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-36db9fa0f202",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "费城76人",
-      "away_team": "孟菲斯灰熊",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718227",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-80fbda1994db",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "迈阿密热火",
-      "away_team": "亚特兰大老鹰",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718228",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-0860187d72ef",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "芝加哥公牛",
-      "away_team": "纽约尼克斯",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718229",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-b169898c2e35",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "休斯顿火箭",
-      "away_team": "多伦多猛龙",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718230",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-f3774dd05d3e",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "菲尼克斯太阳",
-      "away_team": "洛杉矶快船",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718231",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-ff3a3175bc0e",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "波特兰开拓者",
-      "away_team": "明尼苏达森林狼",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718232",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-8d46265da312",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "金州勇士",
-      "away_team": "犹他爵士",
-      "match_time": "2026-12-01T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718233",
-      "tags": []
-    },
-    {
       "id": "mp-nba-84dcee0b3dfb",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7481,6 +7399,86 @@
       "away_team": "多伦多猛龙",
       "match_time": "2026-12-02T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/21718247",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-e482e1be6917",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "皇家社会",
+      "away_team": "皇家马德里",
+      "match_time": "2026-12-02T18:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-0dc087333210",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "利物浦",
+      "away_team": "桑德兰",
+      "match_time": "2026-12-02T19:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-e482ece140da",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "赫尔城",
+      "away_team": "诺丁汉森林",
+      "match_time": "2026-12-02T19:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-807a4a09a046",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "切尔西",
+      "away_team": "水晶宫",
+      "match_time": "2026-12-02T19:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-5235f75ceb81",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "曼城",
+      "away_team": "利兹联",
+      "match_time": "2026-12-02T19:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-7dbd0d934260",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "阿斯顿维拉",
+      "away_team": "埃弗顿",
+      "match_time": "2026-12-02T20:15:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-7306afc5e02a",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "布伦特福德",
+      "away_team": "阿森纳",
+      "match_time": "2026-12-02T20:15:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-420d8ea7b2c4",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "纽卡斯尔联",
+      "away_team": "曼联",
+      "match_time": "2026-12-02T20:15:00Z",
+      "source_url": "https://www.football-data.org/",
       "tags": []
     }
   ]
