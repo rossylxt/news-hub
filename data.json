@@ -1,6 +1,126 @@
 {
-  "generated_at": "2026-12-05T02:21:10.584673+00:00",
+  "generated_at": "2026-12-05T13:07:36.719054+00:00",
   "news": [
+    {
+      "id": "ai_cn-f1018bf3c824",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "source_url": "https://www.qbitai.com/2026/12/515552.html",
+      "publish_time": "2026-12-05T09:22:59+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-2f9977451e71",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "source_url": "https://www.qbitai.com/2026/12/515539.html",
+      "publish_time": "2026-12-05T09:19:34+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-542798f14705",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary": "1999年，Agent就得有记忆了",
+      "source_url": "https://www.qbitai.com/2026/12/515519.html",
+      "publish_time": "2026-12-05T09:13:19+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-d2907acbee62",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "source_url": "https://www.qbitai.com/2026/12/515507.html",
+      "publish_time": "2026-12-05T09:05:18+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8f3ce027043b",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "source_url": "https://www.qbitai.com/2026/12/515458.html",
+      "publish_time": "2026-12-05T07:43:14+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5b2bd0c6d0cb",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "source_url": "https://www.qbitai.com/2026/12/515422.html",
+      "publish_time": "2026-12-05T05:18:55+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5ab95cf05d7f",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "source_url": "https://www.qbitai.com/2026/12/515393.html",
+      "publish_time": "2026-12-05T05:16:43+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-879030f098b5",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "source_url": "https://www.qbitai.com/2026/12/515122.html",
+      "publish_time": "2026-12-05T05:13:53+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-09cd03d8ad7a",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "summary": "AI解题就像直接抄答案",
+      "source_url": "https://www.qbitai.com/2026/12/515109.html",
+      "publish_time": "2026-12-05T02:55:22+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8af1239e2bfd",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "source_url": "https://www.qbitai.com/2026/12/515097.html",
+      "publish_time": "2026-12-05T02:22:46+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-f6bd5d7da7b8",
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -835,126 +955,6 @@
       "summary": "倒计时两周，报名从速！",
       "source_url": "https://www.qbitai.com/2026/11/513091.html",
       "publish_time": "2026-11-27T02:56:03+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-d94209d6369f",
-      "title": "乾崑共创者计划发布：加入乾崑生态，共创出行未来！",
-      "summary": "11月26日，“乾崑生态 共赴热爱”华为乾崑生态大会在广州南沙体育馆举行。",
-      "source_url": "https://www.qbitai.com/2026/11/513087.html",
-      "publish_time": "2026-11-27T02:19:12+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-7cc2e98f4e33",
-      "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
-      "summary": "担心课题被AI抢先，该怎么办？",
-      "source_url": "https://www.qbitai.com/2026/11/513075.html",
-      "publish_time": "2026-11-27T02:03:10+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-866913760f13",
-      "title": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-      "summary": "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-      "source_url": "https://www.qbitai.com/2026/11/513021.html",
-      "publish_time": "2026-11-26T13:56:01+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-bb30abfceae4",
-      "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
-      "summary": "还得是科班尖子生",
-      "source_url": "https://www.qbitai.com/2026/11/512981.html",
-      "publish_time": "2026-11-26T12:39:08+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-5df83c9574cc",
-      "title": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
-      "summary": "全栈方案破解工业机器人连续作业难题",
-      "source_url": "https://www.qbitai.com/2026/11/512972.html",
-      "publish_time": "2026-11-26T10:07:55+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-e5c332b24f8e",
-      "title": "极客公园创新大会 2027 全议程公布！",
-      "summary": "今天，IF 2027 全议程揭晓。",
-      "source_url": "https://www.qbitai.com/2026/11/512952.html",
-      "publish_time": "2026-11-26T08:19:20+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-e98c43ecd1ab",
-      "title": "报名最后2天｜AI浪潮之中，来认识创造未来的人",
-      "summary": "12月6日，WAIC将携手第六届“海聚英才”全球创新创业峰会，把这场关于“人”的讨论带回现场。",
-      "source_url": "https://www.qbitai.com/2026/11/512942.html",
-      "publish_time": "2026-11-26T07:36:04+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-ebd7b4e74e53",
-      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "summary": "30秒一镜到底，可自动编排镜头",
-      "source_url": "https://www.qbitai.com/2026/11/512916.html",
-      "publish_time": "2026-11-26T06:41:23+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-8e96f862a1ae",
-      "title": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-      "summary": "李斌坦言：不做AI变革可能活不下去",
-      "source_url": "https://www.qbitai.com/2026/11/512897.html",
-      "publish_time": "2026-11-26T03:23:35+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-46283fc345de",
-      "title": "沈向洋刚讲了好多AI非共识啊",
-      "summary": "“灵巧手是人类最后的尊严”",
-      "source_url": "https://www.qbitai.com/2026/11/512840.html",
-      "publish_time": "2026-11-26T03:13:16+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -3878,6 +3878,306 @@
       ]
     },
     {
+      "id": "football_intl-4eeacad21a1d",
+      "title": "🎥 最后一次训练，德比大战激情燃烧！300名多特蒙德死忠球迷为球队加油助威",
+      "summary": "鲁尔德比将于周日重返德甲赛场，两队目前所处的位置几乎截然相反。多特蒙德正在为榜首位置而战，而沙尔克04则在为……而战。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/derby-fever-final-training-300-125200000.html",
+      "publish_time": "2026-12-05T12:52:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-02a436b12402",
+      "title": "🚨 拉明缺席，但一名关键球员回归巴萨阵容",
+      "summary": "巴塞罗那已公布汉斯·弗里克为今晚西甲第 15 轮在 Spotify 诺坎普球场与塞尔塔的比赛所选的大名单。除了拉明·亚马尔的缺席外，弗里克还将缺少……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/no-lamine-key-player-returns-125100524.html",
+      "publish_time": "2026-12-05T12:51:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-1522d084def2",
+      "title": "阿斯顿维拉为前锋在 1 月离队敞开大门",
+      "summary": "关于塔米·亚伯拉罕转会的最新消息：阿斯顿维拉考虑在1月放人阿斯顿维拉准备在1月的转会窗口听取对塔米·亚伯拉罕的报价，那不勒斯和瓦伦西亚已经与俱乐部进行了联系……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/aston-villa-open-doors-forward-125000465.html",
+      "publish_time": "2026-12-05T12:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-929b0f938e26",
+      "title": "英超联赛：切尔西领先利物浦，曼联遭遇抗议",
+      "summary": "关注周六七场英超联赛的实时文字报道、BBC电台解说和最终比分。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/premier-league-chelsea-host-liverpool-103709438.html",
+      "publish_time": "2026-12-05T12:47:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-7437e66bbd3e",
+      "title": "📸 VAR 呢？范戴克对韦尔贝克的铲球，可能判罚点球",
+      "summary": "在切尔西与利物浦的比赛开场几分钟，维吉尔·范戴克从身后铲倒丹尼·韦尔贝克，后者向裁判示意要求判罚点球。裁判示意没有犯规，引发了争议。VAR很快驳回了……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/wheres-var-van-dijks-challenge-124500947.html",
+      "publish_time": "2026-12-05T12:45:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-053dc0419a50",
+      "title": "尤文图斯在卡巴尔受伤后盯上了曼城的弃将艾特-努里",
+      "summary": "尤文图斯正在考虑在1月签下曼城左后卫拉扬·艾特-努里，此前他们失去了因长期伤病而缺阵的胡安·卡巴尔。正如TuttoMercatoWeb所指出的，卡巴尔在……的中场休息时被换下。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/juventus-eye-man-city-outcast-123500729.html",
+      "publish_time": "2026-12-05T12:35:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-a21e0d4bd052",
+      "title": "已确认：巴塞罗那对阵塞尔塔的球员名单 | 西甲第 15 轮",
+      "summary": "巴塞罗那将于今晚晚些时候在Spotify诺坎普球场迎战塞尔塔维戈，希望将他们在西甲积分榜榜首的领先优势扩大到9分。在对阵克劳迪奥·希拉尔德斯执教的球队的比赛之前……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-squad-list-face-123100397.html",
+      "publish_time": "2026-12-05T12:31:00+00:00",
+      "category": "football_intl",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-957ee23b729e",
+      "title": "比赛将走向何方？- Wilder",
+      "summary": "谢菲尔德联队主教练克里斯·怀尔德（Chris Wilder）对在球队与西汉姆联队1-1战平的比赛中将贾菲特·坦甘加（Japhet Tanganga）罚下的决定提出质疑。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/where-game-going-wilder-123033633.html",
+      "publish_time": "2026-12-05T12:30:33+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-5265ec066075",
+      "title": "🎥 曼联球迷抗议活动使与考文垂的比赛面临威胁",
+      "summary": "在曼联与考文垂的英超对决前，紧张气氛正在加剧。尽管足球总监杰森·威尔科克斯已离职，但球迷们仍在继续抨击老特拉福德……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/man-utd-fan-protests-put-122900185.html",
+      "publish_time": "2026-12-05T12:29:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-bd40be88ef85",
+      "title": "如果恩德里克留在皇家马德里，米兰将物色替代人选",
+      "summary": "如果米兰无法在1月份从皇家马德里挖走恩德里克，他们已经准备好了替代人选。据Calciomercato.com援引转会记者马泰奥·莫雷托的报道，红黑军团至少有……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/milan-identify-alternatives-endrick-stays-122000373.html",
+      "publish_time": "2026-12-05T12:20:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f208877f6996",
+      "title": "巴塞罗那在奥尔莫和费尔明进入首发阵容后取得了令人瞩目的成功率，这为弗里克解决了拉明·亚马尔缺阵的问题。",
+      "summary": "随着拉明·亚马尔将缺席即将到来的西甲对阵塞尔塔·维戈的比赛，巴塞罗那主教练汉斯·弗里克不得不寻找潜在的解决方案，其中一个方案就是让丹尼·奥尔莫和费尔明·洛佩斯首发……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-impressive-success-rate-olmo-121000811.html",
+      "publish_time": "2026-12-05T12:10:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-9e273706a120",
+      "title": "尽管在穆里尼奥手下出场机会减少，但皇家马德里后卫仍无意在 1 月离队——罗马诺",
+      "summary": "尽管在何塞·穆里尼奥手下失去了首发位置，但登泽尔·邓弗里斯仍决心在皇家马德里为自己的位置而战。这位荷兰后卫无意在1月份离队……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-defender-no-plans-121000616.html",
+      "publish_time": "2026-12-05T12:10:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-08ac3e87b7f6",
+      "title": "为什么米兰认为他们可以签下曼联的布鲁诺·费尔南德斯",
+      "summary": "米兰认为他们有真正机会签下布鲁诺·费尔南德斯，而与鲁本·阿莫林重聚是他们考虑的一个重要因素。据《罗马体育报》报道，曼联队长……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/why-milan-believe-land-man-120500581.html",
+      "publish_time": "2026-12-05T12:05:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-d188a9abfd2a",
+      "title": "曼联抗议：球迷在杰森·威尔科克斯被解雇后明确了下一个目标",
+      "summary": "饱受诟病的威尔科克斯已与曼联协商解约，球迷们呼吁俱乐部进行更多变革",
+      "source_url": "https://sports.yahoo.com/soccer/articles/man-utd-protest-fans-clear-120417428.html",
+      "publish_time": "2026-12-05T12:04:17+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f7d3ae240884",
+      "title": "埃泽敞开心扉，谈论他与阿尔特塔的关系",
+      "summary": "阿森纳中场球员透露了阿尔特塔对他的了解，以及他们经常进行的谈话如何影响了他的比赛。摄影：Alex Pantling/Getty Images埃贝雷奇·埃泽认为，他与阿尔特塔的关系……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/eze-opens-relationship-arteta-120100942.html",
+      "publish_time": "2026-12-05T12:01:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-950beecdc365",
+      "title": "如何观看曼联对阵考文垂城的直播：流媒体、电视、球队消息、预测",
+      "summary": "周六，保级形势严峻的曼联希望在老特拉福德球场保住安全分数，并把新晋升的考文垂城拉近一些。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/watch-manchester-united-vs-coventry-120000268.html",
+      "publish_time": "2026-12-05T12:00:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-3c253114bf83",
+      "title": "除了无情的进球能力之外，埃尔林·哈兰德还能如何帮助曼城？",
+      "summary": "埃尔林·哈兰德在曼城的第五个赛季：接下来会怎样？！恩佐·马雷斯卡认为，埃尔林·哈兰德是一位出色的领袖，并分享了这位前锋在曼城队中扮演的重要角色……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/erling-haaland-help-manchester-city-120000377.html",
+      "publish_time": "2026-12-05T12:00:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-4ad6b4636e4e",
+      "title": "国际米兰距离与迪马尔科续约仅一步之遥：详情",
+      "summary": "国际米兰即将与费德里科·迪马尔科达成新合同，这将使这位边后卫在俱乐部效力至2030年。据TuttoMercatoWeb援引L’Interista的报道，国际米兰已经开始……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/inter-step-away-dimarco-renewal-115000838.html",
+      "publish_time": "2026-12-05T11:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-af5b8d70e6e9",
+      "title": "桑德兰请回老帅扭转赛季初的颓势",
+      "summary": "桑德兰在1月转会计划成形之际，雷吉斯·勒布里斯在泰恩-威尔德比前夕重返球队桑德兰在备战泰恩-威尔德比时，既显得脆弱，又表现出一种奇异的韧性。积分榜……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/sunderland-back-manager-turn-around-115000810.html",
+      "publish_time": "2026-12-05T11:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f74d609d0b1d",
+      "title": "距离巴西还有一场比赛——爱尔兰共和国能否晋级世界杯？",
+      "summary": "队长凯蒂·麦卡贝 (Katie McCabe) 表示，如果爱尔兰共和国能在周六的附加赛中战胜波兰，从而连续两届晋级世界杯，那将是“非常了不起的成就”。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/one-game-brazil-republic-ireland-100941718.html",
+      "publish_time": "2026-12-05T11:49:38+00:00",
+      "category": "football_intl",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-a2d47d177178",
+      "title": "巴塞罗那标志性人物塞尔吉奥·布斯克茨将路易斯·恩里克视为自己的教练榜样：“他手下的所有球员都会积极奔跑。”",
+      "summary": "谈到巴塞罗那传奇的中场，不可能不赞叹塞尔吉奥·布斯克茨的伟大——他不仅数十年来守护着球队的防线，而且始终忠于……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-icon-sergio-busquets-names-114600236.html",
+      "publish_time": "2026-12-05T11:46:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-02f708d414fe",
+      "title": "伯恩与纽卡斯尔的合同延长至 2028 年夏季",
+      "summary": "纽卡斯尔联队队长丹·伯恩与俱乐部签下新合同，直至 2028 年夏季。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/burn-extends-newcastle-deal-until-114128035.html",
+      "publish_time": "2026-12-05T11:41:28+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-35bb2c8c11aa",
+      "title": "📺 电视直播：周六英超、德甲和巴塞罗那的精彩赛事！",
+      "summary": "女子友谊赛03:00 - 日本对巴西 - Globo、SporTV 和 YouTube（GE TV）17:10 - 法国对摩洛哥 - Disney+德甲联赛 - 第 12 轮英超联赛 - 第 14 轮09:30 - 切尔西对利物浦 - ES…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/tv-premier-league-bundesliga-barcelona-114100230.html",
+      "publish_time": "2026-12-05T11:41:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-73435225fa2a",
+      "title": "拜仁盯上凯奥·若热；尤文图斯能从这笔转会中赚多少钱？",
+      "summary": "尤文图斯可能会因拜仁慕尼黑对其前锋凯奥·若热的兴趣而获利，这要归功于他们在2024年出售他时加入的一个条款。据TuttoMercatoWeb援引Fussballt……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/bayern-target-kaio-jorge-much-113500898.html",
+      "publish_time": "2026-12-05T11:35:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-b766b63f5e65",
+      "title": "尽管转会延迟，皇家马德里仍对从曼联引进加布里埃尔·加尔西亚·德·维加一事保持冷静态度",
+      "summary": "尽管在正式确认这名小将的转会方面出现延误，但皇家马德里仍有信心从曼联签下JJ·加布里埃尔。据《阿斯报》报道，协议已经……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-remain-calm-over-113400007.html",
+      "publish_time": "2026-12-05T11:34:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "football_intl-89612d29ddc3",
       "title": "AC米兰准备为皇家马德里前锋支付8000万欧元，球员已同意转会",
       "summary": "据DAZN的记者马泰奥·莫雷托报道，AC米兰准备在1月份的转会窗口斥资高达8000万欧元签下皇家马德里前锋恩德里克，这是一个重大进展。这位20岁的……",
@@ -4538,300 +4838,348 @@
       ]
     },
     {
-      "id": "football_intl-48bff10a0faa",
-      "title": "为什么曼城没有因维克托·久基耶雷斯的手球而被判“显而易见”的点球？",
-      "summary": "约克雷斯用手臂挡住了约什科·格瓦迪奥尔的头球，他的手臂抬得很高，且远离身体，但VAR裁定，这位前锋当时正准备迎接身体接触，因此手臂处于自然位置。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/why-were-man-city-denied-184742179.html",
-      "publish_time": "2026-11-29T21:28:32+00:00",
-      "category": "football_intl",
+      "id": "nba-7d2221a83b1c",
+      "title": "CSR周末战士",
+      "summary": "这是专为您准备的全新周末开放话题。",
+      "source_url": "https://sports.yahoo.com/general/articles/csr-weekend-warriors-121536772.html",
+      "publish_time": "2026-12-05T12:15:36+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-20be8dfa8f7f",
-      "title": "视频：德泽尔比在热刺新闻发布会上对亚特兰大球迷的反应",
-      "summary": "周日，罗伯托·德泽尔比在热刺的新闻发布会上与一位老对手面对面，他似乎并不太在意。这位热刺主教练注意到某处有一个熟悉的标志……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/watch-zerbi-reaction-atalanta-fan-211900935.html",
-      "publish_time": "2026-11-29T21:19:00+00:00",
-      "category": "football_intl",
+      "id": "nba-f54ebaaf3aaa",
+      "title": "YouTube 金牌视频：Michael Cooper 谈论 Cooper Flagg",
+      "summary": "据我们所知，从未有人这样评价过弗拉格。",
+      "source_url": "https://sports.yahoo.com/nba/articles/youtube-gold-michael-cooper-goes-111600186.html",
+      "publish_time": "2026-12-05T11:16:00+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-48de3d518dcc",
-      "title": "科里蒂巴对弗拉门戈：致命的🔟号、决定性的守门员和焦点射手",
-      "summary": "本周日（29日），库托·佩雷拉体育场迎来了精彩的比赛，31080名球迷到场观战。为了争夺2027年南美杯的参赛资格，科里蒂巴与卫冕冠军弗拉门戈队苦战，最终以2:2战平。巴西……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/coritiba-v-flamengo-lethal-decisive-210700525.html",
-      "publish_time": "2026-11-29T21:07:00+00:00",
-      "category": "football_intl",
+      "id": "nba-7f1f5f7e9cdb",
+      "title": "观察：76人队在关键时刻保持完美表现，战胜灰熊队",
+      "summary": "凭借周二晚上的胜利，76人队在关键时刻的战绩提升至13胜0负。",
+      "source_url": "https://sports.yahoo.com/nba/articles/observations-sixers-stay-perfect-clutch-172935151.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-be3e21e93f55",
-      "title": "奥格斯堡的法比安·里德尔（Fabian Rieder）即使在以 0-4 惨败后仍坚持高标准：“我们踢得不好。”",
-      "summary": "德甲联赛目前排名第三的进攻火力来自曼努埃尔·鲍姆（Manuel Baum）执教的奥格斯堡足球俱乐部。这支来自巴伐利亚州施瓦本地区富格尔城的球队在周日以4-0大胜十人……，将联赛进球数增加到27个。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/augsburg-fabian-rieder-insists-high-210600065.html",
-      "publish_time": "2026-11-29T21:06:00+00:00",
-      "category": "football_intl",
+      "id": "nba-12c9230352b9",
+      "title": "76人队13胜0负的开局是特例，但并非侥幸",
+      "summary": "76人队在关键时刻的成功并非侥幸。",
+      "source_url": "https://sports.yahoo.com/nba/articles/sixers-13-0-clutch-start-111942169.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-d4f2fa49253b",
-      "title": "托尼对拉齐奥夺冠发表看法，并指出佛罗伦萨必须解决的问题",
-      "summary": "卢卡·托尼认为拉齐奥可以梦想赢得意甲冠军，他以莱斯特城夺得英超冠军为例，证明一切皆有可能。据TuttoMercatoWeb报道，这位前意大利前锋……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/toni-gives-lazio-scudetto-verdict-210100556.html",
-      "publish_time": "2026-11-29T21:01:00+00:00",
-      "category": "football_intl",
+      "id": "nba-628402e2e544",
+      "title": "为什么乔尔·恩比德在重回巅峰状态的同时又重新享受起了篮球的乐趣",
+      "summary": "“我只是很高兴能每晚都来，和这些队友在一起。”恩比德说道。",
+      "source_url": "https://sports.yahoo.com/nba/articles/why-joel-embiid-enjoying-basketball-151630439.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-14f28023a183",
+      "title": "老鹰队的压力如何决定76人队在NBA杯四分之一决赛中的命运",
+      "summary": "老鹰队迫使对手犯错的频率在NBA中名列前茅。76人队的控球能力几乎是全联盟最强的。",
+      "source_url": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-5bef71f25e7b",
+      "title": "“Barlow式打法”如何为星光熠熠的76人队带来优势",
+      "summary": "在2026-27赛季的前五场比赛中，Dominick Barlow在边缘地带发挥了重要作用。",
+      "source_url": "https://sports.yahoo.com/nba/articles/barlow-stuff-gives-star-laden-125000087.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-93e148942516",
+      "title": "残阵76人横扫掘金后的观察",
+      "summary": "即使没有接近他们首选轮换阵容的球员，76人队还是横扫了掘金队。",
+      "source_url": "https://sports.yahoo.com/nba/articles/observations-depleted-sixers-steamroll-nuggets-173048653.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-10185fef1b2e",
+      "title": "76 人队在 NBA 杯征程中不敌老鹰队后的一些观察",
+      "summary": "76人队在NBA杯的征程于周五晚在亚特兰大结束。",
+      "source_url": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-7440dafdfae9",
+      "title": "NBA 杯四分之一决赛：对阵表、赛程和观赛方式",
+      "summary": "八支杯赛争冠球队中有七支在淘汰赛开始时占据了前六名的季后赛席位。",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-9e51e9bad3db",
+      "title": "勒布朗日志第7期：披风、半场高抛球和沃伦叔叔",
+      "summary": "詹姆斯完成了他在76人队的首个三双，练习了锁定另一场胜利的投篮，并缅怀了沃伦·巴菲特。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-64de86e2ca06",
+      "title": "76人队击败雄鹿队，以3-0领先，恩比德拿下三双后的观察",
+      "summary": "周六晚上，76人队在Xfinity Mobile体育馆击败雄鹿队，战绩提升至3-0。",
+      "source_url": "https://sports.yahoo.com/articles/observations-sixers-beat-bucks-move-220632710.html",
+      "publish_time": "2026-12-05T07:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2921808889ae",
+      "title": "Mikel Brown Jr.的出色表现为篮网队阵容注入了活力",
+      "summary": "新秀米卡尔·布里奇斯二世似乎真的不辜负篮网队在6月的选秀中用第六顺位选秀权选中他的期望。",
+      "source_url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-strong-play-065234160.html",
+      "publish_time": "2026-12-05T06:52:34+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-e3c7d943fdc8",
+      "title": "马刺队以激动人心的胜利击败独行侠队，晋级NBA杯半决赛",
+      "summary": "马刺的四位明星球员在不同时刻大放异彩，带领球队取得胜利。",
+      "source_url": "https://sports.yahoo.com/nba/articles/spurs-advance-nba-cup-semifinals-063808853.html",
+      "publish_time": "2026-12-05T06:38:08+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-988d150861d2",
+      "title": "数据盘点：独行侠以129-122不敌圣安东尼奥马刺队的4个关键数字",
+      "summary": "在他们有史以来的第一场NBA杯淘汰赛中，独行侠被卫冕的西部联盟冠军淘汰出局。",
+      "source_url": "https://sports.yahoo.com/nba/articles/stats-rundown-4-numbers-know-061300301.html",
+      "publish_time": "2026-12-05T06:13:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-471b85a52317",
+      "title": "独行侠对阵马刺的最终比分：达拉斯在NBA杯中以122比129不敌圣安东尼奥",
+      "summary": "达拉斯队在落后 17 分后奋起直追，但在 NBA 杯四分之一决赛中不敌马刺队",
+      "source_url": "https://sports.yahoo.com/nba/articles/mavericks-vs-spurs-final-score-053651612.html",
+      "publish_time": "2026-12-05T05:36:51+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-dff8e1d63f4d",
+      "title": "圣安东尼奥对达拉斯，最终比分：马刺队以 129-122 战胜小牛队，取得杯赛三连胜并晋级",
+      "summary": "本赛季，马刺队在 Fox、Castle 和 Harper 的带领下，取得了对达拉斯队的第三场连胜。",
+      "source_url": "https://sports.yahoo.com/nba/articles/san-antonio-vs-dallas-final-053340156.html",
+      "publish_time": "2026-12-05T05:33:40+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-5b1de30941f0",
+      "title": "NBA 杯：维克托·文班亚马砍下 40 分，马刺队在四分之一决赛中力克独行侠队",
+      "summary": "马刺队将连续第二年晋级NBA杯半决赛。",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-spurs-hold-off-mavericks-behind-40-points-from-victor-wembanyama-in-quarterfinal-win-052104420.html",
+      "publish_time": "2026-12-05T05:21:04+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-51cd5af6d96e",
+      "title": "76人队钟声敲响：76人队在比赛后期表现不佳，被淘汰出局",
+      "summary": "在季后赛般的氛围中，76人队被老鹰队逆转了领先优势？我以前看过那部电影。",
+      "source_url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-sixers-sputter-042556478.html",
+      "publish_time": "2026-12-05T04:25:56+00:00",
+      "category": "nba",
       "is_important": true,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-78fd81c6a67b",
-      "title": "表现出色的伯恩茅斯正崭露头角，成为欧冠联赛的争冠球队",
-      "summary": "在击败富勒姆、取得英超六连胜后，伯恩茅斯能否打破现有格局，在本赛季晋级欧冠？",
-      "source_url": "https://sports.yahoo.com/soccer/articles/impressive-bournemouth-emerging-champions-league-200035673.html",
-      "publish_time": "2026-11-29T20:56:12+00:00",
-      "category": "football_intl",
+      "id": "nba-e105e6b6e56c",
+      "title": "看老鹰队嘲讽勒布朗·詹姆斯，76人队在NBA杯四分之一决赛中获胜",
+      "summary": "亚特兰大老鹰队在 NBA 杯四分之一决赛中上演大逆转，并借此嘲讽了勒布朗·詹姆斯和费城 76 人队。",
+      "source_url": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
+      "publish_time": "2026-12-05T04:14:35+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-7fc4b9fe0d71",
-      "title": "恩佐·费尔南德斯在曼城“恶人”得分后幸灾乐祸于阿森纳的愤怒",
-      "summary": "恩佐·费尔南德斯（Enzo Fernandez）在这场紧张激烈的比赛中成为焦点，但他下半场的进球恰恰说明了曼城主帅为何对他如此青睐。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/hated-arsenal-adored-maresca-enzo-200456265.html",
-      "publish_time": "2026-11-29T20:50:49+00:00",
-      "category": "football_intl",
+      "id": "nba-4dcf95ffd9b5",
+      "title": "战绩不佳的尼克斯队开始从乔什·哈特身上看到希望的迹象",
+      "summary": "教练只能希望Josh Hart在回到球场时还能保持状态。",
+      "source_url": "https://sports.yahoo.com/nba/articles/struggling-knicks-starting-see-signs-041020802.html",
+      "publish_time": "2026-12-05T04:10:20+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-21e033403e45",
-      "title": "阿森纳与曼城的比赛以争议性方式结束，这正是英超联赛的缩影。",
-      "summary": "阿森纳2-2曼城：这场在酋酋体育场上演的惊心动魄的比赛充满了意外、戏剧性和争议，这些话题将在接下来几天内成为人们关注的焦点，但足球本身又如何呢？",
-      "source_url": "https://sports.yahoo.com/soccer/articles/contentious-end-arsenal-man-city-204610725.html",
-      "publish_time": "2026-11-29T20:46:10+00:00",
-      "category": "football_intl",
+      "id": "nba-d349e857001e",
+      "title": "对于Mikel Brown Jr.来说，这关乎于想要跻身于“伟大人物”之列。",
+      "summary": "在纽约，一切都与明星光环有关……",
+      "source_url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-wanting-among-032811853.html",
+      "publish_time": "2026-12-05T03:28:11+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-5a0260043362",
-      "title": "莱比锡RB的克里斯托弗·鲍姆加特纳在2-2平局后向弗赖堡致敬：“他们很厉害，但厉害得酷劲十足、积极向上。”",
-      "summary": "周日在欧罗巴公园体育场举行的德甲联赛中，弗赖堡体育俱乐部与莱比锡RB以 2-2 的惊险比分战平，赛后双方表现出充分的相互尊重。尤利安·舒斯特尔的弗赖堡队和……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/rb-leipzig-christoph-baumgartner-salutes-204600753.html",
-      "publish_time": "2026-11-29T20:46:00+00:00",
-      "category": "football_intl",
+      "id": "nba-bf2a8d6154ae",
+      "title": "乔尔·恩比德坦率地谈论了他过去的几个赛季：“我不想和篮球扯上关系”",
+      "summary": "乔尔·恩比德想退出。",
+      "source_url": "https://sports.yahoo.com/nba/articles/joel-embiid-gets-brutally-candid-032258394.html",
+      "publish_time": "2026-12-05T03:22:58+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-c579215e99ef",
-      "title": "米兰不会放弃对皇马前锋的追逐：穆里尼奥会松口吗？",
-      "summary": "据《体育快报》援引《体育报》的报道，皇家马德里主教练何塞·穆里尼奥已排除1月份转会的可能性，但AC米兰仍不愿放弃对巴西前锋恩德里克（Endrick）的兴趣……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/milan-won-t-quit-chase-204500961.html",
-      "publish_time": "2026-11-29T20:45:00+00:00",
-      "category": "football_intl",
+      "id": "nba-7c7d9e8c50f4",
+      "title": "NBA 杯胜者与败者：文班亚马、马刺队继续前进；老鹰队毁了勒布朗的大好日子",
+      "summary": "NBA 杯四分之一决赛于 12 月 4 日星期五开赛，当天将上演 76 人对老鹰和马刺对独行侠的两场比赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-vintage-031101994.html",
+      "publish_time": "2026-12-05T03:11:01+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-7cb6de43d572",
-      "title": "内马尔职业生涯进球数突破 500 个，桑托斯队战胜维多利亚队 📹",
-      "summary": "本周日（29日），在桑托斯于巴拉达奥体育场以3-2战胜维多利亚的比赛中，内马尔的职业生涯进球数突破了500大关。这位球星通过一记精准的任意球，将球踢入卢卡斯·阿坎霍把守的球门死角，打进了他的第500个进球……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/neymar-scores-500th-career-goal-204400792.html",
-      "publish_time": "2026-11-29T20:44:00+00:00",
-      "category": "football_intl",
+      "id": "nba-b97be2ae0bac",
+      "title": "湖人队第二年小前锋正与膝伤作斗争，有一点很明确：卡梅伦·卡尔现在是新秀。",
+      "summary": "Adou Thiero 已不再是新秀，他将这个头衔严格地归于 Cameron Carr。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-second-forward-battling-knee-030939723.html",
+      "publish_time": "2026-12-05T03:09:39+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-a6c4c55524bf",
-      "title": "尽管有英超球队感兴趣，但米兰对西塞续约充满信心",
-      "summary": "尽管英超联赛对这名年轻前锋的兴趣与日俱增，但米兰仍有信心与阿尔法乔·西塞（Alphadjo Cissè）达成新合同。据法布里齐奥·罗马诺（Fabrizio Romano）通过MilanNews24报道，红黑军团……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/milan-confident-ciss-renewal-despite-203900437.html",
-      "publish_time": "2026-11-29T20:39:00+00:00",
-      "category": "football_intl",
+      "id": "nba-0eb3f212772b",
+      "title": "老鹰队以 107-98 击败 76 人队，晋级 NBA 杯半决赛",
+      "summary": "亚伦·威金斯投进了一个关键的第四节三分球。",
+      "source_url": "https://sports.yahoo.com/nba/articles/hawks-advance-nba-cup-semifinals-025905280.html",
+      "publish_time": "2026-12-05T02:59:05+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-df24ee56f4e6",
-      "title": "📋 国际体育会和雷德布尔布拉甘蒂诺的巴甲对决阵容",
-      "summary": "本周日（29日），贝拉-里奥体育场将迎来一场具有决赛意义的夜晚。国际队和布拉甘蒂诺红牛队将于巴西利亚时间下午6:30交锋。这场比赛是2026年巴西足球甲级联赛第37轮的赛事。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/internacional-red-bull-bragantino-line-203700639.html",
-      "publish_time": "2026-11-29T20:37:00+00:00",
-      "category": "football_intl",
+      "id": "nba-43c78d6cb755",
+      "title": "老鹰队逆袭，76人队在NBA杯四分之一决赛中崩盘",
+      "summary": "尽管勒布朗·詹姆斯拼尽全力，但亚特兰大老鹰队还是淘汰了76人队，因为费城队在NBA杯比赛的第四节崩盘。",
+      "source_url": "https://sports.yahoo.com/nba/articles/hawks-rally-76ers-collapse-nba-025733467.html",
+      "publish_time": "2026-12-05T02:57:33+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-f657c7ae3409",
-      "title": "切尔西放弃斯特拉斯堡路线，转而签下17岁天才：这是正确的决定吗？",
-      "summary": "据《体育见证报》援引《非洲足球报》的报道，切尔西已与布基纳法索的卡斯卡德体育足球俱乐部达成协议，直接签下该俱乐部的小将穆罕默德·宗戈。这名进攻型中场球员……",
-      "source_url": "https://sports.yahoo.com/college-sports/articles/chelsea-scrap-strasbourg-route-17-203000366.html",
-      "publish_time": "2026-11-29T20:30:00+00:00",
-      "category": "football_intl",
+      "id": "nba-844859e8ade0",
+      "title": "老鹰队在 NBA 杯四分之一决赛中从落后 13 分的局面中奋起直追，以 107-98 战胜 76 人队",
+      "summary": "在第三节过半时，76人队领先13分，随后老鹰队开始发起最后的攻势。",
+      "source_url": "https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-win-over-76ers-in-nba-cup-quarterfinals-034940526.html",
+      "publish_time": "2026-12-05T02:44:17+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-7dc916edddcb",
-      "title": "🎨 纯粹的艺术：周日的德比战、火箭般的射门和匪夷所思的进球；观看并投票",
-      "summary": "本周日（29日）还有很多比赛要进行，但我们已经看到了三场精彩绝伦的比赛——两场在欧洲足球赛场，一场在巴西足球甲级联赛。比如，拉明·亚马尔打进了这粒不同寻常的进球……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/pure-art-sundays-olimpico-rocket-202200946.html",
-      "publish_time": "2026-11-29T20:22:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-8f88bd95fa75",
-      "title": "曼城俱乐部已就周日晚与阿森纳2-2平局的裁判争议发表声明。",
-      "summary": "米克尔·阿尔特塔的英超冠军球队在酋长球场迎战状态不佳的曼城，希望在 12 月前将与恩佐·马雷斯卡球队的积分差距拉大到 9 分。一场精彩绝伦的四……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/man-city-issue-club-statement-201900124.html",
-      "publish_time": "2026-11-29T20:19:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-e1b18370dbf7",
-      "title": "迪奥曼德 8.5 分，姆巴佩 8.0 分 | 皇家马德里 1-2 阿拉维斯：球员评分",
-      "summary": "皇家马德里在本赛季遭遇了第三场失利，他们以 0-2 落后于阿拉维斯，最终只扳回 1 球。这同样发生在……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/diomande-8-5-mbappe-8-201800963.html",
-      "publish_time": "2026-11-29T20:18:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-1e79397f1ca6",
-      "title": "皇家马德里 1-2 阿拉维斯：赛事回顾 | 西甲联赛",
-      "summary": "皇家马德里令人瞩目的10连胜势头不幸在对阵阿拉维斯队时戛然而止，而后者并非人们眼中的强敌。雪上加霜的是，这场失利发生在……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-1-2-deportivo-201700520.html",
-      "publish_time": "2026-11-29T20:17:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-563a8080aaa6",
-      "title": "埃弗顿面临12月1260万英镑阿根廷球员的召回：租借是否值得冒险？",
-      "summary": "据《体育见证》报道，埃弗顿将于12月决定是否接受竞技俱乐部在1月提出的查理·阿尔卡拉斯租借报价。这位23岁的球员对拉辛俱乐部的接触做出了积极的回应……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/everton-face-december-call-12-201500981.html",
-      "publish_time": "2026-11-29T20:15:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-64cdecdb9973",
-      "title": "💯 多特蒙德陷入混乱！勒沃库森明星以里程碑式进球令多特蒙德大吃一惊",
-      "summary": "他将目光瞄准了德甲联赛的最佳射手奖。勒沃库森的帕特里克·希克目前进球如麻。而在与多特蒙德的强强对话中，药厂有望再次……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/bvb-disarray-bayer-star-stuns-201400530.html",
-      "publish_time": "2026-11-29T20:14:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-482759d15555",
-      "title": "视频：科洛·穆阿尼在科莫对阵尤文图斯的比赛中开场 5 分钟就被罚下场",
-      "summary": "在今晚科莫与尤文图斯的意甲对决中，兰达尔·科洛·穆阿尼在比赛开始仅5分钟就因对亚历克斯·瓦莱的报复性犯规被直接出示红牌。您可以……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/video-kolo-muani-sees-red-201000078.html",
-      "publish_time": "2026-11-29T20:10:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-6a1cae0fa032",
-      "title": "加斯佩里尼：“我之所以来到罗马，是因为弗里德金家族以及他们将球队带到巅峰的雄心。”",
-      "summary": "以下是罗马队主教练詹·皮耶罗·加斯佩里尼在4-0战胜蒙扎队后的新闻发布会上的发言。关于弗里德金家族在体育场的观赛： “所以，真正重要的是……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/gasperini-m-roma-because-friedkins-200400302.html",
-      "publish_time": "2026-11-29T20:04:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-70effb1c4831",
-      "title": "科洛·穆阿尼情绪失控，上场五分钟后被罚下场 😱",
-      "summary": "这可不是“球队”的思维方式……本周日晚，意大利将上演一场争夺欧冠资格的激烈对决：科莫主场迎战尤文图斯！比赛刚进行到第五分钟，对决……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/kolo-muanis-bizarre-meltdown-sent-200400004.html",
-      "publish_time": "2026-11-29T20:04:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-4b0a44207375",
-      "title": "帕利克的博尔纳·索萨在德甲赛场上再次大放异彩",
-      "summary": "前斯图加特边后卫博尔纳·索萨在德甲的复苏势头正盛。这位克罗地亚国脚在夏季以租借形式从水晶宫回归德国足坛……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/palace-borna-sosa-burns-bright-200100583.html",
-      "publish_time": "2026-11-29T20:01:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-ce0a594b97d0",
-      "title": "巴塞罗那面临 1 月份的后防问题：拉玛西亚的瑰宝亚历克斯·坎波斯能否成为答案？",
-      "summary": "经过一个夏天，巴塞罗那未能解决后防问题，本赛季，这个问题已成为汉斯·弗利克面临的棘手难题。伤病、表现不稳定以及……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-face-january-defensive-la-200000175.html",
-      "publish_time": "2026-11-29T20:00:00+00:00",
-      "category": "football_intl",
+      "id": "nba-4d5010901770",
+      "title": "76人队在下半场的进攻哑火，杯赛之旅以不敌老鹰队告终",
+      "summary": "Tyrese Maxey表现不佳，76人队的进攻在下半场哑火。",
+      "source_url": "https://sports.yahoo.com/nba/articles/sixers-offense-goes-ice-cold-024136834.html",
+      "publish_time": "2026-12-05T02:41:36+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -4843,6 +5191,246 @@
       "summary": "Before 贾伦·布伦森 was an NBA champion, he was just a kid attending Adlai E. Stevenson High School in Lincolnshire, Il…",
       "source_url": "https://sports.yahoo.com/nba/articles/jalen-brunson-says-simple-piece-021231138.html",
       "publish_time": "2026-12-05T02:12:31+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-5a5b354cfb79",
+      "title": "NBA 杯篮球赛即将开赛：圣安东尼奥马刺队对阵达拉斯独行侠队",
+      "summary": "如果今晚获胜，马刺队将晋级杯赛西部决赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/time-nba-cup-basketball-san-020000435.html",
+      "publish_time": "2026-12-05T02:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-f19b0aca234c",
+      "title": "勒布朗·詹姆斯的一个微妙举动提醒布朗尼·詹姆斯，他并不孤单",
+      "summary": "在短暂的NBA生涯中，布朗尼·詹姆斯一直备受关注，但有时球员需要被提醒，他们有亲人的支持。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lebron-james-subtle-gesture-offers-014635476.html",
+      "publish_time": "2026-12-05T01:46:35+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-5663cdea3b24",
+      "title": "独行侠对阵马刺的赛事预览和伤病报告更新：对冠军的尊重从这里开始",
+      "summary": "随着NBA杯赛的临近，I-35德比战正方兴未艾",
+      "source_url": "https://sports.yahoo.com/nba/articles/mavericks-vs-spurs-preview-injury-013000280.html",
+      "publish_time": "2026-12-05T01:30:00+00:00",
+      "category": "nba",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-9abd8074f6df",
+      "title": "Ziaire Williams 将出人意料的时刻转化为湖人队双赢的局面",
+      "summary": "谈到Ziaire Williams时，湖人队主教练J·J·雷迪克不禁脱口而出“我靠”。",
+      "source_url": "https://sports.yahoo.com/nba/articles/ziaire-williams-turns-surprising-moment-011023669.html",
+      "publish_time": "2026-12-05T01:10:23+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-6bcbfaf10f9f",
+      "title": "老鹰队后卫卢·多尔特在NBA杯四分之一决赛对阵76人队时受伤",
+      "summary": "亚特兰大老鹰队的主要防守球员之一卢根茨·多尔特在NBA杯四分之一决赛中明显肩膀受伤。",
+      "source_url": "https://sports.yahoo.com/nba/articles/hawks-guard-lu-dort-injured-010440546.html",
+      "publish_time": "2026-12-05T01:04:40+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-a08c131b9c65",
+      "title": "斯蒂芬·库里自 11 月初斜肌撕裂以来首次参加训练，即将复出",
+      "summary": "库里自 11 月 11 日以来一直没有上场，但即将回归。",
+      "source_url": "https://sports.yahoo.com/nba/article/stephen-curry-practices-for-first-time-since-tearing-oblique-muscle-in-early-november-nearing-return-005751092.html",
+      "publish_time": "2026-12-05T00:57:51+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-c9b3d9f1e847",
+      "title": "斯蒂芬·库里回归引发NBA传奇之子“超人”式赞誉",
+      "summary": "加里·佩顿在从斜肌拉伤中康复后的首次训练后接受了记者的采访。金州勇士队的更衣室里议论纷纷，原因就是斯蒂芬……",
+      "source_url": "https://sports.yahoo.com/nba/articles/stephen-curry-return-draws-superman-002603121.html",
+      "publish_time": "2026-12-05T00:26:03+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-de567a48764b",
+      "title": "国王队的老将因同时卷入3起争议事件而炮轰队友",
+      "summary": "对于萨克拉门托国王队来说，这周过得相当不凡。国王队在本赛季开局2胜19负的战绩下于周四解雇了主教练道格·克里斯蒂，他们长期以来一直在努力寻找……",
+      "source_url": "https://sports.yahoo.com/nba/articles/kings-veteran-puts-teammates-blast-001052587.html",
+      "publish_time": "2026-12-05T00:10:52+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-306c2da6f122",
+      "title": "在经历“非常令人沮丧”的伤病后，阿杜·蒂耶罗正努力争取进入湖人队的轮换阵容",
+      "summary": "阿杜·蒂耶罗（Adou Thiero）运气不佳。由于左膝肿胀，他错过了湖人队的大部分训练营和赛季初的比赛，这阻碍了这位二年级前锋的进步。Thiero……",
+      "source_url": "https://sports.yahoo.com/nba/articles/adou-thiero-makes-strides-join-000400361.html",
+      "publish_time": "2026-12-05T00:04:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-ba9a3de5a925",
+      "title": "尼克斯队正在体会到卫冕的艰难",
+      "summary": "在伤病、疲劳和能量不足的困扰下，想要一路轻松挺进季后赛并不容易。",
+      "source_url": "https://sports.yahoo.com/nba/articles/knicks-learning-hard-repeat-000203349.html",
+      "publish_time": "2026-12-05T00:02:03+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-6c223a2543f4",
+      "title": "湖人队的交易提议将填补巨大空缺，在4支球队的大交易中送走布朗尼·詹姆斯",
+      "summary": "虽然湖人队似乎是NBA中最好的球队之一，但在阵容方面仍有改进的空间。休赛期进行了大规模的……",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-trade-pitch-fill-gaping-235845602.html",
+      "publish_time": "2026-12-04T23:58:45+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-1822d8ff9200",
+      "title": "湖人队如何在比赛间隙的休息日平衡休息与训练",
+      "summary": "Collin Sexton最近在三分球方面遇到了一些困难，前几天他凌晨3:30就去了健身房，但仍然得到了充分的休息。以下是原因和方法。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-balance-rest-workouts-days-235251027.html",
+      "publish_time": "2026-12-04T23:52:51+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-f475390bcacf",
+      "title": "斯蒂芬·库里表现出色，但勇士队明星面临着“更艰巨”的考验",
+      "summary": "斯蒂芬·库里重返篮球场的第一步已经完成。在库里于周五的训练中完成了他的第一次全队对抗赛后，史蒂夫·科尔提供了最新消息……",
+      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-responds-well-return-234520822.html",
+      "publish_time": "2026-12-04T23:45:20+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-292c0ea7ba3d",
+      "title": "狄龙·布鲁克斯承认交易德章泰·默里是必要的：“我们需要一个狠角色。”",
+      "summary": "太阳队本周完成了一笔交易，从鹈鹕队换来了前全明星后卫德章泰·默里、2033年第二轮选秀权以及2032年第二轮选秀权互换，以换取杰伦·格林。",
+      "source_url": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
+      "publish_time": "2026-12-04T23:24:17+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-97562f266c9f",
+      "title": "Collin Sexton谈到他的黎明前投篮训练：“我试图找回手感。”",
+      "summary": "科林·塞克斯顿希望扭转局面。因此，在湖人队周三晚上从新奥尔良飞回主场后，他前往湖人队的训练馆投篮，在那里他……",
+      "source_url": "https://sports.yahoo.com/nba/articles/collin-sexton-predawn-shooting-session-230343805.html",
+      "publish_time": "2026-12-04T23:03:43+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-e66e05f0b61e",
+      "title": "76人客场对阵老鹰，NBA杯：开赛时间、电视转播、流媒体直播、电台直播、赛事讨论串",
+      "summary": "与东部领头羊进行的大型单败淘汰赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/76ers-hawks-nba-cup-start-230000546.html",
+      "publish_time": "2026-12-04T23:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-8f2ee07d2664",
+      "title": "J·J·雷迪克 澄清了湖人首发球员在对阵雷霆的比赛中的伤情",
+      "summary": "马蒂斯·蒂布尔的状况如何？",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-starter-injury-status-thunder-220552902.html",
+      "publish_time": "2026-12-04T22:05:52+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-321e5f158c5b",
+      "title": "湖人队的新老板之一在训练场上与 J·J·雷迪克 和 Rob Pelinka 一起出现",
+      "summary": "湖人队回到洛杉矶短暂休整，然后将再次踏上征程，迎战雷霆队。",
+      "source_url": "https://sports.yahoo.com/nba/articles/one-lakers-owners-spotted-practice-213428867.html",
+      "publish_time": "2026-12-04T21:34:28+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2dd6689e2ee5",
+      "title": "MMBets本周焦点赛事：NBA杯败者出局",
+      "summary": "达拉斯能否最终击败马刺？",
+      "source_url": "https://sports.yahoo.com/betting/articles/mmbets-game-week-loser-leaves-213000879.html",
+      "publish_time": "2026-12-04T21:30:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-1c502b92fe05",
+      "title": "Sophie Cunningham 以“简单”的视角解读卢卡·东契奇的比赛，令人眼前一亮",
+      "summary": "WNBA老将Sophie Cunningham是世界上最具争议性的女子篮球运动员之一，这主要源于她敢于直言不讳。她畅所欲言地谈论了洛杉矶……",
+      "source_url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-turns-heads-simple-212010327.html",
+      "publish_time": "2026-12-04T21:20:10+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -5203,594 +5791,6 @@
       "summary": "在过去 10 个月里首次遭遇四连败期间，尼克斯队在防守问题日益严峻的情况下，每场比赛平均让对手投进 46 个三分球。",
       "source_url": "https://sports.yahoo.com/nba/articles/knicks-3-point-defense-gone-011932512.html",
       "publish_time": "2026-12-04T01:19:32+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-29da3a16556a",
-      "title": "尼克斯正试图摆脱莫名其妙的“低迷”——现在是他们重振旗鼓的机会",
-      "summary": "自1958年以来，只有四位卫冕冠军在前22场比赛中的战绩比这更差。",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-trying-break-inexplicable-funk-011038558.html",
-      "publish_time": "2026-12-04T01:10:38+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-abb1a7a76f1e",
-      "title": "骑士队对公牛队比赛帖",
-      "summary": "骑士队将力争终结四连败。",
-      "source_url": "https://sports.yahoo.com/nba/articles/cavs-bulls-game-thread-010000263.html",
-      "publish_time": "2026-12-04T01:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-7149d131521f",
-      "title": "国王队总经理斯科特·佩里寻求“责任和结构”，回应了关于马利克·蒙克拒绝上场的报道",
-      "summary": "据ESPN报道，蒙克拒绝参加周一的比赛。他还被禁赛周三的比赛，并被处以“最低”罚款。",
-      "source_url": "https://sports.yahoo.com/nba/article/kings-gm-scott-perry-seeks-accountability-and-structure-addresses-report-of-malik-monk-refusing-to-enter-game-000629071.html",
-      "publish_time": "2026-12-04T00:06:29+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-af65f0726994",
-      "title": "SEC与LSU达成协议，在球员资格争议后避免了开除威胁",
-      "summary": "根据联盟和学校的声明，该协议包括“旨在解决问题严重性的有意义的措施”。",
-      "source_url": "https://sports.yahoo.com/college-sports/articles/sec-lsu-strike-deal-avert-221255570.html",
-      "publish_time": "2026-12-03T23:32:50+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3fd25848898b",
-      "title": "热火讨论中的向导",
-      "summary": "亚当·卡波恩（Adam Caporn）担任临时主教练的首场比赛未能如愿，球队以115-103不敌状态低迷的夏洛特黄蜂队。这场失利是奇才队在最近14场比赛中的第11场失利，但责任并不在于这位44岁的主教练，他才刚刚在48小时前接任主教练职务。…",
-      "source_url": "https://sports.yahoo.com/nba/articles/wizards-heat-discussion-230000820.html",
-      "publish_time": "2026-12-03T23:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d99e621b7ead",
-      "title": "国王队老板在13年内解雇了第9位主教练。他是否会再次向勇士队寻求继任者？",
-      "summary": "国王队解雇了主教练，这意味着球队老板将聘请一位曾在勇士队工作过的人。",
-      "source_url": "https://sports.yahoo.com/nba/articles/kings-owner-fires-9th-head-223526753.html",
-      "publish_time": "2026-12-03T22:35:26+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-4136800f0b7c",
-      "title": "国王队解雇了道格·克里斯蒂，但NBA最差的球队还有更大的问题",
-      "summary": "鉴于萨克拉门托人才匮乏，规划前进道路仍然是一项挑战。",
-      "source_url": "https://sports.yahoo.com/nba/article/the-kings-fired-doug-christie-but-the-nbas-worst-team-has-bigger-problems-223242052.html",
-      "publish_time": "2026-12-03T22:32:42+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-6050f58d7cc9",
-      "title": "杰伦·布朗, Dean Wade remain out for Sixers Cup quarterfinal vs. Hawks",
-      "summary": "Most of the Sixers will return to the lineup for their Cup showdown, but 杰伦·布朗 and Dean Wade will miss their fift…",
-      "source_url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-remain-222634927.html",
-      "publish_time": "2026-12-03T22:26:34+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-7aedb205f16a",
-      "title": "鹈鹕队、德章泰·穆雷以及近期 NBA 历史上最糟糕经历之一的悲惨结局",
-      "summary": "过去几年里，新奥尔良市接连做出错误的决策。",
-      "source_url": "https://sports.yahoo.com/nba/article/the-pelicans-dejounte-murray-and-a-miserable-ending-to-one-of-the-worst-experiences-in-recent-nba-memory-220414162.html",
-      "publish_time": "2026-12-03T22:04:14+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-6b2b117d1067",
-      "title": "尼克·纳斯本赛季开局势头强劲",
-      "summary": "教练也是球队取得成功的 一个重要原因。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nick-nurse-season-off-great-220000087.html",
-      "publish_time": "2026-12-03T22:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b541d438f8d8",
-      "title": "NBA 杯淘汰赛预告、分析：深入解析文班亚马的马刺队对阵弗拉格的小牛队，以及更多内容",
-      "summary": "孟菲斯对阵波特兰可能是本周末最精彩的比赛。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-knockout-round-preview-211153735.html",
-      "publish_time": "2026-12-03T21:11:53+00:00",
-      "category": "nba",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-770d12b2f76e",
-      "title": "汤姆·蒂博多是有望成为国王队下一任主教练的“有力”候选人",
-      "summary": "汤姆·蒂博多（Tom Thibodeau）可能正在为重返NBA教练席做准备。",
-      "source_url": "https://sports.yahoo.com/nba/articles/tom-thibodeau-strong-candidate-kings-210248634.html",
-      "publish_time": "2026-12-03T21:02:48+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c8652987217f",
-      "title": "路易斯安那州立大学在与联盟会面后将继续作为“信誉良好的成员”留在东南联盟，威尔·韦德预计将被停职",
-      "summary": "该协议是在路易斯安那州立大学男子篮球队教练让已签约职业合同的球员 RJ Luis Jr. 上场比赛之后达成的。",
-      "source_url": "https://sports.yahoo.com/college-football/breaking-news/article/lsu-to-remain-in-sec-as-a-member-in-good-standing-after-meeting-with-conference-will-wade-expected-to-be-suspended-015331115.html",
-      "publish_time": "2026-12-03T20:52:11+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b8640e6e5802",
-      "title": "贾斯汀·埃德华兹在 2026-27 赛季迎来首个标志性时刻",
-      "summary": "在76人对阵掘金的比赛中，球队遭遇减员，这位效力球队第三年的前锋挺身而出，表现出色。",
-      "source_url": "https://sports.yahoo.com/nba/articles/justin-edwards-provides-first-signature-204555014.html",
-      "publish_time": "2026-12-03T20:45:55+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b3dfb6afeb0d",
-      "title": "在国王队解雇他之后，道格·克里斯蒂分享了肺腑之言：“这真是一种荣幸。”",
-      "summary": "萨克拉门托国王队已同意于12月3日与主教练道格·克里斯蒂（Doug Christie）分道扬镳。克里斯蒂在社交媒体上分享了一条饱含深情的信息。",
-      "source_url": "https://sports.yahoo.com/nba/articles/doug-christie-shares-heartfelt-message-204359150.html",
-      "publish_time": "2026-12-03T20:43:59+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-ff45705442da",
-      "title": "国王队解雇主教练凸显勇士队交易可能性",
-      "summary": "国王队解雇主教练的举动可能会再次引发有关金州勇士队的交易传闻。",
-      "source_url": "https://sports.yahoo.com/nba/articles/kings-coach-firing-highlights-warriors-201247602.html",
-      "publish_time": "2026-12-03T20:12:47+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-a7cd0e17b463",
-      "title": "约基奇在丹佛的未来、鹈鹕-太阳交易以及NBA杯赛前瞻，由AM Hoops（又名Casey Keirnan）为您带来",
-      "summary": "KOC 和 Casey Kiernan 展望 NBA 杯四分之一决赛。",
-      "source_url": "https://sports.yahoo.com/nba/article/jokics-future-in-denver-pelicans-suns-trade--nba-cup-preview-with-am-hoops-aka-casey-keirnan-200818521.html",
-      "publish_time": "2026-12-03T20:08:18+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3ec3a86c75a1",
-      "title": "2026 年 NBA 杯投注选择、赔率：我喜欢的四分之一决赛对阵投注、期货投注",
-      "summary": "我们的NBA让分盘专家将分析他最看好的NBA杯四分之一决赛投注。",
-      "source_url": "https://sports.yahoo.com/nba/betting/article/2026-nba-cup-picks-odds-best-bets-for-quarterfinal-matchups-futures-wagers-i-like-200010925.html",
-      "publish_time": "2026-12-03T20:00:10+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c902481372bf",
-      "title": "湖人队表现不佳的后卫在客场胜利后于凌晨 3 点 30 分发帖，引发关注",
-      "summary": "周三晚上，湖人队以129-123击败鹈鹕队，在取得这场亟需的胜利后，他们直接飞回了洛杉矶。Collin Sexton 在最近的比赛中总共得到 17 分……",
-      "source_url": "https://sports.yahoo.com/nba/articles/struggling-lakers-guard-3-30-192722293.html",
-      "publish_time": "2026-12-03T19:27:22+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-768d8fd4050d",
-      "title": "76人队何时会填补最后一个阵容名额？",
-      "summary": "76人队很快将在第一档薪资空间下有足够的空间来填补他们最后一个阵容名额。他们什么时候会这样做？",
-      "source_url": "https://sports.yahoo.com/nba/articles/sixers-fill-last-roster-spot-190247769.html",
-      "publish_time": "2026-12-03T19:02:47+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-bcca7ca5b307",
-      "title": "在对阵鹈鹕队的胜利中发挥关键作用后，湖人队对 Ziaire Williams 大加赞赏。",
-      "summary": "周三，威廉姆斯在下半场拿下本赛季最高的20分中的18分。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-had-lots-praise-ziaire-185353039.html",
-      "publish_time": "2026-12-03T18:53:53+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2cdd8f527261",
-      "title": "J·J·雷迪克 turns to unlikely Lakers hero after two weeks on the bench",
-      "summary": "J·J·雷迪克 made made multiple changes to the playing rotation that had a positive impact.",
-      "source_url": "https://sports.yahoo.com/nba/articles/jj-redick-turns-unlikely-lakers-180034486.html",
-      "publish_time": "2026-12-03T18:00:34+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2782cb6466ae",
-      "title": "卢卡·东契奇 has priceless reaction to learning what’s ahead for Lakers",
-      "summary": "卢卡·东契奇 received good news Wednesday night.",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-priceless-reaction-learning-172540136.html",
-      "publish_time": "2026-12-03T17:25:40+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-e50c139d458a",
-      "title": "Lakers makes change for 卢卡·东契奇 that ‘paid off’ in dominant performance",
-      "summary": "J·J·雷迪克 made a change to the Lakers' rotation that paid off.",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-makes-change-luka-doncic-064606545.html",
-      "publish_time": "2026-12-03T06:46:06+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-30982e6d3d67",
-      "title": "卢卡·东契奇 has another record-setting night amid MVP race",
-      "summary": "卢卡·东契奇 continued his historic start to the NBA season. He finished with 45 points, 12 rebounds, 11 assists and five…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-another-record-setting-042431562.html",
-      "publish_time": "2026-12-03T04:24:31+00:00",
-      "category": "nba",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3c0c707dbe5d",
-      "title": "卢卡·东契奇's triple-double helps Lakers defeat the Pelicans",
-      "summary": "卢卡·东契奇 has 45 points, 12 rebounds and 11 assists in Lakers' victory over the New Orleans Pelicans.",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncics-triple-double-helps-035950304.html",
-      "publish_time": "2026-12-03T03:59:50+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-95798f273201",
-      "title": "比赛预览：圣安东尼奥马刺队对阵多伦多猛龙队",
-      "summary": "马刺队面对中距离投篮的阴影",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-080000968.html",
-      "publish_time": "2026-12-02T08:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-85e612db49dd",
-      "title": "斯蒂芬·库里将于周五和周六参加对抗训练",
-      "summary": "他即将归来。",
-      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-scrimmage-friday-saturday-074356859.html",
-      "publish_time": "2026-12-02T07:43:56+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-420ce93a00aa",
-      "title": "NBA 决赛比分：森林狼 113，开拓者 104",
-      "summary": "在全队的共同努力下，森林狼队有六名球员得分上双，从而帮助球队取得了至关重要的客场胜利。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-final-score-wolves-113-073747399.html",
-      "publish_time": "2026-12-02T07:37:47+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3f400d17c817",
-      "title": "在尼克斯队惨败给公牛队的比赛中，穆罕默德·迪亚瓦拉是为数不多的亮点之一",
-      "summary": "在这场否则会很糟糕的比赛中，Mohamed Diawara 的表现是一线希望。",
-      "source_url": "https://sports.yahoo.com/nba/articles/mohamed-diawara-delivers-one-few-073008766.html",
-      "publish_time": "2026-12-02T07:30:08+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3d726d0ed235",
-      "title": "犹他爵士队对金州勇士队回顾：一场改变赛季的逆转胜利",
-      "summary": "犹他爵士队战况回顾和最终比分",
-      "source_url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-golden-state-071832933.html",
-      "publish_time": "2026-12-02T07:18:32+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-64a3c1b4c62e",
-      "title": "独行侠对阵奥兰多魔术队时需要关注的3件事",
-      "summary": "奥兰多通过大阵容取得了成功",
-      "source_url": "https://sports.yahoo.com/nba/articles/3-things-watch-mavericks-meet-070758573.html",
-      "publish_time": "2026-12-02T07:07:58+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8d5f5c394f99",
-      "title": "Yaxel Lendeborg，勇士队以 114-110 输给爵士队，惨遭溃败",
-      "summary": "周二晚，金州勇士队在以114-110输给犹他爵士队的比赛中，错失了21分的领先优势。",
-      "source_url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-warriors-collapse-114-062204906.html",
-      "publish_time": "2026-12-02T06:22:04+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-4934c30560aa",
-      "title": "猛龙队主教练达科·拉贾科维奇在输给火箭队后痛斥裁判：“这完全是胡扯。”",
-      "summary": "周二晚 Raptors 以 119-114 输给 Rockets 后，Darko Rajakovic 在痛斥裁判后愤然离场。",
-      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/raptors-coach-darko-rajakovic-rips-officials-after-loss-to-rockets-this-is-complete-bs-062143079.html",
-      "publish_time": "2026-12-02T06:18:54+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-a5d36a27fddd",
-      "title": "勇士队在可能没有斯蒂芬·库里的最后一场比赛中领先21分，但最终输给了爵士队",
-      "summary": "金州勇士队在没有斯蒂芬·库里（斯蒂芬·库里）的情况下，以114-110输给了犹他爵士队，痛失21分的领先优势。库里有望在下一场比赛中复出。",
-      "source_url": "https://sports.yahoo.com/nba/articles/warriors-blow-21-point-lead-061405494.html",
-      "publish_time": "2026-12-02T06:14:05+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-ae82cba177c0",
-      "title": "深入分析骑士队以 124-107 输给步行者队的比赛：骑士队的防守形同虚设",
-      "summary": "“我们的战绩并不反映我们球队的真正实力，这是不可接受的。”",
-      "source_url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-124-107-060926463.html",
-      "publish_time": "2026-12-02T06:09:26+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d8da861a348d",
-      "title": "尼克斯队在输给公牛队的比赛中，整个下半场都没有站上罚球线：“有点令人费解”",
-      "summary": "零。这是尼克斯队周二晚在联合中心以 123-117 负于公牛队下半场获得的罚球数。",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-fail-free-throw-line-055425596.html",
-      "publish_time": "2026-12-02T05:54:25+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2d86e71e219b",
-      "title": "比赛回顾：投篮不准和代价高昂的失误让太阳队在对阵快船队的比赛中以 104-94 落败",
-      "summary": "在快船队让太阳队遭遇四连败的比赛中，达柳斯·加兰德（Darius Garland）砍下28分。",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-recap-poor-shooting-costly-054223830.html",
-      "publish_time": "2026-12-02T05:42:23+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-1dff0a9daaf4",
-      "title": "随着斯蒂芬·库里即将重返赛场，勇士队势头正盛",
-      "summary": "金州勇士队超级巨星斯蒂芬·库里即将重返赛场。以下是金州勇士队在他缺阵期间何时以及如何保持不败。",
-      "source_url": "https://sports.yahoo.com/nba/articles/warriors-roll-steph-curry-nears-045341449.html",
-      "publish_time": "2026-12-02T04:53:41+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8e30513dfc3c",
-      "title": "猛龙的斗志不足以战胜火箭",
-      "summary": "尽管球队失利，斯科蒂·巴恩斯（Scottie Barnes）的39分表现仍引人注目",
-      "source_url": "https://sports.yahoo.com/nba/articles/raptors-fight-isn-t-enough-042346265.html",
-      "publish_time": "2026-12-02T04:23:46+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b7a3e0ea26a0",
-      "title": "尼克斯队在对阵公牛队的比赛中痛失17分领先优势，遭遇三连败",
-      "summary": "尼克斯队在第三节领先 17 分，本应能够在接下来的比赛中完全掌控局面。但他们让领先优势化为乌有，在联合中心以 123-117 落败。",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html",
-      "publish_time": "2026-12-02T04:05:14+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-4f3853a58e0a",
-      "title": "公牛队 123 分，尼克斯队 117 分：精彩投篮、奇怪哨声和糟糕防守的场面",
-      "summary": "唐斯的第 20 次两双功亏一篑，芝加哥队将 17 分的领先优势拱手相让。",
-      "source_url": "https://sports.yahoo.com/nba/articles/bulls-123-knicks-117-scenes-035739663.html",
-      "publish_time": "2026-12-02T03:57:39+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0ab8cd01c072",
-      "title": "76人队警钟敲响：76人队及时苏醒，团结一致战胜灰熊队",
-      "summary": "在整场比赛中大部分时间都感觉落后一步之后，76人队终于在第四节苏醒过来，从落后局面中奋起直追，从灰熊队手中夺得胜利。",
-      "source_url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-sixers-wake-033741400.html",
-      "publish_time": "2026-12-02T03:37:41+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3ecf98bf2304",
-      "title": "老鹰队在迈阿密的大逆转未果，105-100",
-      "summary": "连胜势头被打破。",
-      "source_url": "https://sports.yahoo.com/nba/articles/hawks-grand-theft-effort-falls-031423645.html",
-      "publish_time": "2026-12-02T03:14:23+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-039103a00b11",
-      "title": "球员评分：骑士队对步行者队——多诺万·米切尔火力全开",
-      "summary": "米切尔试图独自拿下第四节。",
-      "source_url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-pacers-025012150.html",
-      "publish_time": "2026-12-02T02:50:12+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-29c18d480a64",
-      "title": "骑士队被步行者队以 124-107 击败，在嘘声中离场",
-      "summary": "Rocket Arena 对自家战队的表现并不满意。",
-      "source_url": "https://sports.yahoo.com/nba/articles/cavs-booed-off-floor-pacers-023609196.html",
-      "publish_time": "2026-12-02T02:36:09+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-f7136d4014db",
-      "title": "湖人首发球员在第一次左手灌篮后进入伤病名单",
-      "summary": "新奥尔良——在周一输给火箭队的比赛中，马蒂斯·蒂布尔遭遇了他NBA生涯中的第一次。这也让他出现在了周三客场比赛的伤病名单上……",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-starter-lands-injury-report-022618510.html",
-      "publish_time": "2026-12-02T02:26:18+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-1d07a515efcb",
-      "title": "泰雷斯·哈利伯顿在缺席 16 场比赛后有限的出场时间内表现出色，步行者队让摇摇欲坠的骑士队再尝败绩",
-      "summary": "泰瑞斯·哈利伯顿 wasn't his All-NBA self Tuesday night in his return from a 16-game injury absence. But he was good eno…",
-      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-plays-well-in-limited-return-from-16-game-absence-as-pacers-hand-reeling-cavs-another-loss-025225333.html",
-      "publish_time": "2026-12-02T02:25:23+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-85b88aa3c37a",
-      "title": "卢卡·东契奇 says fan who shoved him shouldn't be banned for 'one moment'",
-      "summary": "Lakers star 卢卡·东契奇 says he sent an email to the fan that pushed him following the Lakers' loss to the San Antonio S…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-says-fan-shoved-053638105.html",
-      "publish_time": "2026-12-01T05:36:38+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7280,26 +7280,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-c2a24eb441fe",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "切尔西",
-      "away_team": "利物浦",
-      "match_time": "2026-12-05T12:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-916d8cccb22e",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "桑坦德竞技",
-      "away_team": "拉科鲁尼亚",
-      "match_time": "2026-12-05T13:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-fb-b9f1b439e6f2",
       "sport": "football",
       "competition": "意甲",
@@ -7445,6 +7425,16 @@
       "competition": "法甲",
       "home_team": "摩纳哥",
       "away_team": "昂热",
+      "match_time": "2026-12-05T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-f96b170138df",
+      "sport": "football",
+      "competition": "法甲",
+      "home_team": "朗斯",
+      "away_team": "勒阿弗尔",
       "match_time": "2026-12-05T19:45:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
