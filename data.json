@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-06T03:07:50.407942+00:00",
+  "generated_at": "2026-12-06T13:03:59.084863+00:00",
   "news": [
+    {
+      "id": "ai_cn-1f57e7edaf72",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "summary": "Agent框架也有苦涩的教训",
+      "source_url": "https://www.qbitai.com/2026/12/515599.html",
+      "publish_time": "2026-12-06T04:13:24+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-4653a225bc51",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
+      "source_url": "https://www.qbitai.com/2026/12/515585.html",
+      "publish_time": "2026-12-06T04:01:42+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-f1018bf3c824",
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -938,27 +962,99 @@
       ]
     },
     {
-      "id": "ai_cn-14a5133b557f",
-      "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/11/513101.html",
-      "publish_time": "2026-11-27T03:23:25+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-00333832e983",
+      "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "publish_time": "2026-12-05T20:22:40+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-9ecf006609bc",
-      "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
-      "summary": "倒计时两周，报名从速！",
-      "source_url": "https://www.qbitai.com/2026/11/513091.html",
-      "publish_time": "2026-11-27T02:56:03+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-3a1adfac57c7",
+      "title": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+      "summary": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publish_time": "2026-12-05T18:51:03+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-435db3f7d382",
+      "title": "Jensen Huang 不记得了",
+      "summary": "英伟达首席执行官黄仁勋在国会闭门听证会上138次表示“我不记得”，122次表示“我不知道”。",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "publish_time": "2026-12-05T16:45:11+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-6fe36d491058",
+      "title": "在新的SEC备案文件中，随着对黄仁勋的调查仍在进行，Nvidia将矛头指向了自己的高管。",
+      "summary": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publish_time": "2026-12-05T01:29:08+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-17f3daa48d3c",
+      "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "summary": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publish_time": "2026-12-05T00:14:47+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-dd2258af7ac2",
+      "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望芯片",
+      "summary": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "publish_time": "2026-12-04T22:07:35+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-f46bdc2e5157",
+      "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+      "summary": "OpenAI 在其实验室中邀请独立评估员参与的试点项目已经招致了投诉。",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "publish_time": "2026-12-04T21:02:42+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-1ba4725931ac",
+      "title": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
+      "summary": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "publish_time": "2026-12-04T18:52:15+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
       ]
     },
     {
@@ -1819,102 +1915,6 @@
       "summary": "科技界领袖应对黄任复职可能带来的所有问题有清醒的认识。",
       "source_url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
       "publish_time": "2026-11-23T16:57:40+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-a3bc43bbd8d5",
-      "title": "据报道，特朗普曾致电英伟达董事会会议，为黄仁勋的回归发声。",
-      "summary": "“我跟他们谈过了，这么说吧……我让他们相信了，”总统对CNBC表示。",
-      "source_url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-      "publish_time": "2026-11-23T16:39:10+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-910818793cbe",
-      "title": "特朗普支持黄仁勋重返英伟达，并表示美国没有证据证明其存在不当行为",
-      "summary": "总统在为黄仁勋的归国辩护时引用了美国司法部长的说法，同时敦促英伟达继续其出口管制调查。",
-      "source_url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-      "publish_time": "2026-11-23T15:04:01+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-15da0cbca7e4",
-      "title": "随着客户体验领域对人工智能的需求激增，Sierra 的估值在六个月内翻倍至 300 亿美元",
-      "summary": "由Salesforce前联席首席执行官Bret Taylor共同创立的企业客户体验公司Sierra周一表示，该公司已在F轮融资中筹集了17.5亿美元。",
-      "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "publish_time": "2026-11-23T14:43:03+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-00a5cf6a18e4",
-      "title": "Nvidia改变方针，让黄仁勋重返首席执行官职位",
-      "summary": "这一令人震惊的政策逆转得到了美国政府高级官员的支持。",
-      "source_url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-      "publish_time": "2026-11-23T14:21:59+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-ca5d392ce76c",
-      "title": "Notable Capital、GIC和Baillie Gifford如何在Anthropic上市前对其进行大手笔投资",
-      "summary": "三位重要支持者分享了是什么让他们有信心在Anthropic上押注数十亿美元。",
-      "source_url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "publish_time": "2026-11-23T01:25:53+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-772a602107ca",
-      "title": "OpenAI的首席科学家对如何限制人工智能的发展有一些想法",
-      "summary": "要对人工智能的发展设定速度限制，您需要就如何衡量速度达成一致。",
-      "source_url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "publish_time": "2026-11-22T21:14:07+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-9d8fa306d219",
-      "title": "为什么数据中心成为科技巨头遭遇强烈反弹的焦点",
-      "summary": "记者Paris Marx解读他的新书《超大规模》。",
-      "source_url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "publish_time": "2026-11-22T18:08:43+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-f8ce89f0a31b",
-      "title": "Signal限制移动端截屏，以应对人工智能监控带来的“生存威胁”",
-      "summary": "Signal 正在限制用户在其 Android 和 iOS 应用中进行截屏的能力。",
-      "source_url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "publish_time": "2026-11-21T21:37:10+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -3890,6 +3890,102 @@
       ]
     },
     {
+      "id": "football_intl-d84138eeeeb9",
+      "title": "最新消息：巴塞罗那中场球员佩德里将休战 10-15 天；将缺席对阵曼城和马拉加的比赛",
+      "summary": "据《世界体育报》的费兰·马丁内斯报道，巴塞罗那遭遇重创，主力中场佩德里在对阵塞尔塔维戈的比赛中受伤，将缺席10至15天。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/just-barcelona-midfielder-pedri-10-124700217.html",
+      "publish_time": "2026-12-06T12:47:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-7fe594523f65",
+      "title": "格雷泽家族“不怪”球迷感到沮丧，但曼联接下来该怎么办？",
+      "summary": "曼联联席主席阿维·格雷泽（Avi Glazer）谈到了导致周六英超联赛与考文垂的比赛延迟95分钟的抗议活动。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/glazer-doesnt-blame-fans-frustration-120007862.html",
+      "publish_time": "2026-12-06T12:46:42+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-e1a8daf4fe98",
+      "title": "🚨 佩德里因伤将缺席巴萨对曼城的比赛",
+      "summary": "巴塞罗那足球俱乐部已向《世界体育报》和《阿斯报》证实，佩德里因肌肉受伤将休战 10 至 15 天。今天对该球员进行的检查证实其存在轻微的肌肉损伤。这是一个……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/injured-pedri-miss-bar-manchester-124600278.html",
+      "publish_time": "2026-12-06T12:46:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-3f365dfe9bbe",
+      "title": "朴茨茅斯在未来几周必须全力以赴",
+      "summary": "BBC电台索伦特频道（BBC Radio Solent）的朴茨茅斯评论员安德鲁·穆恩（Andrew Moon）对球队输给西布朗的比赛进行了反思，并表示1月份的转会窗口来得还不够快。",
+      "source_url": "https://sports.yahoo.com/general/articles/pompey-dig-deep-coming-weeks-123945954.html",
+      "publish_time": "2026-12-06T12:39:45+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-79592fc125da",
+      "title": "据报道，皇家马德里正在密切关注俱乐部传奇人物克里斯蒂亚诺·罗纳尔多的儿子",
+      "summary": "据Saudi Sport（h/t Madrid Xtra）报道，皇马正在密切关注克里斯蒂亚诺·罗纳尔多之子克里斯蒂亚诺·罗纳尔多·小罗纳尔多的成长情况，这真是一件非常有趣的事。克里斯蒂亚诺·罗纳尔多是皇马队史最佳射手……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-keeping-close-eye-123100000.html",
+      "publish_time": "2026-12-06T12:31:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-6c6e6e9b5851",
+      "title": "塞尔塔维戈主教练承认他的球队无法应对巴塞罗那的强度：“他们更胜一筹。”",
+      "summary": "在汉斯·弗利克的带领下，巴塞罗那已经习惯于以势不可挡的进攻强度压制对手。周六对阵塞尔塔的比赛中，这一点再次显而易见，加泰罗尼亚球队……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/celta-vigo-manager-admits-team-123000280.html",
+      "publish_time": "2026-12-06T12:30:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-cec85a53b4b2",
+      "title": "意大利球员追踪：第 14 轮意甲联赛中有多少名意大利国家队球员出场并进球",
+      "summary": "请查看意大利足球追踪器，了解意甲第14轮所有参赛的意大利球员和进球球员。意甲第14轮于周五开赛，博洛尼亚让罗马遭遇本赛季首场意甲失利……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/italians-tracker-many-azzurri-played-122300664.html",
+      "publish_time": "2026-12-06T12:23:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-8d0a6be952e4",
+      "title": "Real Madrid superstar 基利安·姆巴佩 tops unwanted La Liga statistic for 2026-27",
+      "summary": "基利安·姆巴佩 has been Real Madrid’s primary goalscoring source since the day he arrived at the club, and he has even do…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-superstar-kylian-mbappe-113400294.html",
+      "publish_time": "2026-12-06T11:34:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "football_intl-af10ebb72e2d",
       "title": "跻身伟大球员之列👑埃尔林·哈兰德进入英超历史得分榜前20名",
       "summary": "埃尔林·哈兰德似乎每进一球都能打破纪录，而今天，他又达到了一个新的里程碑。哈兰德将点球踢入右下角，为曼城取得领先……",
@@ -4754,96 +4850,132 @@
       ]
     },
     {
-      "id": "football_intl-73435225fa2a",
-      "title": "拜仁盯上凯奥·若热；尤文图斯能从这笔转会中赚多少钱？",
-      "summary": "尤文图斯可能会因拜仁慕尼黑对其前锋凯奥·若热的兴趣而获利，这要归功于他们在2024年出售他时加入的一个条款。据TuttoMercatoWeb援引Fussballt……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/bayern-target-kaio-jorge-much-113500898.html",
-      "publish_time": "2026-12-05T11:35:00+00:00",
-      "category": "football_intl",
+      "id": "nba-6b77f3069db9",
+      "title": "犹他爵士队对阵密尔沃基雄鹿队：赛事预览、开赛时间、观看方式",
+      "summary": "伤病报告以及如何观看犹他爵士队对阵密尔沃基雄鹿队的比赛",
+      "source_url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-milwaukee-bucks-072655812.html",
+      "publish_time": "2026-12-06T07:26:55+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-b766b63f5e65",
-      "title": "尽管转会延迟，皇家马德里仍对从曼联引进加布里埃尔·加尔西亚·德·维加一事保持冷静态度",
-      "summary": "尽管在正式确认这名小将的转会方面出现延误，但皇家马德里仍有信心从曼联签下JJ·加布里埃尔。据《阿斯报》报道，协议已经……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-remain-calm-over-113400007.html",
-      "publish_time": "2026-12-05T11:34:00+00:00",
-      "category": "football_intl",
+      "id": "nba-2f7bfae1cc1c",
+      "title": "湖人对雷霆前瞻：首次交锋",
+      "summary": "湖人队希望在周日与雷霆队的比赛中扭转局面。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-vs-thunder-preview-first-072605108.html",
+      "publish_time": "2026-12-06T07:26:05+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-89612d29ddc3",
-      "title": "AC米兰准备为皇家马德里前锋支付8000万欧元，球员已同意转会",
-      "summary": "据DAZN的记者马泰奥·莫雷托报道，AC米兰准备在1月份的转会窗口斥资高达8000万欧元签下皇家马德里前锋恩德里克，这是一个重大进展。这位20岁的……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/ac-milan-ready-pay-80-184700937.html",
-      "publish_time": "2026-12-04T18:47:00+00:00",
-      "category": "football_intl",
+      "id": "nba-343f4cceb03d",
+      "title": "灰熊队击败开拓者队，将在首场NBA杯半决赛中对阵马刺队",
+      "summary": "NBA 杯半决赛对阵形势已定：老鹰队、马刺队、凯尔特人队和灰熊队。",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-handle-blazers-will-face-spurs-in-first-nba-cup-semifinal-game-052249472.html",
+      "publish_time": "2026-12-06T05:22:49+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-d4378019d364",
-      "title": "🚨首发阵容已确定：西班牙队在里亚索球场继续世界杯阵容试验",
-      "summary": "本周五，拉科鲁尼亚的里亚索体育场将上演一场精彩的友谊赛，西班牙女足国家队将迎战委内瑞拉女足国家队，这是她们在国际比赛日期间的第二场比赛。索尼娅·贝尔穆德斯执教的球队将……",
-      "source_url": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-xi-la-roja-continue-184200543.html",
-      "publish_time": "2026-12-04T18:42:00+00:00",
-      "category": "football_intl",
+      "id": "nba-600dd37d842b",
+      "title": "斯蒂芬·库里已重返训练。他会在勇士队的下一场比赛中上场吗？",
+      "summary": "金州勇士队后卫斯蒂芬·库里已恢复训练，但能否参加周一的比赛仍存疑。",
+      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-returned-practice-play-051349123.html",
+      "publish_time": "2026-12-06T05:13:49+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-afb2d5dc408f",
+      "title": "休斯顿火箭队对阵菲尼克斯太阳队比赛前瞻",
+      "summary": "在NBA杯的两场补赛中，休斯敦火箭队不可能找到比这更好的对手了。由于詹姆斯·哈登的交易（以及随后与布鲁克林篮网的交易），休斯敦队拥有凤凰城太阳队的第一轮选秀权。因此，火箭队有必要击败太阳队 […]",
+      "source_url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-phoenix-suns-050000808.html",
+      "publish_time": "2026-12-06T05:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-67f61cbc215d",
+      "title": "活塞队对凯尔特人队最终比分：阵容不整的活塞队在杯赛四分之一决赛中失利",
+      "summary": "奥萨尔·汤普森拿下三双，但这对底特律队来说还不够",
+      "source_url": "https://sports.yahoo.com/nba/articles/pistons-vs-celtics-final-score-033424007.html",
+      "publish_time": "2026-12-06T03:34:24+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-eed26aec9d8c",
+      "title": "NBA 杯胜者与败者：凯尔特人队和灰熊队脱颖而出，晋级半决赛",
+      "summary": "在NBA杯四分之一决赛的连续第二个比赛之夜，一支外卡球队拿到了半决赛的入场券。这一次，是凯尔特人队。",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-jayson-033339872.html",
+      "publish_time": "2026-12-06T03:33:39+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-68aed5573d3a",
+      "title": "凯尔特人在NBA杯四分之一决赛中淘汰伤兵满营的活塞队",
+      "summary": "在杰森·塔图姆和佩顿·普理查德的带领下，波士顿凯尔特人队击败了伤兵满营的底特律活塞队，晋级NBA杯半决赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/celtics-oust-injury-riddled-pistons-032525610.html",
+      "publish_time": "2026-12-06T03:25:25+00:00",
+      "category": "nba",
       "is_important": true,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-9d5fbffc93ea",
-      "title": "巴塞罗那体育总监德科就 1 月转会计划发布最新消息：“如果没有球员离队，我们就无法签下任何人”",
-      "summary": "巴塞罗那体育总监德科就俱乐部1月转会窗口的转会计划发布了最新消息，他坚持表示，除非有球员离队，否则目前不会有新球员签约。巴萨目前……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-director-deco-issues-january-183500617.html",
-      "publish_time": "2026-12-04T18:35:00+00:00",
-      "category": "football_intl",
+      "id": "nba-a473b4c0b873",
+      "title": "凯尔特人队和杰森·塔图姆在下半场发力，以 117-103 击败活塞队，将活塞队淘汰出 NBA 杯四分之一决赛。",
+      "summary": "Payton Pritchard 在第三节掀起反攻，让凯尔特人队取得领先，活塞队未能扳回比分。",
+      "source_url": "https://sports.yahoo.com/nba/article/celtics-jayson-tatum-take-over-in-second-half-to-eliminate-pistons-from-nba-cup-quarterfinals-with-117-103-win-032704666.html",
+      "publish_time": "2026-12-06T03:14:23+00:00",
+      "category": "nba",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-11b295e66fdd",
+      "title": "凯尔特人队击败活塞队，晋级NBA杯半决赛",
+      "summary": "在杰森·塔图姆和佩顿·普理查德的带领下，凯尔特人队击败了阵容不整的活塞队，晋级NBA杯半决赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/celtics-beat-pistons-advance-nba-031125573.html",
+      "publish_time": "2026-12-06T03:11:25+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-b4f1fce3d282",
-      "title": "🚨首发阵容已确定：伤兵满营的拜仁主场迎战帕德博恩",
-      "summary": "本周五，安联球场将迎来德甲第12轮的揭幕战，拜仁慕尼黑将迎战帕德博恩。在德国足协杯中以6-1大胜柏林赫塔，并在20场主场比赛中保持不败，士气高涨……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/confirmed-xis-wounded-bayern-host-183300152.html",
-      "publish_time": "2026-12-04T18:33:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-31b86c6d109c",
-      "title": "布伦特福德对阵曼城（英超联赛）：赛事预览、球队资讯、交锋记录、观看方式",
-      "summary": "在上一次轻松战胜利兹联后，恩佐·马雷斯卡和他的球队将前往西伦敦，迎战在过去三场比赛中保持不败的布伦特福德。本周中，曼城终于……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/brentford-vs-manchester-city-premier-183000454.html",
-      "publish_time": "2026-12-04T18:30:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-711156504fb3",
-      "title": "皇家马德里愿意在1月永久出售这位20岁的球星，但附带回购条款",
-      "summary": "皇家马德里似乎改变了对恩德里克的态度，他们现在愿意考虑在 1 月份永久放走他，俱乐部希望通过谈判来保护其长期投资……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-open-permanent-january-084500867.html",
-      "publish_time": "2026-12-04T08:45:00+00:00",
-      "category": "football_intl",
+      "id": "nba-345715d87988",
+      "title": "保罗·乔治在凯尔特人对活塞的NBA杯比赛中与球迷发生争执",
+      "summary": "保罗·乔治对一名球迷说：“说话注意点。” 在凯尔特人队与活塞队的NBA杯比赛中，乔治显然被一位坐在场边的球迷激怒了。",
+      "source_url": "https://sports.yahoo.com/nba/articles/paul-george-gets-altercation-fan-025849146.html",
+      "publish_time": "2026-12-06T02:58:49+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -4854,6 +4986,18 @@
       "title": "活塞队球迷在与凯尔特人队保罗·乔治发生冲突后被带离NBA杯四分之一决赛现场：“管好你的嘴”",
       "summary": "在周六的凯尔特人队与活塞队的比赛中，几句话似乎让一位球迷的观赛之夜提前结束。",
       "source_url": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-025137279.html",
+      "publish_time": "2026-12-06T02:51:37+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-bf86f312dac1",
+      "title": "活塞队球迷在与凯尔特人队保罗·乔治发生冲突后被暂时带离NBA杯四分之一决赛现场：“说话注意点”",
+      "summary": "在周六的凯尔特人队与活塞队的比赛中，几句话似乎让一位球迷的观赛之夜提前结束。",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
       "publish_time": "2026-12-06T02:51:37+00:00",
       "category": "nba",
       "is_important": false,
@@ -5659,150 +5803,6 @@
       "summary": "加里·佩顿在从斜肌拉伤中康复后的首次训练后接受了记者的采访。金州勇士队的更衣室里议论纷纷，原因就是斯蒂芬……",
       "source_url": "https://sports.yahoo.com/nba/articles/stephen-curry-return-draws-superman-002603121.html",
       "publish_time": "2026-12-05T00:26:03+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-de567a48764b",
-      "title": "国王队的老将因同时卷入3起争议事件而炮轰队友",
-      "summary": "对于萨克拉门托国王队来说，这周过得相当不凡。国王队在本赛季开局2胜19负的战绩下于周四解雇了主教练道格·克里斯蒂，他们长期以来一直在努力寻找……",
-      "source_url": "https://sports.yahoo.com/nba/articles/kings-veteran-puts-teammates-blast-001052587.html",
-      "publish_time": "2026-12-05T00:10:52+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-306c2da6f122",
-      "title": "在经历“非常令人沮丧”的伤病后，阿杜·蒂耶罗正努力争取进入湖人队的轮换阵容",
-      "summary": "阿杜·蒂耶罗（Adou Thiero）运气不佳。由于左膝肿胀，他错过了湖人队的大部分训练营和赛季初的比赛，这阻碍了这位二年级前锋的进步。Thiero……",
-      "source_url": "https://sports.yahoo.com/nba/articles/adou-thiero-makes-strides-join-000400361.html",
-      "publish_time": "2026-12-05T00:04:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-ba9a3de5a925",
-      "title": "尼克斯队正在体会到卫冕的艰难",
-      "summary": "在伤病、疲劳和能量不足的困扰下，想要一路轻松挺进季后赛并不容易。",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-learning-hard-repeat-000203349.html",
-      "publish_time": "2026-12-05T00:02:03+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-6c223a2543f4",
-      "title": "湖人队的交易提议将填补巨大空缺，在4支球队的大交易中送走布朗尼·詹姆斯",
-      "summary": "虽然湖人队似乎是NBA中最好的球队之一，但在阵容方面仍有改进的空间。休赛期进行了大规模的……",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-trade-pitch-fill-gaping-235845602.html",
-      "publish_time": "2026-12-04T23:58:45+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-1822d8ff9200",
-      "title": "湖人队如何在比赛间隙的休息日平衡休息与训练",
-      "summary": "Collin Sexton最近在三分球方面遇到了一些困难，前几天他凌晨3:30就去了健身房，但仍然得到了充分的休息。以下是原因和方法。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-balance-rest-workouts-days-235251027.html",
-      "publish_time": "2026-12-04T23:52:51+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-f475390bcacf",
-      "title": "斯蒂芬·库里表现出色，但勇士队明星面临着“更艰巨”的考验",
-      "summary": "斯蒂芬·库里重返篮球场的第一步已经完成。在库里于周五的训练中完成了他的第一次全队对抗赛后，史蒂夫·科尔提供了最新消息……",
-      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-responds-well-return-234520822.html",
-      "publish_time": "2026-12-04T23:45:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-292c0ea7ba3d",
-      "title": "狄龙·布鲁克斯承认交易德章泰·默里是必要的：“我们需要一个狠角色。”",
-      "summary": "太阳队本周完成了一笔交易，从鹈鹕队换来了前全明星后卫德章泰·默里、2033年第二轮选秀权以及2032年第二轮选秀权互换，以换取杰伦·格林。",
-      "source_url": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
-      "publish_time": "2026-12-04T23:24:17+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-97562f266c9f",
-      "title": "Collin Sexton谈到他的黎明前投篮训练：“我试图找回手感。”",
-      "summary": "科林·塞克斯顿希望扭转局面。因此，在湖人队周三晚上从新奥尔良飞回主场后，他前往湖人队的训练馆投篮，在那里他……",
-      "source_url": "https://sports.yahoo.com/nba/articles/collin-sexton-predawn-shooting-session-230343805.html",
-      "publish_time": "2026-12-04T23:03:43+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-e66e05f0b61e",
-      "title": "76人客场对阵老鹰，NBA杯：开赛时间、电视转播、流媒体直播、电台直播、赛事讨论串",
-      "summary": "与东部领头羊进行的大型单败淘汰赛。",
-      "source_url": "https://sports.yahoo.com/nba/articles/76ers-hawks-nba-cup-start-230000546.html",
-      "publish_time": "2026-12-04T23:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8f2ee07d2664",
-      "title": "J·J·雷迪克 澄清了湖人首发球员在对阵雷霆的比赛中的伤情",
-      "summary": "马蒂斯·蒂布尔的状况如何？",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-starter-injury-status-thunder-220552902.html",
-      "publish_time": "2026-12-04T22:05:52+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-321e5f158c5b",
-      "title": "湖人队的新老板之一在训练场上与 J·J·雷迪克 和 Rob Pelinka 一起出现",
-      "summary": "湖人队回到洛杉矶短暂休整，然后将再次踏上征程，迎战雷霆队。",
-      "source_url": "https://sports.yahoo.com/nba/articles/one-lakers-owners-spotted-practice-213428867.html",
-      "publish_time": "2026-12-04T21:34:28+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2dd6689e2ee5",
-      "title": "MMBets本周焦点赛事：NBA杯败者出局",
-      "summary": "达拉斯能否最终击败马刺？",
-      "source_url": "https://sports.yahoo.com/betting/articles/mmbets-game-week-loser-leaves-213000879.html",
-      "publish_time": "2026-12-04T21:30:00+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7292,26 +7292,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-03ca85ee1f25",
-      "sport": "football",
-      "competition": "意甲",
-      "home_team": "热那亚",
-      "away_team": "都灵",
-      "match_time": "2026-12-06T11:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-1b3dc4ef7905",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "奥萨苏纳",
-      "away_team": "埃尔切",
-      "match_time": "2026-12-06T13:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-fb-dea71b795fed",
       "sport": "football",
       "competition": "英超",
@@ -7459,6 +7439,26 @@
       "away_team": "金州勇士",
       "match_time": "2026-12-07T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/24975416",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-c6ccc37285d2",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "威尼斯",
+      "away_team": "萨索洛",
+      "match_time": "2026-12-07T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-4cc5623434b5",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "佛罗伦萨",
+      "away_team": "卡利亚里",
+      "match_time": "2026-12-07T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
       "tags": []
     }
   ]
