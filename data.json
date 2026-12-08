@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:56:40.774249+00:00",
+  "generated_at": "2026-12-08T17:57:53.510999+00:00",
   "news": [
     {
       "id": "ai_cn-0867fb4b999d",
@@ -962,6 +962,90 @@
       ]
     },
     {
+      "id": "ai_intl-5562931aa3de",
+      "title": "美国指控3人将Nvidia GPU转售给Megaspeed",
+      "summary": "这些男子被指控违反《出口管制改革法》、共谋走私货物以及共谋欺诈美国。",
+      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "publish_time": "2026-12-08T17:00:38+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-29eb873b5f80",
+      "title": "谷歌的Nano Banana 3增加了图层，可用于专业图像编辑",
+      "summary": "该公司表示，该模型在区分物体方面比其前身更出色，可以将图片分解成多个图层，并能够处理多次迭代的编辑。",
+      "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "publish_time": "2026-12-08T17:00:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-6ac9e8cc4e17",
+      "title": "Nothing售价199美元的记笔记耳机是该公司在AI生产力方面的首次尝试",
+      "summary": "没有哪条规定说它选择耳机作为外形因素来满足记笔记的需求，因为人们已经习惯于随身携带耳机。",
+      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "publish_time": "2026-12-08T16:00:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-6be4a9f92f6a",
+      "title": "Nori推出人工智能代理，帮助家庭管理日常生活",
+      "summary": "SuperNori可以规划膳食、订购生鲜杂货、拨打电话、整理家庭文件等。",
+      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "publish_time": "2026-12-08T16:00:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-0dc3f7c981c5",
+      "title": "英伟达不断从记者那里获悉芯片被挪用的情况",
+      "summary": "许多高管似乎是从 2025 年 10 月的一篇《纽约时报》文章中了解到 Megaspeed 的问题的。",
+      "source_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "publish_time": "2026-12-08T15:47:40+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-815e96b7f367",
+      "title": "Roblox 将其 AI 游戏创作工具 Build 推向美国市场",
+      "summary": "Roblox表示，已有超过130万名玩家使用Build，他们用它创作了超过30万款游戏。",
+      "source_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "publish_time": "2026-12-08T15:41:08+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-04af65399c33",
+      "title": "《纽约时报》起诉SpaceXAI，指控其使用其受版权保护的作品训练Grok",
+      "summary": "《纽约时报》已对 OpenAI、微软和 Perplexity 提起类似的诉讼。",
+      "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publish_time": "2026-12-08T15:01:22+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
       "id": "ai_intl-e8a96d366924",
       "title": "特斯拉与SpaceX因估值分歧取消合并计划",
       "summary": "特斯拉表示，它还将解散为处理合并事宜而成立的特别委员会。",
@@ -1831,90 +1915,6 @@
       "summary": "英国网络安全机构表示，“奠定坚实的基础从未像现在这样重要”，因为人工智能黑客工具依赖于利用简单的安全漏洞。",
       "source_url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
       "publish_time": "2026-11-24T18:02:59+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-6e7150d9caf7",
-      "title": "Meta 将其 Muse AI 助手直接引入 Instagram 私信",
-      "summary": "通过新的集成功能，用户在希望与AI代理互动时，无需再在Instagram和Muse应用之间来回切换。",
-      "source_url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "publish_time": "2026-11-24T17:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-70e4e668b444",
-      "title": "Tidal将禁止并下架数百万首由人工智能生成的曲目，因为人工智能垃圾正在淹没音乐流媒体平台",
-      "summary": "该公司表示，仍将接受在人工智能辅助下创作的歌曲，但不会接受完全由人工智能生成的歌曲。",
-      "source_url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "publish_time": "2026-11-24T16:46:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-a5613aba9d10",
-      "title": "为什么Crusoe的投资者押注于太阳能和电池为未来的人工智能数据中心供电",
-      "summary": "下一代数据中心每年将需要数十吉瓦的电力。Crusoe 的一位投资者认为，太阳能和储能是显而易见的选择。",
-      "source_url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "publish_time": "2026-11-24T16:10:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-b6d56875ce7b",
-      "title": "Pinterest现将允许家长限制其青少年看到的人工智能生成内容",
-      "summary": "虽然其他社交平台专注于限制青少年使用 AI 聊天机器人，但 Pinterest 正在解决 AI 生成的内容充斥其信息流的问题。",
-      "source_url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "publish_time": "2026-11-24T16:02:37+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-de3bc194ca87",
-      "title": "亚马逊收购Decart是一次押注，旨在通过使用软件来缩小在人工智能芯片竞赛中与英伟达的差距。",
-      "summary": "据报道，亚马逊以75亿美元收购Decart的决定是其提高Trainium芯片效率努力的一部分。",
-      "source_url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-      "publish_time": "2026-11-24T15:51:07+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-fc410e023e94",
-      "title": "Anthropic推出Claude Ship，让AI代理审查、修复和批准代码变更",
-      "summary": "随着人工智能生成的代码不断累积，Anthropic 的新开发者工具旨在通过让代理处理日常审批来消除另一个瓶颈。",
-      "source_url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "publish_time": "2026-11-23T22:05:50+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-a42ef673b6ac",
-      "title": "Supertake 筹集 2000 万美元，让 AI 代理将您的市场预测转化为股票投资组合",
-      "summary": "您认为自己知道市场走向吗？一家名为Supertake的初创公司让您无需亲自挑选股票，即可将资金投入到您的想法中。",
-      "source_url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "publish_time": "2026-11-23T22:02:05+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,126 @@
       ]
     },
     {
+      "id": "jp_football_euro-2bdfbd67d0e5",
+      "title": "U-17世界杯四分之一决赛日本对阵法国的现场观赛球迷（6张）",
+      "summary": "7日，日本U-17国家队在U-17世界杯四分之一决赛中以0-1不敌法国U-17国家队。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464798-464798-pn",
+      "publish_time": "2026-12-08T08:45:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-f720bd9cfdc9",
+      "title": "再次止步八强……日本U-17国家队惜败法国：第3期（60张）",
+      "summary": "7日，日本U-17国家队在U-17世界杯四分之一决赛中以0-1不敌法国U-17国家队。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464797-464797-pn",
+      "publish_time": "2026-12-08T08:45:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-83d88b84798c",
+      "title": "再次止步八强……日本U-17国家队惜败法国：第2期（28张）",
+      "summary": "7日，日本U-17国家队在U-17世界杯四分之一决赛中以0-1不敌法国U-17国家队。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464796-464796-pn",
+      "publish_time": "2026-12-08T08:45:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-7e1361026462",
+      "title": "再次止步八强……日本U-17国家队惜败法国：第1期（80张）",
+      "summary": "7日，日本U-17国家队在U-17世界杯四分之一决赛中以0-1不敌法国U-17国家队。●2026年U-17世界杯专题",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464795-464795-pn",
+      "publish_time": "2026-12-08T08:45:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-fb06ff085616",
+      "title": "日本vs法国 比赛记录",
+      "summary": "【U-17世界杯四分之一决赛】（多哈）日本 0-1（上半场0-0）法国【法】诺亚·勒丰杜（第85分钟）【法】伊德里萨·迪亚（第40分钟）主裁判：马蒂亚斯·德·阿尔马斯├第85分钟失球，尽管在多打一人的情况下猛攻，但仍无济于事……日本不敌法国…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464775-464775-fl",
+      "publish_time": "2026-12-08T08:22:16+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-5cf619e5ca0c",
+      "title": "日本队在U-17世界杯中止步八强……即使在上半场从法国队脚下抢到球权，也可以说“被对手带进了他们想要的节奏”。",
+      "summary": "[12 月 7 日 U-17 世界杯四分之一决赛 日本 0-1 法国 多哈] U-17 日本队连续两年止步八强。在这场旨在首次晋级半决赛的比赛中，法国队采取了低位防守的战术。小野信义教练表示，“对手对我们有些尊重”，球队在上半场就想取得领先…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464780-464780-fl",
+      "publish_time": "2026-12-08T02:23:30+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-a78315aca319",
+      "title": "连续多次精彩扑救，却在第85分钟送出绝杀球……门将大下幸诚（鹿岛青年队）对比赛尾声的“糟糕走势”感到懊悔",
+      "summary": "[12月7日 U-17世界杯四分之一决赛 日本 0-1 法国 多哈] 面对攻势越来越猛的法国队，门将大下幸诚（鹿岛青年队）用精彩的扑救与之对抗，但在下半场第40分钟，球还是进了球门。在谈到最后时刻的失球时，他流露出遗憾之情，表示：“如果不是…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464779-464779-fl",
+      "publish_time": "2026-12-07T22:29:28+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-d0115b22735d",
+      "title": "在跳级参加的U-17世界杯上取得了长足进步……在最后时刻被进球导致未能晋级，后卫竹内悠三（名古屋U-18）表示：“我还需要再提升一个档次。”",
+      "summary": "[12月7日 U-17世界杯四分之一决赛 日本 0-1 法国 多哈] 在跳级参加的U-17世界杯上取得了不错的成绩，但最终还是感到非常遗憾。高一的后卫竹内悠三（名古屋U-18）在四分之一决赛对阵法国的比赛中连续5场首发。谈到下半场第 40…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464778-464778-fl",
+      "publish_time": "2026-12-07T21:27:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-307a3d243846",
+      "title": "连续两年止步八强……队长后卫元砂晏翔仁·乌登巴（鹿岛）对临门一脚的失球反应迟缓感到懊悔：“就差那么一步，就决定了胜负。”",
+      "summary": "[12月7日 U-17世界杯四分之一决赛 日本 0-1 法国 多哈] 连续两年参加的U-17世界杯，今年同样止步于四分之一决赛。U-17日本队队长、后卫元砂晏翔仁·乌登巴（鹿岛）在下半场第 40 分钟失球后咬着嘴唇说道：“作为队长，我不应该…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464777-464777-fl",
+      "publish_time": "2026-12-07T20:55:49+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-c0660f729365",
+      "title": "第85分钟失球，即使在以多打少的局面下也未能发起猛攻……日本队不敌法国队，U-17世界杯连续两届止步八强。",
+      "summary": "[12月7日 U-17世界杯四分之一决赛 日本 0-1 法国 多哈] 12月7日，U-17日本队在U-17世界杯四分之一决赛中对阵法国队，以0-1落败，止步八强。尽管球队的目标是史无前例地晋级四强，但在下半场第40分钟还是被攻入制胜一球。…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464774-464774-fl",
+      "publish_time": "2026-12-07T17:30:30+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
       "id": "jp_football_euro-e421f0ade082",
       "title": "日本对法国首发阵容公布",
       "summary": "[12月7日 U-17世界杯四分之一决赛]（多哈）※22:00开球主裁判：马蒂亚斯·德·阿尔马斯[日本]首发阵容门将 1 大下幸诚后卫 3 元砂晏翔仁乌登巴后卫 4 竹内悠三后卫 13 埃泽莫奎·奇梅泽海中场 19 冈本新大中场 7 和田武…",
@@ -3045,6 +3165,78 @@
       "summary": "将于2027年在巴西举行的女足世界杯欧洲区预选赛附加赛的最后一场比赛于5日举行，英格兰、冰岛、意大利、荷兰、挪威、爱尔兰和瑞典7个国家确定晋级正赛。 上届赛事亚军英格兰以 3-0 战胜乌克兰，两回合总比分 7-0 晋级。冰岛以 3-1 的比…",
       "source_url": "https://web.gekisaka.jp/news/japan/detail/?464719-464719-fl",
       "publish_time": "2026-12-06T12:46:29+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-231ce0e982e9",
+      "title": "为日本女足击败巴西队助威的球迷（15张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464702-464702-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-d97c37552689",
+      "title": "石川璃音打入为球队带来胜利的首个国家队进球：“我已做好准备”（24张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464701-464701-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-dde389aac8a2",
+      "title": "打入绝杀进球的滨野真理香表示“我想在进攻端发挥自己的优势”（12张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464700-464700-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-037caf71b791",
+      "title": "对阵巴西攻入2球的谷川萌萌子：“很高兴能为球队做出贡献”（37张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464697-464697-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-51d041ea2b0c",
+      "title": "日本女足在世界杯东道主巴西以4-3获胜！：第2期（20张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464692-464692-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-e5bf9da2cdbe",
+      "title": "日本女足4-3战胜世界杯东道主巴西！：第1期（85张）",
+      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
+      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464691-464691-pn",
+      "publish_time": "2026-12-06T07:25:00+00:00",
       "category": "jp_football_euro",
       "is_important": true,
       "tags": [
@@ -3690,204 +3882,6 @@
       ],
       "_raw_title": "アストン・ビラvsエバートン スタメン発表",
       "_raw_summary": "[12.2 プレミアリーグ第13節](ヴィラ・パーク)※29:15開始[アストン・ビラ]先発GK 1 鈴木彩艶DF 2 マティ・キャッシュDF 3 ビクトル・リンデロフDF 14 パウ・トーレスDF 22 イアン・マートセンMF 7 ジョン・マッギンMF 8 ブバカル・カマラMF 35 ジョアン・ゴメスMF 44 ヨハン・マンザンビMF 47"
-    },
-    {
-      "id": "jp_football_euro-e92005e10e1a",
-      "title": "尽管板仓滉打进了本赛季的首粒进球，但……门兴格拉德巴赫仍不敌德乙球队达姆施塔特（10 张图片）",
-      "summary": "10月1日，门兴格拉德巴赫在德国足协杯16强赛中对阵达姆施塔特，以1-2的比分落败。●2026-27赛季德国足协杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/world/detail/?464433-464433-pn",
-      "publish_time": "2026-12-02T07:53:04+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "板倉滉の今季初ゴールで追いつくも... ボルシアMGが2部ダルムシュタットに敗れる(10枚)",
-      "_raw_summary": "ボルシアMGは1日、DFBポカール・ラウンド16でダルムシュタットと対戦し1-2で敗れた。●DFBポカール2026-27特集"
-    },
-    {
-      "id": "jp_football_euro-8b749391a0a0",
-      "title": "U-17世界杯日韩之战的现场观众（12张）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464416-464416-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-42dd10ab9edb",
-      "title": "打入期待已久的奥运会首粒进球的高木瑛人（38张）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464415-464415-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-39c7036064f7",
-      "title": "中岛璃久替补上场打入宝贵的追加进球（23粒）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464414-464414-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-195cb3239c3e",
-      "title": "U-17世界杯打入第4球的斋藤翔：“无论在什么样的比赛中，无论在多么艰难的局面下，都要为球队而战。”（37张）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464413-464413-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-46e15a7f9f9c",
-      "title": "U-17日本队以3-0的比分赢下日韩大战！ 16强赛将与哥伦比亚再次交锋：第2期（15张）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464412-464412-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-e34e90a83484",
-      "title": "U-17日本队以3-0战胜韩国队！ 16强赛将与哥伦比亚再次交锋：第1辑（86张）",
-      "summary": "11月1日，日本U-17国家队在U-17世界杯决赛阶段的1/8决赛中以3-0战胜韩国U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464411-464411-pn",
-      "publish_time": "2026-12-02T03:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-dc91447d3592",
-      "title": "日本vs韓国 試合記録",
-      "summary": "【U-17世界杯淘汰赛首轮】（多哈）日本 3-0（上半场 1-0）韩国【日】斋藤翔（第 25 分钟）、中岛璃久（第 70 分钟）、高木瑛人（第 90 分钟+3 分钟）主裁判：埃尔钦·马西耶夫├日本队在日韩大战中获胜，晋级 U-17 世界杯…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464395-464395-fl",
-      "publish_time": "2026-12-02T03:42:39+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-149be096012f",
-      "title": "后卫板仓滉本赛季在正式比赛中攻入首球……门兴格拉德巴赫输给德乙球队达姆施塔特，止步德国杯",
-      "summary": "门兴格拉德巴赫的日本国家队后卫板仓滉打进了本赛季的第一个进球。 在 1 日举行的德国足协杯 16 强赛中，门兴格拉德巴赫对阵达姆施塔特。板仓与前锋町野修斗、中场宇野禅斗一同首发出场。 上半场双方互交白卷，下半场第5分钟，达姆施塔特的前锋抓住…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464406-464406-fl",
-      "publish_time": "2026-12-02T00:17:44+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "DF板倉滉が今季公式戦初ゴールも…ボルシアMG、2部ダルムシュタットに敗れてDFBポカール敗退",
-      "_raw_summary": "ボルシアMGの日本代表DF板倉滉が今季初ゴールを記録した。 1日に開催されたDFBポカール・ラウンド16でボルシアMGはダルムシュタットと対戦。板倉はFW町野修斗、MF宇野禅斗とともに先発出場を果たした。 スコアレスで前半を折り返して迎えた後半5分、宇野のパスミスを奪ったFWダルムシュタットにゴールを許してダルムシュタットに先制されてしまう。しかし、MFケビン・シュテーガーが蹴り出した"
-    },
-    {
-      "id": "jp_football_euro-4bb09f0eebfd",
-      "title": "坂元达裕成为首粒进球的发起者！ 考文垂时隔 27 年再次在英超主场取得三连胜，伊普斯维奇的前田大然没有上场机会",
-      "summary": "[12月1日 英超联赛第13轮 科文垂 2-0 伊普斯维奇] 英超联赛于1日进行了第13轮的比赛。中场球员坂元达裕所在的考文垂队在主场迎战前锋前田大然所在的伊普斯维奇队，以 2-0 获胜。坂元首发出场打满全场，并成为首粒进球的发起者。前田坐…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464405-464405-fl",
-      "publish_time": "2026-12-01T23:33:11+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "坂元達裕が先制点の起点に! コベントリーは27年ぶりプレミアホーム3連勝、イプスウィッチ前田大然は出番なし",
-      "_raw_summary": "[12.1 プレミアリーグ第13節 コベントリー 2-0 イプスウィッチ] プレミアリーグは1日に第13節を行った。MF坂元達裕が所属するコベントリーはホームでFW前田大然が所属するイプスウィッチと対戦し、2-0で勝利した。坂元は先発フル出場で先制点の起点に。前田はベンチ入りも出番はなく、日本人対決は実現しなかった。 昨季のチャンピオンシップ(英2部)を制したコベントリーと、同2位のイプ"
-    },
-    {
-      "id": "jp_football_euro-3a221e3ffd3f",
-      "title": "彻底封锁韩国高个子前锋！！ 在“替补位置”三后卫的中路大放异彩的后卫竹内悠三（名古屋U-18）：“这是一场展示自己价值的重要比赛。”",
-      "summary": "[12月1日 U-17世界杯淘汰赛首轮 韩国 0-3 日本 多哈] 日本队彻底遏制了韩国队的进攻发起点，成功晋级16强。被破格召入U-17日本队的、就读于高一的后卫竹内悠三（名古屋U-18）成功封锁了高个子前锋，为3-0的胜利做出了巨大贡献…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464401-464401-fl",
-      "publish_time": "2026-12-01T22:43:09+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-96af090ba823",
-      "title": "U-17世界杯日韩大战大获全胜！！ 小野教练谈到球队通过有针对性的左路进攻和替补球员的活跃表现打入3球：“这是一场让球队的能量大大提升的比赛。”",
-      "summary": "[12月1日 U-17世界杯淘汰赛首轮 韩国 0-3 日本 多哈] U-17日本队通过有针对性的左路进攻先拔头筹，下半场替补上场的球员表现活跃。以 3-0 击败韩国，晋级 U-17 世界杯决赛圈第二轮（16 强）。小野信义主教练在总结这场大…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464403-464403-fl",
-      "publish_time": "2026-12-01T22:40:36+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-72931e2196f7",
-      "title": "日本队在日韩大战中获胜，晋级U-17世界杯16强！！ 前锋斋藤翔率先头球破门，中场中岛璃久和前锋高木瑛人再入一球，以零封对手的成绩取得胜利",
-      "summary": "[12月1日 U-17世界杯淘汰赛首轮 韩国 0-3 日本 多哈] 12月1日，U-17日本队在U-17世界杯淘汰赛首轮与韩国队交锋。前锋斋藤翔的头球射门先拔头筹，下半场中场中岛璃久（FC东京U-18）和前锋高木瑛人（鹿岛青年队）再入两球，…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464394-464394-fl",
-      "publish_time": "2026-12-01T22:37:58+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-d6ba36a7eeca",
-      "title": "“如果不是尼亚……”前锋斋藤翔（横滨FC）凭借默契配合和娴熟的头球技术在U-17世界杯上攻入第4球，“无论在什么样的比赛中，无论遇到多么艰难的局面，我都会为球队而战。”",
-      "summary": "[12月1日 U-17世界杯淘汰赛首轮 韩国 0-3 日本 多哈] 前锋的势头势不可挡。U-17日本队的前锋斋藤翔（横滨FC）在与韩国队的比赛中攻入宝贵的先制球，在本届赛事中打入第4球。在为日韩大战的胜利做出贡献的比赛结束后，他面带微笑说道…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464400-464400-fl",
-      "publish_time": "2026-12-01T21:13:04+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-a9f62460b1f0",
-      "title": "U-17世界杯日本队下一场比赛的对手确定为哥伦比亚！ 与南美冠军的“复仇之战”，10号“奇兵”将大显身手",
-      "summary": "[12月1日 U-17世界杯淘汰赛首轮 埃及 1-2 哥伦比亚 多哈] U-17世界杯于1日进行了淘汰赛首轮（32强赛）的比赛，哥伦比亚以2-1的比分击败了埃及。U-17日本队在决赛阶段第二轮（16强）的对手确定为哥伦比亚。日本队在小组赛首…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464397-464397-fl",
-      "publish_time": "2026-12-01T18:29:38+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-04e324658de4",
-      "title": "日本对韩国 首发阵容公布",
-      "summary": "[12.1 U-17世界杯决赛圈第一轮]（多哈）※22:00开球主裁判：埃尔钦·马西耶夫[日本]首发门将 1 大下幸诚后卫 3 元砂晏翔仁乌登巴后卫 4 竹内悠三后卫 13 埃泽莫奎·奇梅泽海中场 19 冈本新大中场 7 和田武士中场 16…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464382-464382-fl",
-      "publish_time": "2026-12-01T13:45:45+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
     },
     {
       "id": "football_intl-a13eda00b4c6",
@@ -4850,6 +4844,342 @@
       ]
     },
     {
+      "id": "nba-d12cb2f4a3c7",
+      "title": "贾伦·布伦森个子不高，也不算健壮。这没关系。",
+      "summary": "当大多数人被告知他们个子太矮，运动天赋不够，无法成为NBA明星时，他们会听从并接受自己的命运，然后去从事教学、经商或网红经济，我不知道，还有很多其他选择。很少有人会像……呃，我要继续努力争取进入NBA，我会非常努力地 […]",
+      "source_url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html",
+      "publish_time": "2026-12-08T17:02:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-a92416dc520e",
+      "title": "湖人传奇揭露勒布朗·詹姆斯在洛杉矶时代的残酷现实",
+      "summary": "德里克·费舍尔深知带领洛杉矶湖人队夺冠需要什么。这位五次NBA总冠军（均在洛杉矶队效力时获得）认为，本赛季的……将带来更好的表现。",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-legend-exposes-harsh-reality-164902278.html",
+      "publish_time": "2026-12-08T16:49:02+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-a4debf11b296",
+      "title": "随着巴斯家族的湖人队纷争出现戏剧性转折，法庭对峙仍将迫在眉睫",
+      "summary": "尽管已达成出售协议，为什么Buss家族的庭审仍按原计划进行？周一晚间，当Buss家族信托……的消息被披露时，迈出了重要的一步。",
+      "source_url": "https://sports.yahoo.com/nba/articles/courtroom-clash-still-looms-buss-163832661.html",
+      "publish_time": "2026-12-08T16:38:32+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-59e72905b69e",
+      "title": "詹姆斯·多兰送给唐纳德·特朗普的尼克斯队戒指比他送给自己的教练的戒指更好",
+      "summary": "詹姆斯·多兰再次破坏了尼克斯队的氛围。",
+      "source_url": "https://sports.yahoo.com/nba/articles/james-dolan-gifted-better-knicks-162822565.html",
+      "publish_time": "2026-12-08T16:28:22+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-63754ed9b216",
+      "title": "据报道，鹈鹕队篮球运营副总裁乔·杜马斯之子正在破坏球队试图建立的“纪律”文化。",
+      "summary": "乔丹·杜马斯（Jordan Dumars）担任鹈鹕队的篮球运营顾问。",
+      "source_url": "https://sports.yahoo.com/nba/article/son-of-pelicans-vp-of-basketball-operations-joe-dumars-reportedly-disrupting-disciplined-culture-team-is-trying-to-build-161346211.html",
+      "publish_time": "2026-12-08T16:13:46+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-12f5e0076037",
+      "title": "报道：沃尔玛女继承人及其丈夫有望赢得NBA拉斯维加斯球队的竞标",
+      "summary": "据ESPN报道，南希·劳里和比尔·劳里是拥有NBA拉斯维加斯扩军球队的热门人选，预计该球队的价值至少为125亿美元。",
+      "source_url": "https://sports.yahoo.com/nba/articles/report-walmart-heiress-husband-favored-154615917.html",
+      "publish_time": "2026-12-08T15:46:15+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-383dc2325be1",
+      "title": "Yahoo Perfect 5：维克多·文班亚马和杰森·塔图姆领衔我的NBA杯半决赛阵容",
+      "summary": "Dan Titus 将带您了解他在雅虎 Perfect 5 比赛中对周二 NBA 杯半决赛双赛的预测。",
+      "source_url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jayson-tatum-headline-my-nba-cup-semifinal-lineup-152359903.html",
+      "publish_time": "2026-12-08T15:23:59+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-ea1072801b24",
+      "title": "2026 年 NBA 杯半决赛：凯尔特人-老鹰、马刺-灰熊，谁将晋级？",
+      "summary": "以下是半决赛对阵中各支球队的看点。",
+      "source_url": "https://sports.yahoo.com/nba/article/nba-cup-semifinals-2026-who-will-advance-from-celtics-hawks-spurs-grizzlies-145115059.html",
+      "publish_time": "2026-12-08T14:51:15+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-dc6b04a82067",
+      "title": "德雷蒙德·格林与乔丹·普尔拥抱，并反思2022年的争吵：“是我不够成熟”",
+      "summary": "德雷蒙德·格林表示，他不得不“带着”与乔丹·普尔的争吵“生活”多年。",
+      "source_url": "https://sports.yahoo.com/nba/article/draymond-green-shares-hug-with-jordan-poole-reflects-on-2022-fight-i-was-the-immature-one-144440770.html",
+      "publish_time": "2026-12-08T14:44:40+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-55926c31bcdc",
+      "title": "评选今年 76 人队最有可能入选全明星的候选人",
+      "summary": "76人队预计今年至少会有两名全明星球员，甚至可能更多。谁最有希望代表他们参加在凤凰城举行的全明星赛？",
+      "source_url": "https://sports.yahoo.com/nba/articles/ranking-sixers-most-likely-star-144336129.html",
+      "publish_time": "2026-12-08T14:43:36+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d1168aa5a941",
+      "title": "报道：巴斯家族预计将湖人队股份出售给乔希·库什纳和鲍勃·艾格",
+      "summary": "作为马克·沃尔特将球队出售给乔希·库什纳和鲍勃·艾格的一部分，巴斯家族预计将出售其在湖人队剩余的17.8%股份。",
+      "source_url": "https://sports.yahoo.com/sports-business/articles/report-buss-family-expected-sell-140644840.html",
+      "publish_time": "2026-12-08T14:06:44+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2bf097dd9418",
+      "title": "尼克斯队内部人士预测，在NBA交易截止日期前，纽约将迎来大洗牌",
+      "summary": "《The Athletic》的弗雷德·卡茨（Fred Katz）和詹姆斯·L·爱德华兹三世（James L. Edwards III）周二预测了纽约尼克斯队在交易截止日的举动。",
+      "source_url": "https://sports.yahoo.com/nba/articles/knicks-insiders-predict-york-shakeup-140507084.html",
+      "publish_time": "2026-12-08T14:05:07+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-002ac5650b68",
+      "title": "杰森·塔图姆的组织能力是马祖拉式篮球的秘密武器，让凯尔特人队一直保持良好状态",
+      "summary": "塔图姆不得不在波士顿承担更大的角色——结果不言自明。",
+      "source_url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+      "publish_time": "2026-12-08T13:59:59+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d915de3c490b",
+      "title": "格兰特·希尔谈论杜克大学的球队和谢尔教练",
+      "summary": "#33 对今年的杜克大学篮球队有一些好评。",
+      "source_url": "https://sports.yahoo.com/mens-college-basketball/articles/grant-hill-scheyer-duke-team-130900720.html",
+      "publish_time": "2026-12-08T13:09:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-936e9c3e62a6",
+      "title": "对于波士顿的年轻边锋来说，时刻做好准备正在成为一项全职工作",
+      "summary": "在乔·马祖拉的带领下，今晚的首发球员可能就是明晚的替补。问问沃尔什、谢尔曼和雨果就知道了。",
+      "source_url": "https://sports.yahoo.com/nba/articles/boston-young-wings-staying-ready-130000247.html",
+      "publish_time": "2026-12-08T13:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-23d3365843d4",
+      "title": "回首展望未来：狼队的回忆",
+      "summary": "也许几年后，我们会回想起这场与快船的普通比赛，并意识到它有多么重要。",
+      "source_url": "https://sports.yahoo.com/nba/articles/looking-back-knowing-future-holds-130000713.html",
+      "publish_time": "2026-12-08T13:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d86a3e76ee5f",
+      "title": "德雷蒙德·格林在事件四年后谈及乔丹·普尔",
+      "summary": "德雷蒙德·格林表示，在训练场事件四年后，前队友乔丹·普尔“比我成熟得多”。",
+      "source_url": "https://sports.yahoo.com/nba/articles/draymond-green-jordan-poole-four-123540893.html",
+      "publish_time": "2026-12-08T12:35:40+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-0ea113578cf1",
+      "title": "开放话题：尼克·范埃克塞尔分享了他对格雷格·波波维奇在“三大巨头”时代的观察",
+      "summary": "“爸爸追着蒂姆去了……”",
+      "source_url": "https://sports.yahoo.com/nba/articles/open-thread-nick-van-exel-120000053.html",
+      "publish_time": "2026-12-08T12:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-bf7ad8e0c9c3",
+      "title": "绿色周刊：我不想关心NBA杯",
+      "summary": "但唉，我确实知道。",
+      "source_url": "https://sports.yahoo.com/nba/articles/week-green-don-t-want-120000989.html",
+      "publish_time": "2026-12-08T12:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-3ad3dfc09a7d",
+      "title": "凯尔特人应该用年轻球员换取经验吗？（周二话题）",
+      "summary": "孩子们没事吧？还是我们应该让他们留下来？",
+      "source_url": "https://sports.yahoo.com/nba/articles/celtics-trade-youth-experience-topic-110000464.html",
+      "publish_time": "2026-12-08T11:00:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-c64e7bab974a",
+      "title": "比赛预览：圣安东尼奥马刺队对阵孟菲斯灰熊队",
+      "summary": "马刺队将客场挑战斗志昂扬的灰熊队，力争晋级NBA酋长杯决赛。",
+      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-san-antonio-spurs-104714953.html",
+      "publish_time": "2026-12-08T10:47:14+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-409665994d62",
+      "title": "锡安·威廉森 已经成为一个过着非常混乱的现代生活的“大孩子”",
+      "summary": "这位“天才”鹈鹕队前锋在场内外都遭遇了困扰，不幸的是，我们都知道这件事。",
+      "source_url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+      "publish_time": "2026-12-08T10:30:56+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-b297453fc1b3",
+      "title": "里德·谢泼德的三个NBA人生",
+      "summary": "里德·谢泼德才刚刚开始适应他的新角色。",
+      "source_url": "https://sports.yahoo.com/nba/articles/three-nba-lives-reed-sheppard-101153901.html",
+      "publish_time": "2026-12-08T10:11:53+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-06cdf04b44be",
+      "title": "Fantasy Basketball：数据向我们揭示了有关这 5 名热门球员的信息，其中包括凯尔·埃尔·韦尔和博恩斯·海兰德",
+      "summary": "Fantasy篮球热门球员：AJ Dybantsa、Darryn Peterson、Kel'el Ware、Bones Hyland和Terrence Shannon备受关注。每个人的数据、趋势和前景。",
+      "source_url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-trending-players-hyland-092500692.html",
+      "publish_time": "2026-12-08T09:25:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d81a8a2948f7",
+      "title": "特朗普获尼克斯队老板赠送NBA总冠军戒指",
+      "summary": "据报道，纽约尼克斯队的球员选择不参加白宫访问，该队老板詹姆斯·多兰向美国总统唐纳德·特朗普赠送了一枚NBA总冠军戒指。",
+      "source_url": "https://sports.yahoo.com/nba/articles/trump-given-nba-championship-ring-075448605.html",
+      "publish_time": "2026-12-08T07:54:48+00:00",
+      "category": "nba",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-19fa5798fb4b",
+      "title": "报道：犹他爵士队将迎来更多交易",
+      "summary": "涉及犹他爵士队的NBA交易传闻",
+      "source_url": "https://sports.yahoo.com/nba/articles/report-more-trades-coming-utah-063928770.html",
+      "publish_time": "2026-12-08T06:39:28+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d6479765b8d9",
+      "title": "观看斯蒂芬·库里回敬 47 分，带领勇士队战胜鹈鹕队",
+      "summary": "咖喱回来了！",
+      "source_url": "https://sports.yahoo.com/nba/articles/watch-stephen-curry-drop-47-055718525.html",
+      "publish_time": "2026-12-08T05:57:18+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-ea19376ce6a4",
+      "title": "勇士队教练用两个词的“真相炸弹”来概括斯蒂芬·库里的伟大之处",
+      "summary": "周一晚上，斯蒂芬·库里让所有人再次见识到他是有史以来最伟大的射手。这位勇士队超级巨星因斜肌拉伤而休战一个月，但他的表现却仿佛从未缺席……",
+      "source_url": "https://sports.yahoo.com/nba/articles/warriors-coach-uses-2-word-051633941.html",
+      "publish_time": "2026-12-08T05:16:33+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-7fd7d051d225",
       "title": "尼克斯新出现的防守问题也影响了他们的进攻",
       "summary": "迈克·布朗想把责任归咎于裁判，但他知道这样做不公平。",
@@ -4867,6 +5197,18 @@
       "summary": "巴斯家族信托基金即将达成一项协议，出售其在湖人队的小部分股份，但珍妮·巴斯预计将回购该球队的部分股份。",
       "source_url": "https://sports.yahoo.com/sports-business/articles/buss-family-closing-agreement-sell-040756770.html",
       "publish_time": "2026-12-08T04:07:56+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2e1f7e376b2e",
+      "title": "斯蒂芬·库里砍下 47 分，带领勇士队战胜鹈鹕队",
+      "summary": "斯蒂芬·库里在回归赛场后表现出色，在金州勇士队以120-119战胜鹈鹕队的比赛中砍下47分。",
+      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-47-point-barrage-040455770.html",
+      "publish_time": "2026-12-08T04:04:55+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -4910,6 +5252,42 @@
       ]
     },
     {
+      "id": "nba-c1cbfdfc6d75",
+      "title": "斯科蒂·巴恩斯在战胜黄蜂队的比赛中拿下 54 分，追平猛龙队纪录，同时只投中一记三分球。",
+      "summary": "Barnes 的得分创下了本赛季 NBA 单场比赛的新高。",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-one-3-point-shot-in-win-over-hornets-051801791.html",
+      "publish_time": "2026-12-08T03:45:31+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-f65a2e6e0776",
+      "title": "巴斯家族将出售湖人队股份，珍妮·巴斯在回购股份后将继续在球队中任职",
+      "summary": "湖人队终于即将迎来巴斯家族戏剧的尾声。",
+      "source_url": "https://sports.yahoo.com/sports-business/articles/buss-family-sell-stake-lakers-034325685.html",
+      "publish_time": "2026-12-08T03:43:25+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-862e181c3ccc",
+      "title": "篮网队大胜公牛队，拿下本赛季首个连胜",
+      "summary": "布鲁克林队本赛季首次取得连胜，以令人信服的方式击败了芝加哥队。",
+      "source_url": "https://sports.yahoo.com/nba/articles/nets-blow-bulls-secure-first-033931174.html",
+      "publish_time": "2026-12-08T03:39:31+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-6f3e3184f87a",
       "title": "随着珍妮·巴斯（Jeanie Buss）对湖人队所有权的戏剧性转折，巴斯家族的戏剧即将迎来令人震撼的结局。",
       "summary": "据消息人士周一向《加州邮报》证实，巴斯家族信托基金正着手敲定一项协议，将其持有的湖人队17.8%的股份出售给乔希·库什纳的控股集团……",
@@ -4927,6 +5305,18 @@
       "summary": "珍妮·巴斯似乎找到了保留其在湖人队所有权股份的方法，并解决了与兄弟姐妹的法律纠纷。",
       "source_url": "https://sports.yahoo.com/nba/breaking-news/article/buss-siblings-finalizing-deal-to-sell-lakers-shares-to-josh-kushner-after-legal-battle-jeanie-buss-to-rebuy-and-become-minority-owner-033417848.html",
       "publish_time": "2026-12-08T03:26:57+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-a8fe86136211",
+      "title": "斯科蒂·巴恩斯现已成为猛龙队历史得分最高的球员",
+      "summary": "随着斯科蒂·巴恩斯超越帕斯卡尔·西亚卡姆在猛龙队的高得分纪录，并追平弗雷德·范弗利特的纪录，这位学生已经青出于蓝。",
+      "source_url": "https://sports.yahoo.com/nba/articles/scottie-barnes-now-highest-scoring-031712977.html",
+      "publish_time": "2026-12-08T03:17:12+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -5407,402 +5797,6 @@
       "summary": "穆雷称太阳队是相信他的球队。现在，他有机会证明这种信任是正确的。",
       "source_url": "https://sports.yahoo.com/nba/articles/dejounte-murray-message-devin-booker-170000606.html",
       "publish_time": "2026-12-07T17:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-048b229a8bae",
-      "title": "老鹰队将在与凯尔特人队的NBA杯比赛中遭遇人员短缺",
-      "summary": "老鹰队在周二晚上对阵凯尔特人队时，将缺少卢·多尔特（Lu Dort）等几名重要球员。",
-      "source_url": "https://sports.yahoo.com/nba/articles/hawks-shorthanded-nba-cup-game-165117876.html",
-      "publish_time": "2026-12-07T16:51:17+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-49a1783c6efb",
-      "title": "斯蒂芬·库里的妻子艾莎在电视上对前NBA球星的批评冷冷地回怼了5个字",
-      "summary": "Ayesha Curry不再让她的超级巨星丈夫独自应对批评者。金州勇士队后卫斯蒂芬·库里回击了前NBA球星尼克·杨和吉尔伯特·阿里纳斯，因为……",
-      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/steph-curry-wife-ayesha-drops-163657129.html",
-      "publish_time": "2026-12-07T16:36:57+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b4bb41232f45",
-      "title": "篮网对公牛前瞻：布鲁克林能第二次打出好状态吗？",
-      "summary": "在两队首次交锋中大比分落败后，布鲁克林将再次挑战芝加哥。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nets-vs-bulls-preview-brooklyn-163451465.html",
-      "publish_time": "2026-12-07T16:34:51+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8036f022a197",
-      "title": "Austin Reaves shares what 卢卡·东契奇 has that can’t be taught",
-      "summary": "In Austin Reaves’ eyes, Lakers superstar 卢卡·东契奇 possesses something within himself you can’t teach.",
-      "source_url": "https://sports.yahoo.com/nba/articles/austin-reaves-shares-luka-doncic-130713406.html",
-      "publish_time": "2026-12-07T13:07:13+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-25d2578d3bca",
-      "title": "卢卡·东契奇 overcomes leg injury to help lift Lakers to thrilling win over Thunder",
-      "summary": "卢卡·东契奇 finishes with 27 points, 10 rebounds and eight assists as the Lakers hold on to defeat the Oklahoma City Thu…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-overcomes-leg-injury-024332609.html",
-      "publish_time": "2026-12-07T02:43:32+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-bf5af52dbb95",
-      "title": "Wizards, 安东尼·戴维斯 hand Knicks fifth straight loss with upset in Madison Square Garden",
-      "summary": "New York's latest stumble against a struggle team came despite 19 fourth-quarter points from 贾伦·布伦森.",
-      "source_url": "https://sports.yahoo.com/nba/article/wizards-anthony-davis-hand-knicks-fifth-straight-loss-with-upset-in-madison-square-garden-021638845.html",
-      "publish_time": "2026-12-07T02:16:38+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c2adee65451e",
-      "title": "保罗·乔治与场边球迷发生激烈争吵：“注意你的言辞”",
-      "summary": "为了在底特律取得胜利，保罗·乔治显然必须让活塞队及其一位球迷都闭嘴。",
-      "source_url": "https://sports.yahoo.com/nba/articles/paul-george-gets-heated-exchange-204048311.html",
-      "publish_time": "2026-12-06T20:40:48+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-9ba7699b4028",
-      "title": "火箭队和太阳队再次交锋",
-      "summary": "这两支球队对彼此的渴望永无止境。",
-      "source_url": "https://sports.yahoo.com/nba/articles/rockets-suns-going-again-190000926.html",
-      "publish_time": "2026-12-06T19:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0deb002aef1d",
-      "title": "比赛前瞻：太阳队迎战火箭队，德章泰·穆雷即将上演首秀",
-      "summary": "根据NBA杯排名，凤凰城将前往休斯敦参加两场比赛中的第一场。",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-dejounte-murray-debut-190000723.html",
-      "publish_time": "2026-12-06T19:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d9137e63d4b6",
-      "title": "2026 年 NBA 杯淘汰赛最新消息：凯尔特人队、灰熊队、老鹰队、马刺队晋级半决赛",
-      "summary": "NBA 杯只剩下四支球队，半决赛将于周二举行。",
-      "source_url": "https://sports.yahoo.com/nba/articles/2026-nba-cup-knockout-rounds-182633380.html",
-      "publish_time": "2026-12-06T18:26:33+00:00",
-      "category": "nba",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-9626f5fd9582",
-      "title": "兰德里·沙梅特为未婚妻举办30岁生日派对，尼克斯队友也前来捧场，令她惊喜不已。",
-      "summary": "上周末，这位尼克斯队明星为未婚妻又举办了一场惊喜生日派对。",
-      "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/landry-shamet-surprises-fianc-e-181319453.html",
-      "publish_time": "2026-12-06T18:13:19+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-031daad120bd",
-      "title": "第 7 周梦幻篮球下周展望，第 2 部分：NBA 杯半决赛对阵出炉，哈利伯顿回归",
-      "summary": "NBA 杯半决赛对阵情况已定，而多支球队将在不久的将来恢复健康。",
-      "source_url": "https://sports.yahoo.com/fantasy/articles/week-7-fantasy-basketball-week-180000160.html",
-      "publish_time": "2026-12-06T18:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-b96b7519c8b4",
-      "title": "湖人队是否需要改变首发阵容来改善进攻？",
-      "summary": "湖人队势不可挡。为什么现在要调整阵容？",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-change-starting-lineup-fix-161610610.html",
-      "publish_time": "2026-12-06T16:16:10+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-75d37f96e13e",
-      "title": "您的菲尼克斯太阳队及其（新的）三体问题",
-      "summary": "太阳队用天赋换取了默契。这是否足以达到太阳队球迷所期望的进步程度？",
-      "source_url": "https://sports.yahoo.com/nba/articles/phoenix-suns-three-body-problem-160000299.html",
-      "publish_time": "2026-12-06T16:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-668b671d76ad",
-      "title": "尼克斯公告：“我谨此诚挚道歉”",
-      "summary": "有什么比在对阵特雷·杨领衔的球队时扭转颓势更好的呢？尼克斯队今天重返赛场，即将进入赛程中最轻松的一段，力图摆脱四连败的颓势。以下是一些引言，我们希望纽约尼克斯队最终能扭转败局。迈克·布朗谈论尼克斯队如何 […]",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-want-sincerely-apologize-153000621.html",
-      "publish_time": "2026-12-06T15:30:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-fbf5f2ca089e",
-      "title": "凯尔特人的杰森·塔图姆在底特律的一个意想不到的地方找到了他的下一个“大步”",
-      "summary": "在底特律，塔图姆走进了一个熟悉的地方，意识到自回归以来他已经走过了多长的路。",
-      "source_url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-found-next-152331943.html",
-      "publish_time": "2026-12-06T15:23:31+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-da635dec23fc",
-      "title": "比赛预览：尼克斯队对阵奇才队，2026年12月6日",
-      "summary": "今晚总得有人结束四连败的颓势。",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-wizards-143345284.html",
-      "publish_time": "2026-12-06T14:33:45+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-a2d6fefe7892",
-      "title": "B教授：赛季已经过了四分之一，是时候检查一下您的视力了。",
-      "summary": "在日常工作中，ProfessorB是一位屡获殊荣的社会科学家和总统奖章获得者。他还涉足NetsWorld",
-      "source_url": "https://sports.yahoo.com/nba/articles/professorb-quarter-way-season-time-140951656.html",
-      "publish_time": "2026-12-06T14:09:51+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-73ad807b8832",
-      "title": "卢卡·东契奇 mural turns heads in LA: ‘Becoming a Laker legend’",
-      "summary": "卢卡·东契奇 is resonating with Lakers fans. So much so that murals of him are springing up in Los Angeles, including one…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-mural-turns-heads-130000515.html",
-      "publish_time": "2026-12-06T13:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-187f9e5840d0",
-      "title": "Warriors' 德雷蒙德·格林 admits beef with NBA analyst pushed him to play better",
-      "summary": "Warriors star 德雷蒙德·格林 admitted a beef with an NBA analyst pushed him to play better after Golden State's slow sta…",
-      "source_url": "https://sports.yahoo.com/articles/warriors-draymond-green-admits-beef-165039122.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3c9b942f1688",
-      "title": "Why 勒布朗·詹姆斯 to Warriors is improbable, but shouldn't be dismissed",
-      "summary": "Monte Poole examines how likely it is the Golden State Warriors are to sign 勒布朗·詹姆斯 in the NBA offseason.",
-      "source_url": "https://sports.yahoo.com/articles/why-lebron-james-warriors-improbable-074935204.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d950ff4bfa02",
-      "title": "德雷蒙德·格林 apologizes to 贾伦·布伦森's face for past Knicks remarks",
-      "summary": "Golden State Warriors forward 德雷蒙德·格林 apologizes to New York Knicks star 贾伦·布伦森's face for past remarks wh…",
-      "source_url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-23444950eee0",
-      "title": "德雷蒙德·格林 picks polarizing former Warriors player as biggest NBA draft miss",
-      "summary": "Warriors star 德雷蒙德·格林 picked a polarizing former Golden State player that he considers as the biggest NBA draft m…",
-      "source_url": "https://sports.yahoo.com/articles/draymond-green-picks-polarizing-former-133502845.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-73d91d3c1afb",
-      "title": "Why 德雷蒙德·格林 isn't glad Knicks couldn't break Warriors' playoff win streak",
-      "summary": "Warriors star 德雷蒙德·格林 expressed he is not glad the New York Knicks could not break Golden State's record for the…",
-      "source_url": "https://sports.yahoo.com/articles/why-draymond-green-isnt-glad-111054247.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-6c4afb5094b4",
-      "title": "Kings reportedly have had recent 多曼塔斯·萨博尼斯 trade talks with Hornets",
-      "summary": "The Sacramento Kings reportedly have had recent trade talks with the Charlotte Hornets regarding center 多曼塔斯·萨博尼斯…",
-      "source_url": "https://sports.yahoo.com/articles/kings-reportedly-had-recent-domantas-090613653.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-a11bcc921472",
-      "title": "Warriors reportedly interested in adding 勒布朗·詹姆斯 to create veteran Big Four",
-      "summary": "The Golden State Warriors reportedly are \"legitimately\" interested in adding 勒布朗·詹姆斯 this offseason.",
-      "source_url": "https://sports.yahoo.com/articles/warriors-reportedly-interested-adding-lebron-081709454.html",
-      "publish_time": "2026-12-06T08:43:20+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-6b77f3069db9",
-      "title": "犹他爵士队对阵密尔沃基雄鹿队：赛事预览、开赛时间、观看方式",
-      "summary": "伤病报告以及如何观看犹他爵士队对阵密尔沃基雄鹿队的比赛",
-      "source_url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-milwaukee-bucks-072655812.html",
-      "publish_time": "2026-12-06T07:26:55+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2f7bfae1cc1c",
-      "title": "湖人对雷霆前瞻：首次交锋",
-      "summary": "湖人队希望在周日与雷霆队的比赛中扭转局面。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-vs-thunder-preview-first-072605108.html",
-      "publish_time": "2026-12-06T07:26:05+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-343f4cceb03d",
-      "title": "灰熊队击败开拓者队，将在首场NBA杯半决赛中对阵马刺队",
-      "summary": "NBA 杯半决赛对阵形势已定：老鹰队、马刺队、凯尔特人队和灰熊队。",
-      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/grizzlies-handle-blazers-will-face-spurs-in-first-nba-cup-semifinal-game-052249472.html",
-      "publish_time": "2026-12-06T05:22:49+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-600dd37d842b",
-      "title": "斯蒂芬·库里已重返训练。他会在勇士队的下一场比赛中上场吗？",
-      "summary": "金州勇士队后卫斯蒂芬·库里已恢复训练，但能否参加周一的比赛仍存疑。",
-      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-returned-practice-play-051349123.html",
-      "publish_time": "2026-12-06T05:13:49+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-afb2d5dc408f",
-      "title": "休斯顿火箭队对阵菲尼克斯太阳队比赛前瞻",
-      "summary": "在NBA杯的两场补赛中，休斯敦火箭队不可能找到比这更好的对手了。由于詹姆斯·哈登的交易（以及随后与布鲁克林篮网的交易），休斯敦队拥有凤凰城太阳队的第一轮选秀权。因此，火箭队有必要击败太阳队 […]",
-      "source_url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-phoenix-suns-050000808.html",
-      "publish_time": "2026-12-06T05:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-67f61cbc215d",
-      "title": "活塞队对凯尔特人队最终比分：阵容不整的活塞队在杯赛四分之一决赛中失利",
-      "summary": "奥萨尔·汤普森拿下三双，但这对底特律队来说还不够",
-      "source_url": "https://sports.yahoo.com/nba/articles/pistons-vs-celtics-final-score-033424007.html",
-      "publish_time": "2026-12-06T03:34:24+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-eed26aec9d8c",
-      "title": "NBA 杯胜者与败者：凯尔特人队和灰熊队脱颖而出，晋级半决赛",
-      "summary": "在NBA杯四分之一决赛的连续第二个比赛之夜，一支外卡球队拿到了半决赛的入场券。这一次，是凯尔特人队。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-cup-winners-losers-jayson-033339872.html",
-      "publish_time": "2026-12-06T03:33:39+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7389,6 +7383,26 @@
       "away_team": "纽约尼克斯",
       "match_time": "2026-12-10T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/24975417",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-acdfadfc526d",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "奥兰多魔术",
+      "away_team": "芝加哥公牛",
+      "match_time": "2026-12-10T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/24975418",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-e19445b0ac56",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "华盛顿奇才",
+      "away_team": "印第安纳步行者",
+      "match_time": "2026-12-10T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/24975419",
       "tags": []
     }
   ]
