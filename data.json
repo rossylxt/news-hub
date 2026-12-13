@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-12T09:20:23.186293+00:00",
+  "generated_at": "2026-12-13T01:52:03.664651+00:00",
   "news": [
+    {
+      "id": "ai_cn-dcadd9b379a4",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary": "纯代码Coding出有声视频",
+      "source_url": "https://www.qbitai.com/2026/12/516721.html",
+      "publish_time": "2026-12-12T06:51:10+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-3840fcab4169",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "机器人必须及时应对变化",
+      "source_url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12T04:21:43+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-c0da529632fb",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "source_url": "https://www.qbitai.com/2026/12/516705.html",
+      "publish_time": "2026-12-12T02:52:20+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-59e4738a2db4",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "summary": "把自家生态整闭环了…",
+      "source_url": "https://www.qbitai.com/2026/12/516677.html",
+      "publish_time": "2026-12-12T02:40:24+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-c9f0e811d35e",
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -907,54 +955,6 @@
       "summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "source_url": "https://www.qbitai.com/2026/12/514522.html",
       "publish_time": "2026-12-02T13:14:04+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-859618aaa612",
-      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-      "summary": "一次性看懂中国人工智能的全貌",
-      "source_url": "https://www.qbitai.com/2026/12/514512.html",
-      "publish_time": "2026-12-02T09:03:48+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-cb946070b4ca",
-      "title": "啥？连影视飓风也开始做benchmark了？",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/12/514496.html",
-      "publish_time": "2026-12-02T06:44:06+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-86640ce8dac3",
-      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-      "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-      "source_url": "https://www.qbitai.com/2026/12/514476.html",
-      "publish_time": "2026-12-02T06:36:55+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-804602c1a600",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "summary": "万亿参数，2200 Token/s",
-      "source_url": "https://www.qbitai.com/2026/12/514404.html",
-      "publish_time": "2026-12-02T06:22:10+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -4860,6 +4860,18 @@
       ]
     },
     {
+      "id": "nba-f8b97c23dc5b",
+      "title": "凯里·欧文 suffers fractured thumb, but Mavericks get good news",
+      "summary": "Dallas Mavericks star 凯里·欧文 missed all of last season recovering from a torn anterior cruciate ligament injury su…",
+      "source_url": "https://sports.yahoo.com/nba/articles/kyrie-irving-suffers-fractured-thumb-194020356.html",
+      "publish_time": "2026-12-12T19:40:20+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-812d1bf2feea",
       "title": "NBA 杯：凯尔特人对维克托·文班亚马的压力测试引发了对马刺的质疑",
       "summary": "周五晚上，波士顿击败了圣安东尼奥，这表明文班亚马显然需要更多的帮助。",
@@ -5801,18 +5813,6 @@
       "summary": "悲伤的五个阶段为太阳队球迷提供了一条合适的路线图，帮助他们接受球队的现状。",
       "source_url": "https://sports.yahoo.com/nba/articles/5-stages-suns-grief-210000910.html",
       "publish_time": "2026-12-08T21:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0abbe11ed33e",
-      "title": "关于布朗的腘绳肌和76人队伤病的最新消息；埃奇科姆谈论第二年的心态",
-      "summary": "关于杰伦·布朗（杰伦·布朗）的腘绳肌伤情最新消息，以及更多关于76人队的信息。",
-      "source_url": "https://sports.yahoo.com/nba/articles/latest-browns-hamstring-sixers-injuries-205650877.html",
-      "publish_time": "2026-12-08T20:56:50+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7302,173 +7302,183 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-43eb212aa23d",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "莱万特",
-      "away_team": "阿拉维斯",
-      "match_time": "2026-12-12T13:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-9771dcc22396",
+      "id": "mp-fb-f68a7b25ed47",
       "sport": "football",
       "competition": "意甲",
-      "home_team": "卡利亚里",
-      "away_team": "威尼斯",
-      "match_time": "2026-12-12T14:00:00Z",
+      "home_team": "拉齐奥",
+      "away_team": "罗马",
+      "match_time": "2026-12-13T11:30:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-7abc46745b9b",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "斯图加特",
-      "away_team": "柏林联合",
-      "match_time": "2026-12-12T14:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-fb9859a271af",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "多特蒙德",
-      "away_team": "奥格斯堡",
-      "match_time": "2026-12-12T14:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-9b43d38700c8",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "科隆",
-      "away_team": "莱比锡红牛",
-      "match_time": "2026-12-12T14:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-7201023768a2",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "伊普斯维奇",
-      "away_team": "纽卡斯尔联",
-      "match_time": "2026-12-12T15:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-7221164f6ee7",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "利物浦",
-      "away_team": "利兹联",
-      "match_time": "2026-12-12T15:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-362dca86ade1",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "富勒姆",
-      "away_team": "布伦特福德",
-      "match_time": "2026-12-12T15:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-562df197a262",
+      "id": "mp-fb-f20b712a86e7",
       "sport": "football",
       "competition": "西甲",
-      "home_team": "比利亚雷亚尔",
-      "away_team": "巴列卡诺",
-      "match_time": "2026-12-12T15:15:00Z",
+      "home_team": "马德里竞技",
+      "away_team": "瓦伦西亚",
+      "match_time": "2026-12-13T13:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-15918d3dc1a4",
-      "sport": "football",
-      "competition": "法甲",
-      "home_team": "巴黎圣日耳曼",
-      "away_team": "巴黎FC",
-      "match_time": "2026-12-12T16:15:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-2db08c25f31f",
-      "sport": "football",
-      "competition": "意甲",
-      "home_team": "莱切",
-      "away_team": "萨索洛",
-      "match_time": "2026-12-12T17:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-80997d93430a",
+      "id": "mp-fb-9356546cf2f1",
       "sport": "football",
       "competition": "英超",
-      "home_team": "曼城",
-      "away_team": "切尔西",
-      "match_time": "2026-12-12T17:30:00Z",
+      "home_team": "桑德兰",
+      "away_team": "诺丁汉森林",
+      "match_time": "2026-12-13T14:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-e1890589650b",
+      "id": "mp-fb-cf65443b0fcd",
       "sport": "football",
-      "competition": "西甲",
-      "home_team": "马拉加",
-      "away_team": "巴塞罗那",
-      "match_time": "2026-12-12T17:30:00Z",
+      "competition": "英超",
+      "home_team": "布莱顿",
+      "away_team": "埃弗顿",
+      "match_time": "2026-12-13T14:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-d8d5ea14fb60",
+      "id": "mp-fb-adb53c47f418",
       "sport": "football",
-      "competition": "德甲",
-      "home_team": "门兴格拉德巴赫",
-      "away_team": "法兰克福",
-      "match_time": "2026-12-12T17:30:00Z",
+      "competition": "英超",
+      "home_team": "阿森纳",
+      "away_team": "伯恩茅斯",
+      "match_time": "2026-12-13T14:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-260041219cd5",
+      "id": "mp-fb-28548d1f4361",
       "sport": "football",
       "competition": "意甲",
-      "home_team": "科莫",
-      "away_team": "博洛尼亚",
-      "match_time": "2026-12-12T19:45:00Z",
+      "home_team": "国际米兰",
+      "away_team": "都灵",
+      "match_time": "2026-12-13T14:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-748f11fecaee",
+      "id": "mp-fb-876a3d2f4e12",
       "sport": "football",
-      "competition": "法甲",
-      "home_team": "尼斯",
-      "away_team": "朗斯",
-      "match_time": "2026-12-12T19:45:00Z",
+      "competition": "德甲",
+      "home_team": "美因茨05",
+      "away_team": "弗赖堡",
+      "match_time": "2026-12-13T14:30:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-eeb2c03e9a47",
+      "id": "mp-fb-8e8a14e4998a",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "拉科鲁尼亚",
+      "away_team": "毕尔巴鄂竞技",
+      "match_time": "2026-12-13T15:15:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-f34cfccbaf39",
       "sport": "football",
       "competition": "法甲",
-      "home_team": "昂热",
-      "away_team": "斯特拉斯堡",
-      "match_time": "2026-12-12T19:45:00Z",
+      "home_team": "雷恩",
+      "away_team": "摩纳哥",
+      "match_time": "2026-12-13T16:15:00Z",
       "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b8c4bf8f3a17",
+      "sport": "football",
+      "competition": "德甲",
+      "home_team": "霍芬海姆",
+      "away_team": "拜仁慕尼黑",
+      "match_time": "2026-12-13T16:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-038d238f2f83",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "帕尔马",
+      "away_team": "佛罗伦萨",
+      "match_time": "2026-12-13T17:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-f12d9617421a",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "皇家社会",
+      "away_team": "赫塔费",
+      "match_time": "2026-12-13T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-0c2e21518124",
+      "sport": "football",
+      "competition": "德甲",
+      "home_team": "云达不来梅",
+      "away_team": "勒沃库森",
+      "match_time": "2026-12-13T18:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-43179c9d9bcc",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "水晶宫",
+      "away_team": "曼联",
+      "match_time": "2026-12-13T19:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-7a70f4e1eafd",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "那不勒斯",
+      "away_team": "AC米兰",
+      "match_time": "2026-12-13T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-35d6e5f84d91",
+      "sport": "football",
+      "competition": "法甲",
+      "home_team": "里昂",
+      "away_team": "马赛",
+      "match_time": "2026-12-13T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-9c0c47c11f8f",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "皇家马德里",
+      "away_team": "奥萨苏纳",
+      "match_time": "2026-12-13T20:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-55ab65c3d8c8",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "夏洛特黄蜂",
+      "away_team": "多伦多猛龙",
+      "match_time": "2026-12-14T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718264",
       "tags": []
     }
   ]
