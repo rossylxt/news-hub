@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-12-13T15:46:05.512946+00:00",
+  "generated_at": "2026-12-14T06:14:21.762237+00:00",
   "news": [
+    {
+      "id": "ai_cn-fa5facb28b03",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "如何组织智能成为关键命题",
+      "source_url": "https://www.qbitai.com/2026/12/516918.html",
+      "publish_time": "2026-12-13T14:40:54+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5d2698cb4dd0",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "summary": "量子计算将以“双指数规律”增长",
+      "source_url": "https://www.qbitai.com/2026/12/516805.html",
+      "publish_time": "2026-12-13T14:35:32+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-caf490d64af9",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "source_url": "https://www.qbitai.com/2026/12/516849.html",
+      "publish_time": "2026-12-13T06:52:53+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-455c8eefc648",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "source_url": "https://www.qbitai.com/2026/12/516837.html",
+      "publish_time": "2026-12-13T06:30:06+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8cc07d44eb8c",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "source_url": "https://www.qbitai.com/2026/12/516815.html",
+      "publish_time": "2026-12-13T04:00:17+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-2eb5e57d67f0",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary": "数学家已验证",
+      "source_url": "https://www.qbitai.com/2026/12/516751.html",
+      "publish_time": "2026-12-13T03:54:26+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-0af98d7e294e",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "source_url": "https://www.qbitai.com/2026/12/516739.html",
+      "publish_time": "2026-12-13T03:52:06+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-dcadd9b379a4",
       "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -871,90 +955,6 @@
       "summary": "让认知与“感知行动”高效协作",
       "source_url": "https://www.qbitai.com/2026/12/514888.html",
       "publish_time": "2026-12-04T01:39:44+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-5b67986a9460",
-      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/12/514860.html",
-      "publish_time": "2026-12-03T13:41:53+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-ee32143d1768",
-      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-      "summary": "奇点真的存在",
-      "source_url": "https://www.qbitai.com/2026/12/514845.html",
-      "publish_time": "2026-12-03T13:39:44+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-4d178e968236",
-      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-      "summary": "AI数据行业的游戏规则变了",
-      "source_url": "https://www.qbitai.com/2026/12/514545.html",
-      "publish_time": "2026-12-03T06:41:33+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-1ce8bb80f109",
-      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-      "summary": "魏牌迈向全动力布局",
-      "source_url": "https://www.qbitai.com/2026/12/514540.html",
-      "publish_time": "2026-12-03T06:05:26+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-dbce4cfd5431",
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "summary": "跻身300B量级第一梯队",
-      "source_url": "https://www.qbitai.com/2026/12/514531.html",
-      "publish_time": "2026-12-03T04:59:37+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-0bb02f1ac8fd",
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-      "source_url": "https://www.qbitai.com/2026/12/514527.html",
-      "publish_time": "2026-12-03T02:25:05+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-841c7c5c295b",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
-      "source_url": "https://www.qbitai.com/2026/12/514522.html",
-      "publish_time": "2026-12-02T13:14:04+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,104 @@
       ]
     },
     {
+      "id": "jp_football_euro-0eae319e77c7",
+      "title": "垫底的水晶宫在与排名第 19 的曼联的“暗战”中获胜，时隔 9 场比赛终于迎来胜利！ 马特塔在停赛期满后的3场比赛中大爆发，攻入5球",
+      "summary": "[12月13日 英超联赛第15轮 水晶宫 2-1 曼联] 12月13日，英超联赛第15轮在各地举行，中场球员镰田大地和后卫富安健洋效力的水晶宫以2-1的比分击败了曼联。水晶宫时隔 9 场比赛终于取得胜利，虽然未能摆脱垫底的位置，但这场胜利意…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465203-465203-fl",
+      "publish_time": "2026-12-14T05:24:50+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "最下位クリスタル・パレス、19位マンUとの“裏天王山”制して9試合ぶり勝利! マテタが出停明け3試合5ゴール大爆発",
+      "_raw_summary": "[12.13 プレミアリーグ第15節 クリスタル・パレス 2-1 マンチェスター・U] プレミアリーグは13日、第15節を各地で行い、MF鎌田大地とDF冨安健洋所属のクリスタル・パレスがマンチェスター・ユナイテッドを2-1で破った。9試合ぶり勝利のクリスタル・パレスは最下位脱出こそならなかったが、19位のマンチェスター・Uに勝ち点11で並ぶ大きな勝利。鎌田はボランチでフル出場し、泥沼脱出"
+    },
+    {
+      "id": "jp_football_euro-17da07ab8e56",
+      "title": "水晶宫对曼联比赛记录",
+      "summary": "【英超联赛第15轮】（塞尔赫斯特公园球场）水晶宫 2-1（上半场1-0）曼联【水】让-菲利普·马特塔2（第35分钟、第59分钟）【曼】布莱恩·姆贝莫（第81分钟）【水】热雷米·皮诺（第14分钟）、镰田大地（第90分钟+6）【曼】布莱恩·姆贝…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465180-465180-fl",
+      "publish_time": "2026-12-14T05:24:50+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "クリスタル・パレスvsマンチェスター・U 試合記録",
+      "_raw_summary": "【プレミアリーグ第15節】(シェルハースト パーク)クリスタル・パレス 2-1(前半1-0)マンチェスター・U[ク]ジャン・フィリップ・マテタ2(35分、59分)[マ]ブライアン・ムベウモ(81分)[ク]ジェレミ・ピノ(14分)、鎌田大地(90分+6)[マ]ブライアン・ムベウモ(61分)└最下位クリスタル・パレス、19位マンUとの“裏天王山”制して"
+    },
+    {
+      "id": "jp_football_euro-a0a6533d0dd6",
+      "title": "里昂对阵马赛首发阵容公布",
+      "summary": "[12月13日 法国甲级联赛第14轮]（格鲁帕玛体育场）*28:45开球[里昂]首发门将 1 多米尼克·格里夫后卫 3 尼古拉斯·塔利亚菲科后卫 19 穆萨·尼亚卡特后卫 20 F. 巴歇尔中场 6 塔纳·特斯曼中场 7 欧内斯特·努阿马中…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465176-465176-fl",
+      "publish_time": "2026-12-13T20:16:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "リヨンvsマルセイユ スタメン発表",
+      "_raw_summary": "[12.13 フランス・リーグアン第14節](グルパマ スタジアム)※28:45開始[リヨン]先発GK 1 ドミニク・グレイフDF 3 ニコラス・タグリアフィコDF 19 ムサ・ニアカテDF 20 F. BacherMF 6 タナー・テスマンMF 7 アーネスト・ヌアマMF 8 コランタン・トリッソMF 11 中村敬斗MF 13 ザカリー・アテカメMF 16"
+    },
+    {
+      "id": "jp_football_euro-e32fd709a0c5",
+      "title": "铃木彩艳完封对手！ 在与考文垂队的坂元达裕的日本球员对决中，阿斯顿维拉以6球大胜，11场不败，升至第8位",
+      "summary": "[12月13日 英超联赛第15轮 科文垂 0-6 阿斯顿维拉] 英超联赛于13日进行了第15轮的比赛。中场球员坂元达裕所在的考文垂队与守门员铃木彩艳所在的阿斯顿维拉队展开对决。在这场两名日本球员均首发的对决中，阿斯顿维拉以 6-0 获胜。铃…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465177-465177-fl",
+      "publish_time": "2026-12-13T19:26:40+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "鈴木彩艶が完封! コベントリー坂元達裕との日本人対決はアストン・ビラが6発圧勝、11戦無敗で8位浮上",
+      "_raw_summary": "[12.13 プレミアリーグ第15節 コベントリー 0-6 アストン・ビラ] プレミアリーグは13日に第15節を行った。MF坂元達裕所属のコベントリーとGK鈴木彩艶所属のアストン・ビラが対戦。ともに先発した日本人対決はアストン・ビラが6-0で制した。鈴木はフル出場でクリーンシートを達成。坂元は後半28分までプレーした。 今季のカラバオ杯でも顔を合わせた両チームだが、リーグ戦での対戦は20"
+    },
+    {
+      "id": "jp_football_euro-399e56cf2378",
+      "title": "水晶宫对阵曼联首发阵容公布",
+      "summary": "[12月13日英超联赛第15轮]（塞尔赫斯特公园球场）※28:00开球[水晶宫]首发阵容：门将 1 迪恩·亨德森；后卫 5 阿克塞尔·迪萨西、6 杰迪·坎博、26 克里斯·理查兹；中场 10 杰雷米·皮诺、18 镰田大地、20 亚当·沃顿、…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465169-465169-fl",
+      "publish_time": "2026-12-13T17:52:01+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "クリスタル・パレスvsマンチェスター・U スタメン発表",
+      "_raw_summary": "[12.13 プレミアリーグ第15節](シェルハースト パーク)※28:00開始[クリスタル・パレス]先発GK 1 ディーン・ヘンダーソンDF 5 アクセル・ディサシDF 6 ジェイディー・カンボDF 26 クリス・リチャーズMF 10 ジェレミ・ピノMF 18 鎌田大地MF 20 アダム・ウォートンMF 24 ダリオ オソリオMF 30 オス"
+    },
+    {
+      "id": "jp_football_euro-587c48682e5b",
+      "title": "霍芬海姆对阵拜仁慕尼黑首发阵容公布",
+      "summary": "[12月13日 德甲第13轮]（莱茵-内卡体育场）※25:30开球[霍芬海姆]首发门将 1 奥利弗·鲍曼后卫 2 罗宾·弗拉纳奇后卫 28 町田浩树后卫 34 弗拉迪米尔·乔夫尔后卫 39 马茨·洛茨中场 7 莱昂·阿卜杜拉赫中场 11 菲…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465162-465162-fl",
+      "publish_time": "2026-12-13T17:38:01+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "ホッフェンハイムvsバイエルン スタメン発表",
+      "_raw_summary": "[12.13 ブンデスリーガ第13節](ライン・ネッカー・アレーナ)※25:30開始[ホッフェンハイム]先発GK 1 オリバー・バウマンDF 2 ロビン・フラナーチDF 28 町田浩樹DF 34 ブラディミール・ツォウファルDF 39 マッツ・ロッツMF 7 レオン・アブドゥラフMF 11 フィスニク・アスラニMF 14 アダム・ダギムMF 2"
+    },
+    {
+      "id": "jp_football_euro-a7e8a4d816a4",
+      "title": "皇家社会vs赫塔菲首发阵容公布",
+      "summary": "[12月13日 西甲第16轮]（阿诺埃塔球场）※26:30开球[皇家社会]首发阵容：门将 1 阿莱克斯·雷米罗；后卫 2 琼·阿兰布鲁、3 阿伊恩·穆尼奥斯、6 琼·马丁、19 马马杜·萨尔；中场 4 琼·戈罗查特吉、10 米克尔·奥亚萨瓦…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465167-465167-fl",
+      "publish_time": "2026-12-13T17:36:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "ソシエダvsヘタフェ スタメン発表",
+      "_raw_summary": "[12.13 ラ・リーガ第16節](アノエタ)※26:30開始[ソシエダ]先発GK 1 アレックス・レミロDF 2 ジョン・アランブルDF 3 アイエン・ムニョスDF 6 ジョン・マルティンDF 19 ママドゥ・サールMF 4 ジョン・ゴロチャテギMF 10 ミケル・オヤルサバルMF 12 ジョブ・オチェンMF 14 久保建英MF 18 カルロス"
+    },
+    {
       "id": "jp_football_euro-410b0547daae",
       "title": "堂安律回归的法兰克福队两次追平垫底的门兴格拉德巴赫队，最终战成平局",
       "summary": "[12月12日 德甲联赛第13轮 门兴格拉德巴赫 2-2 法兰克福] 德甲联赛第13轮于12日举行，排名第7的法兰克福在客场以2-2战平排名第18的门兴格拉德巴赫。刚刚伤愈的中场球员堂安律在下半场第 29 分钟替补上场，宣告复出。后卫小杉启…",
@@ -2936,6 +3034,20 @@
       ],
       "_raw_title": "ベルギー代表の21歳が大暴れ!!ニューカッスルが前田大然所属のイプスウィッチを3発撃破!",
       "_raw_summary": "[12.12 プレミアリーグ第15節 イプスウィッチ 0-3 ニューカッスル] プレミアリーグは12日に各地で第15節を開催。FW前田大然所属のイプスウィッチとニューカッスルの一戦は、アウェイのニューカッスルが0-3で勝利した。 イプスウィッチはこの敗戦で9試合未勝利(3分6敗)となり、34試合連続失点というプレミアリーグワースト記録に並んでしまう屈辱的な結果となった。一方のニューカッス"
+    },
+    {
+      "id": "jp_football_euro-677d1c8bb332",
+      "title": "在密集赛程之前……田中碧所在的利兹联队遭遇打击，奥卡福尔和阿伦森因伤离场",
+      "summary": "11日，中场球员田中碧所在的利兹联队主教练丹尼尔·法尔克透露，美国队中场球员布伦登·阿伦森和瑞士队前锋诺亚·奥卡福尔因伤离队。俱乐部官方网站报道了这一消息。 阿伦森在本周的训练中脚部骨折。他需要接受手术，预计将缺席约3个月。本赛季英超联赛共…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465052-465052-fl",
+      "publish_time": "2026-12-12T10:25:34+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "過密日程を前に…田中碧所属のリーズに痛手、オカフォー&アーロンソンが負傷離脱",
+      "_raw_summary": "MF田中碧が所属するリーズのダニエル・ファルケ監督は11日、アメリカ代表MFブレンデン・アーロンソンとスイス代表FWノア・オカフォーが負傷離脱することを明かした。クラブ公式サイトが伝えている。 アーロンソンは今週のトレーニング中に足を骨折。手術が必要となり、約3か月の離脱を余儀なくされるという。今季プレミアリーグでは14試合中、先発3試合を含む12試合に出場して1得点を記録。途中出場を"
     },
     {
       "id": "jp_football_euro-e33398be7ddc",
@@ -3812,99 +3924,39 @@
       ]
     },
     {
-      "id": "jp_football_euro-21787456ed60",
-      "title": "“只要把球踢进去就行”北原槙打入本届赛事第四粒进球，成为首开纪录的进球（50张）",
-      "summary": "11月4日，日本U-17国家队在U-17世界杯决赛阶段的第二轮比赛中以2-1的比分战胜了哥伦比亚U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464626-464626-pn",
-      "publish_time": "2026-12-05T11:50:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-3727926365de",
-      "title": "U-17日本队向哥伦比亚队复仇！ 连续两届进入8强：第2期（16张）",
-      "summary": "11月4日，日本U-17国家队在U-17世界杯决赛阶段的第二轮比赛中以2-1的比分战胜了哥伦比亚U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464625-464625-pn",
-      "publish_time": "2026-12-05T11:50:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-a7b460183078",
-      "title": "U-17日本队向哥伦比亚队复仇！ 连续两届晋级8强：第1辑（88张）",
-      "summary": "11月4日，日本U-17国家队在U-17世界杯决赛阶段的第二轮比赛中以2-1的比分战胜了哥伦比亚U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464623-464623-pn",
-      "publish_time": "2026-12-05T11:50:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-6b2d6f5cb494",
-      "title": "在上半场“几乎完美”的表现中先入2球！！ U-17日本队在最后顶住了猛攻，成功保住胜果。“通过这样的比赛，我们会变得更加强大。”",
-      "summary": "[12月4日 U-17世界杯淘汰赛第二轮 日本 2-1 哥伦比亚 多哈] U-17日本队在U-17世界杯淘汰赛第二轮中以2-1的比分击败哥伦比亚，连续两届晋级八强。虽然在比赛的最后阶段遭到了猛攻，但从整场比赛来看，日本队在射门数上以 24…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464572-464572-fl",
-      "publish_time": "2026-12-05T02:18:36+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-5786a270b0a9",
-      "title": "尽管凭借出色的防守和预判能力为球队晋级八强做出了贡献……但中场和田武士（浦和红钻）对自己在哥伦比亚一役的表现并不满意，“这是我在本届世界杯上感觉最差的一场比赛。”",
-      "summary": "[12月4日 U-17世界杯淘汰赛第二轮 日本 2-1 哥伦比亚 多哈] 中场和田武士（浦和）堪称日本队的中枢，为U-17日本队晋级U-17世界杯四分之一决赛做出了贡献。然而，他本人在回顾时表示：“就我个人而言，这次世界杯的感觉是最差的”，…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464569-464569-fl",
-      "publish_time": "2026-12-05T00:14:58+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-478d4a77d441",
+      "title": "杜克大学女子足球队在艾弗里·奥德尔（Avery Oder）的加时赛金球帮助下，以少打多的优势击败范德堡大学，首次夺得NCAA冠军。",
+      "summary": "在第二个加时赛中，Avery Oder 的一记漂亮远射为蓝魔队（Blue Devils）赢得了队史首个冠军奖杯。",
+      "source_url": "https://sports.yahoo.com/college-sports/article/duke-womens-soccer-beats-short-handed-vanderbilt-for-first-ncaa-title-on-avery-oders-golden-goal-in-double-ot-044533657.html",
+      "publish_time": "2026-12-14T04:10:18+00:00",
+      "category": "football_intl",
       "is_important": true,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-958e12979a0b",
-      "title": "日本vs哥伦比亚 比赛记录",
-      "summary": "【U-17世界杯决赛圈第二轮】（多哈）日本 2-1（上半场2-0）哥伦比亚【日】北原槙（第10分钟）、木村风斗（第25分钟）【哥】杰基·穆尼奥斯（第73分钟）【哥】西蒙·罗哈斯（第41分钟）、圣地亚哥·巴耶西利亚（第69分钟）主裁判：奥拉茨…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464561-464561-fl",
-      "publish_time": "2026-12-05T00:14:58+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-62dede1e069f",
+      "title": "曼城的问题是否会相互影响？",
+      "summary": "在周六与切尔西3-3战平后，曼城在过去12场比赛中取得了2场胜利。恩佐·马雷斯卡的球队在这段时间里展现出了他们未来可能达到的水平……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/does-one-issue-bleed-another-005300527.html",
+      "publish_time": "2026-12-14T00:53:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
-      "id": "jp_football_euro-bca4df6c7228",
-      "title": "国家队首粒进球是晋级八强的进球！！ “铁人”中场球员木村风斗（川崎F U-18）是场上唯一一位全勤首发的球员，“虽然很辛苦，但快乐占了上风。”",
-      "summary": "[12月4日 U-17世界杯淘汰赛第二轮 日本 2-1 哥伦比亚 多哈] 他在国家队的处子球是一脚漂亮的射门，帮助球队晋级U-17世界杯八强。中场球员木村风斗（川崎前锋U-18）在淘汰赛第二轮对阵哥伦比亚的比赛中攻入第二球。在击败南美冠军的…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464568-464568-fl",
-      "publish_time": "2026-12-04T23:46:35+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-74e8b9302602",
+      "title": "保利尼奥获邀担任国家队总监，但他更希望留在克鲁塞罗",
+      "summary": "自10月14日以来担任克鲁塞罗足球俱乐部执行董事的保利尼奥受到了中国足球协会的接触。该协会希望这位前防守型中场球员担任一个类似的职位……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/paulinho-offered-national-team-director-235800353.html",
+      "publish_time": "2026-12-13T23:58:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-e88d33f8f09d",
-      "title": "10号中场北原槙在U-17世界杯上攻入第4球！ FC东京队友配合进球“接下来只要把球踢进去就行了”",
-      "summary": "[12月4日 U-17世界杯淘汰赛第二轮 日本 2-1 哥伦比亚 多哈] 这是一次不辜负王牌号码的精彩表现。上半场第 10 分钟，日本 U-17 国家队的中场球员北原槙（藤枝）接到了中场球员中岛璃久（FC东京U-18）的直塞球，用右脚射门得…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464563-464563-fl",
-      "publish_time": "2026-12-04T19:40:22+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
@@ -4832,36 +4884,60 @@
       ]
     },
     {
-      "id": "football_intl-7396a956219a",
-      "title": "西汉姆联队对巴西中场球员燃起新希望：他们应该出手吗？",
-      "summary": "西汉姆联队可能会有另一次签下马修斯·马蒂内利的机会，因为弗鲁米嫩塞需要在2027年通过球员转会筹集约3050万英镑的资金。据《体育见证报》援引《环球体育报》和ES的报道称……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/west-ham-united-fresh-hope-211500135.html",
-      "publish_time": "2026-12-10T21:15:00+00:00",
-      "category": "football_intl",
+      "id": "nba-b108afd176b7",
+      "title": "'LeAce James:' 勒布朗·詹姆斯 celebrates his first golf hole-in-one",
+      "summary": "勒布朗·詹姆斯 posted a clip of his first hole-in-one where he jumped around in excitement with Grant Hill and Usher.",
+      "source_url": "https://sports.yahoo.com/golf/articles/leace-james-lebron-james-celebrates-021650236.html",
+      "publish_time": "2026-12-14T02:16:50+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-0f78ac0a96bb",
-      "title": "📸 Francesco Camarda 打入令人难忘的首粒进球，创造了米兰的历史",
-      "summary": "对于18岁的弗朗切斯科·卡马达来说，这是一个他将终生难忘的夜晚，因为他在欧洲联赛中与桑德兰的对决中为他的青训俱乐部AC米兰打进了他的第一个正式一线队进球……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/francesco-camarda-makes-milan-history-210900492.html",
-      "publish_time": "2026-12-10T21:09:00+00:00",
-      "category": "football_intl",
+      "id": "nba-18413cfb61d9",
+      "title": "卢卡·东契奇 ruled out again with calf injury despite Lakers’ long layoff",
+      "summary": "卢卡·东契奇 will miss his second straight game because of a right calf contusion when the Lakers host the Pelicans on Mo…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-ruled-again-calf-013307871.html",
+      "publish_time": "2026-12-14T01:33:07+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-ddb453165036",
-      "title": "德甲第 12 轮五大表现出色的球员",
-      "summary": "德甲第12轮比赛又为我们带来了一个精彩纷呈的德国足球周末。多特蒙德在鲁尔德比中战胜沙尔克，勒沃库森在比赛后期上演戏剧性逆转……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/five-standout-players-bundesliga-matchday-210800207.html",
-      "publish_time": "2026-12-10T21:08:00+00:00",
-      "category": "football_intl",
+      "id": "nba-ea79ea93db2e",
+      "title": "勒布朗·詹姆斯 hits first career hole-in-one, erupts on tee box before sprinting to the green",
+      "summary": "勒布朗·詹姆斯 was playing with Grant Hill and Usher at Isleworth Country Club in Florida on Sunday between games against…",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-hits-first-career-hole-in-one-erupts-on-tee-box-before-sprinting-to-the-green-233007209.html",
+      "publish_time": "2026-12-13T23:30:07+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-08b79b8271d9",
+      "title": "Amid three-point shooting slump, Lakers not sure when 卢卡·东契奇 will return",
+      "summary": "卢卡·东契奇 participated in part of the Lakers' practice after missing one game with a right calf contusion, but it's un…",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-focus-refining-long-range-225525332.html",
+      "publish_time": "2026-12-13T22:55:25+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-58843a317df4",
+      "title": "杰伦·布朗 and Dean Wade ruled out for their eighth straight game",
+      "summary": "杰伦·布朗, Dean Wade, and Franz Wagner have all been ruled out for Sixers-Magic on Monday, but Dominick Barlow appear…",
+      "source_url": "https://sports.yahoo.com/nba/articles/jaylen-brown-dean-wade-ruled-222818516.html",
+      "publish_time": "2026-12-13T22:28:18+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -5761,66 +5837,6 @@
       "summary": "在NBA方面，Nekias Duncan和Steve Jones将介绍参加NBA杯半决赛的所有四支球队的情况；在WNBA方面，金州女勇士队的中锋Kiah Stokes将与我们进行一场内容广泛的对话，话题涉及篮球、游行等。",
       "source_url": "https://sports.yahoo.com/nba/article/nba-cup-semifinals-preview--check-in-kiah-stokes-joins-the-show-221857815.html",
       "publish_time": "2026-12-08T22:07:34+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-10ce37a35a18",
-      "title": "湖人队公布了缺席训练的关键球员的伤情最新情况",
-      "summary": "卢卡·东契奇（右小腿挫伤）、奥斯汀·里夫斯（左脚跟酸痛）和昆汀·格莱姆斯（因个人原因请假缺席）周二没有参加湖人队的训练。东契奇在……时遭受了挫伤。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-injury-updates-key-players-215028816.html",
-      "publish_time": "2026-12-08T21:50:28+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-7369c16e5e0c",
-      "title": "波士顿凯尔特人队每日链接 12/8/26",
-      "summary": "您需要的所有凯尔特人队新闻尽在一处，方便快捷。",
-      "source_url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-214737209.html",
-      "publish_time": "2026-12-08T21:47:37+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c57f6182e15a",
-      "title": "随着斯科蒂·巴恩斯崭露头角成为超级巨星，猛龙队是否应该交易得到安东尼·戴维斯？",
-      "summary": "随着交易截止日的临近，为什么多伦多是一支值得关注的精彩球队。",
-      "source_url": "https://sports.yahoo.com/nba/article/with-scottie-barnes-emerging-as-a-superstar-should-the-raptors-trade-for-anthony-davis-214542913.html",
-      "publish_time": "2026-12-08T21:45:42+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-0c55509b2772",
-      "title": "奇才队预计将在截止日期前交易安东尼·戴维斯；据报道，勇士队、猛龙队和老鹰队是主要求购者",
-      "summary": "据 ESPN 报道，本赛季戴维斯一直保持健康，并像他一贯的全明星表现一样打球，但他和华盛顿预计不会参与今后的续约谈判。",
-      "source_url": "https://sports.yahoo.com/nba/article/wizards-expected-to-trade-anthony-davis-by-deadline-warriors-raptors-and-hawks-reportedly-leading-suitors-215730435.html",
-      "publish_time": "2026-12-08T21:38:50+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3e3197eda8cc",
-      "title": "波士顿凯尔特人队（15-8）客场对阵亚特兰大老鹰队（14-8）NBA 杯半决赛 12/8/26",
-      "summary": "凯尔特人队将迎战亚特兰大老鹰队，有望首次晋级NBA杯决赛。",
-      "source_url": "https://sports.yahoo.com/nba/articles/boston-celtics-15-8-atlanta-210000315.html",
-      "publish_time": "2026-12-08T21:00:00+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7310,193 +7326,193 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-f34cfccbaf39",
-      "sport": "football",
-      "competition": "法甲",
-      "home_team": "雷恩",
-      "away_team": "摩纳哥",
-      "match_time": "2026-12-13T16:15:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-b8c4bf8f3a17",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "霍芬海姆",
-      "away_team": "拜仁慕尼黑",
-      "match_time": "2026-12-13T16:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-038d238f2f83",
+      "id": "mp-fb-17d159733741",
       "sport": "football",
       "competition": "意甲",
-      "home_team": "帕尔马",
-      "away_team": "佛罗伦萨",
-      "match_time": "2026-12-13T17:00:00Z",
+      "home_team": "亚特兰大",
+      "away_team": "热那亚",
+      "match_time": "2026-12-14T17:30:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-f12d9617421a",
+      "id": "mp-fb-b39c162f8eb6",
       "sport": "football",
-      "competition": "西甲",
-      "home_team": "皇家社会",
-      "away_team": "赫塔费",
-      "match_time": "2026-12-13T17:30:00Z",
+      "competition": "意甲",
+      "home_team": "尤文图斯",
+      "away_team": "蒙扎",
+      "match_time": "2026-12-14T19:45:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-0c2e21518124",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "云达不来梅",
-      "away_team": "勒沃库森",
-      "match_time": "2026-12-13T18:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-43179c9d9bcc",
+      "id": "mp-fb-0f3f1805b122",
       "sport": "football",
       "competition": "英超",
-      "home_team": "水晶宫",
-      "away_team": "曼联",
-      "match_time": "2026-12-13T19:00:00Z",
+      "home_team": "赫尔城",
+      "away_team": "托特纳姆热刺",
+      "match_time": "2026-12-14T20:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     },
     {
-      "id": "mp-fb-7a70f4e1eafd",
-      "sport": "football",
-      "competition": "意甲",
-      "home_team": "那不勒斯",
-      "away_team": "AC米兰",
-      "match_time": "2026-12-13T19:45:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-35d6e5f84d91",
-      "sport": "football",
-      "competition": "法甲",
-      "home_team": "里昂",
-      "away_team": "马赛",
-      "match_time": "2026-12-13T19:45:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-9c0c47c11f8f",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "皇家马德里",
-      "away_team": "奥萨苏纳",
-      "match_time": "2026-12-13T20:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-55ab65c3d8c8",
+      "id": "mp-nba-c24029699c9e",
       "sport": "basketball",
       "competition": "NBA常规赛",
-      "home_team": "夏洛特黄蜂",
-      "away_team": "多伦多猛龙",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718264",
+      "home_team": "克利夫兰骑士",
+      "away_team": "圣安东尼奥马刺",
+      "match_time": "2026-12-15T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718275",
       "tags": []
     },
     {
-      "id": "mp-nba-8728cbc66ac3",
+      "id": "mp-nba-626a92fc3db2",
       "sport": "basketball",
       "competition": "NBA常规赛",
-      "home_team": "底特律活塞",
-      "away_team": "布鲁克林篮网",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718265",
+      "home_team": "波特兰开拓者",
+      "away_team": "丹佛掘金",
+      "match_time": "2026-12-15T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718276",
       "tags": []
     },
     {
-      "id": "mp-nba-c9b7e7523d53",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "奥兰多魔术",
-      "away_team": "费城76人",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718266",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-fddaa4b84a81",
+      "id": "mp-nba-f53eded73283",
       "sport": "basketball",
       "competition": "NBA常规赛",
       "home_team": "波士顿凯尔特人",
       "away_team": "华盛顿奇才",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718267",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718277",
       "tags": []
     },
     {
-      "id": "mp-nba-528279c0f0de",
+      "id": "mp-nba-776223e6060b",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "夏洛特黄蜂",
+      "away_team": "洛杉矶快船",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718278",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-b1b1c3c1c953",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "底特律活塞",
+      "away_team": "菲尼克斯太阳",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718279",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-86e0ba0499c5",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "印第安纳步行者",
+      "away_team": "金州勇士",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718280",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-8a9fd0b7038e",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "奥兰多魔术",
+      "away_team": "克利夫兰骑士",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718281",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-0ee877822ba7",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "布鲁克林篮网",
+      "away_team": "达拉斯独行侠",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718282",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-81e0244b3661",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "多伦多猛龙",
+      "away_team": "圣安东尼奥马刺",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718283",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-2f1b35bc76aa",
       "sport": "basketball",
       "competition": "NBA常规赛",
       "home_team": "芝加哥公牛",
-      "away_team": "迈阿密热火",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718268",
+      "away_team": "犹他爵士",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718284",
       "tags": []
     },
     {
-      "id": "mp-nba-c2aceb5fe2eb",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "达拉斯独行侠",
-      "away_team": "密尔沃基雄鹿",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718269",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-fcc6fd697832",
+      "id": "mp-nba-dab727937dda",
       "sport": "basketball",
       "competition": "NBA常规赛",
       "home_team": "孟菲斯灰熊",
-      "away_team": "金州勇士",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718270",
+      "away_team": "迈阿密热火",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718285",
       "tags": []
     },
     {
-      "id": "mp-nba-a77d819e7c71",
+      "id": "mp-nba-320afd8956c4",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "新奥尔良鹈鹕",
+      "away_team": "纽约尼克斯",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718286",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-fdfd412d269f",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "俄克拉荷马城雷霆",
+      "away_team": "萨克拉门托国王",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718288",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-3c2bc40ee295",
       "sport": "basketball",
       "competition": "NBA常规赛",
       "home_team": "休斯顿火箭",
-      "away_team": "纽约尼克斯",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718271",
+      "away_team": "密尔沃基雄鹿",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718289",
       "tags": []
     },
     {
-      "id": "mp-nba-eb3a68b1edab",
+      "id": "mp-nba-5af4e950386c",
       "sport": "basketball",
       "competition": "NBA常规赛",
-      "home_team": "菲尼克斯太阳",
-      "away_team": "亚特兰大老鹰",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718272",
+      "home_team": "明尼苏达森林狼",
+      "away_team": "洛杉矶湖人",
+      "match_time": "2026-12-16T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718290",
       "tags": []
     },
     {
-      "id": "mp-nba-93d1dd074a9d",
+      "id": "mp-nba-ec15bd8e3e02",
       "sport": "basketball",
       "competition": "NBA常规赛",
-      "home_team": "犹他爵士",
-      "away_team": "明尼苏达森林狼",
-      "match_time": "2026-12-14T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718273",
+      "home_team": "印第安纳步行者",
+      "away_team": "波特兰开拓者",
+      "match_time": "2026-12-17T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718291",
       "tags": []
     }
   ]
