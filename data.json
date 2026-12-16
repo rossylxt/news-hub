@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-16T13:29:37.295301+00:00",
+  "generated_at": "2026-12-16T22:11:11.797050+00:00",
   "news": [
+    {
+      "id": "ai_cn-b1a250de0f64",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "summary": "用上了5年前的芯片",
+      "source_url": "https://www.qbitai.com/2026/12/517567.html",
+      "publish_time": "2026-12-16T10:43:47+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-0ca916e714ec",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "source_url": "https://www.qbitai.com/2026/12/517585.html",
+      "publish_time": "2026-12-16T10:42:32+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-6d3153d80450",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "source_url": "https://www.qbitai.com/2026/12/517538.html",
+      "publish_time": "2026-12-16T09:43:28+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-1c5d814ac1af",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "source_url": "https://www.qbitai.com/2026/12/517531.html",
+      "publish_time": "2026-12-16T07:33:27+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-7720c62b2563",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "summary": "多场景交互AI硬件解决方案发布",
+      "source_url": "https://www.qbitai.com/2026/12/517527.html",
+      "publish_time": "2026-12-16T07:17:20+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5fc342277ee0",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "summary": "怎么开的？没准你也能自己搓一个",
+      "source_url": "https://www.qbitai.com/2026/12/517519.html",
+      "publish_time": "2026-12-16T01:45:06+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5c582c5c99c2",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "summary": "“每瓦吞吐量就是收入。”",
+      "source_url": "https://www.qbitai.com/2026/12/517511.html",
+      "publish_time": "2026-12-16T01:18:27+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-e4042dfb9bc9",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "summary": "重塑算力分配",
+      "source_url": "https://www.qbitai.com/2026/12/517503.html",
+      "publish_time": "2026-12-16T00:30:35+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-456153e7d53a",
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -866,99 +962,39 @@
       ]
     },
     {
-      "id": "ai_cn-ee1b672d7e8a",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "source_url": "https://www.qbitai.com/2026/12/515814.html",
-      "publish_time": "2026-12-07T08:03:39+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-a607d9f6450b",
+      "title": "谷歌推出首款专用前沿网络模型Titanium",
+      "summary": "该公司表示，谷歌的首个专用前沿网络模型具备强大的功能，曾被用于帮助研究人员发现关键系统的零日漏洞。",
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "publish_time": "2026-12-16T22:01:11+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-52c261a56907",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
-      "source_url": "https://www.qbitai.com/2026/12/515803.html",
-      "publish_time": "2026-12-07T07:47:59+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-8af16e2ba82b",
+      "title": "各州总检察长表示，他们不需要新的法律来约束前沿人工智能",
+      "summary": "四位州总检察长正在援引长期存在的疏忽、公共妨害和其他法律，以阻止潜在的危险前沿人工智能发展，而不是等待立法者通过新的安全立法。",
+      "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "publish_time": "2026-12-16T20:48:54+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-af2c22580196",
-      "title": "就在周三！MEET2027就要来了！",
-      "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-      "source_url": "https://www.qbitai.com/2026/12/515731.html",
-      "publish_time": "2026-12-07T07:26:50+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-2f8a35045f86",
+      "title": "正在发酵的黄仁勋丑闻：时间线",
+      "summary": "这是我们对英伟达联合创始人兼首席执行官黄仁勋辞职及复职以来所发生事件的最新时间表。",
+      "source_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publish_time": "2026-12-16T20:40:00+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-792713a1fc9b",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "summary": "还有福利可以领取",
-      "source_url": "https://www.qbitai.com/2026/12/515753.html",
-      "publish_time": "2026-12-07T07:21:56+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-3b58e60ba0dc",
-      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "summary": "奥特曼：我根本没派活",
-      "source_url": "https://www.qbitai.com/2026/12/515687.html",
-      "publish_time": "2026-12-07T06:21:22+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-f3454b2acd37",
-      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-      "summary": "模型、数据、训练框架都开源了",
-      "source_url": "https://www.qbitai.com/2026/12/515669.html",
-      "publish_time": "2026-12-07T04:55:49+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-27eb1087554a",
-      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-      "summary": "大规模回环DiT视频生成模型即将发布",
-      "source_url": "https://www.qbitai.com/2026/12/515661.html",
-      "publish_time": "2026-12-07T03:48:56+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-9c16b6c703bc",
-      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-      "summary": "千禧年七大难题在ShoaI开启全网直播",
-      "source_url": "https://www.qbitai.com/2026/12/515631.html",
-      "publish_time": "2026-12-07T03:47:18+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
@@ -1879,42 +1915,6 @@
       "summary": "Aikido 的收入在 10 个月内增长了 400%，达到约 1 亿美元。",
       "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "publish_time": "2026-12-03T16:27:49+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-01e51e2d67f9",
-      "title": "沃伦就英伟达黄仁勋的中国芯片销售和与特朗普的关系大加抨击",
-      "summary": "伊丽莎白·沃伦参议员（马萨诸塞州民主党）就向中国销售芯片、涉嫌欺诈以及与特朗普政府的联系等问题抨击了英伟达首席执行官黄仁勋，将这场争议定性为国家安全和政治腐败丑闻。",
-      "source_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "publish_time": "2026-12-03T15:48:02+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-7dba59d335f7",
-      "title": "Dew 的新网页浏览器是一款搭载 AI 代理的 Arc 替代品",
-      "summary": "Dew 的新浏览器是一款搭载 AI 代理的 Arc 替代品，目前仅适用于 Mac，计划将支持 Linux 和 Windows。",
-      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "publish_time": "2026-12-03T15:17:42+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-eb32c0c1c312",
-      "title": "在重组之际，Automattic 收购了一款适用于 WordPress 的 AI 设计工具",
-      "summary": "Miles 是 Andy Peatling 打造的一款设计工具，他之前的初创公司 BuddyPress 也被 Automattic 收购。",
-      "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "publish_time": "2026-12-03T14:20:33+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2880,6 +2880,20 @@
       "tags": [
         "Yahoo Finance"
       ]
+    },
+    {
+      "id": "jp_football_euro-ea703d3a18dc",
+      "title": "与考文垂的现有合同将于本赛季结束……据报道，阿斯顿维拉将日本国家队中场坂元达裕“列为首选引援目标”",
+      "summary": "日本国家队门将铃木彩艳所在的阿斯顿维拉似乎对考文垂的日本国家队中场坂元达裕表现出了兴趣。英国《足球内幕》报道了这一消息。 本赛季将征战舞台移至英超的考文垂队中，坂元已成为不可或缺的存在。他深得主教练弗兰克·兰帕德的信任，自英超第7轮对阵托特…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465312-465312-fl",
+      "publish_time": "2026-12-16T08:40:36+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "コベントリーとの現行の契約は今季限り…日本代表MF坂元達裕、アストン・ビラが「獲得候補の上位にリストアップ」と報道",
+      "_raw_summary": "日本代表GK鈴木彩艶が所属するアストン・ビラがコベントリーの同代表MF坂元達裕に関心を示しているようだ。英『フットボールインサイダー』が伝えた。 今季から戦いの場をプレミアリーグに移したコベントリーにおいて、坂元は不可欠な存在となっている。フランク・ランパード監督からの信頼も厚く、プレミア第7節トッテナム戦から9試合連続先発出場中。今季のリーグ戦で11試合に出場するだけでなく、鮮烈な2"
     },
     {
       "id": "jp_football_euro-54e5c4861929",
@@ -3914,18 +3928,6 @@
       "_raw_summary": "[12.5 プレミアリーグ第14節](ヴィラ・パーク)※24:00開始[アストン・ビラ]先発GK 1 鈴木彩艶DF 2 マティ・キャッシュDF 3 ビクトル・リンデロフDF 14 パウ・トーレスDF 22 イアン・マートセンMF 4 テイラー・ハーウッド・ベリスMF 7 ジョン・マッギンMF 10 エミリアーノ・ブエンディアMF 35 ジョアン"
     },
     {
-      "id": "jp_football_euro-ddf0f11b7c21",
-      "title": "U-17世界杯16强赛日本对哥伦比亚的到场啦啦队（11张）",
-      "summary": "11月4日，日本U-17国家队在U-17世界杯决赛阶段的第二轮比赛中以2-1的比分战胜了哥伦比亚U-17国家队。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464628-464628-pn",
-      "publish_time": "2026-12-05T11:50:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
       "id": "football_intl-e6b3a923e629",
       "title": "纽卡斯尔联队宣布计划新建体育场",
       "summary": "纽卡斯尔联队宣布，建造一座新体育场是俱乐部未来的“首选方向”。",
@@ -4886,11 +4888,71 @@
       ]
     },
     {
+      "id": "nba-71e9f80cdcea",
+      "title": "NBA trade rumors 2026-27: Dallas not talking 凯里·欧文 trade, Warriors eyeing 安东尼·戴维斯",
+      "summary": "For the Warriors to get 安东尼·戴维斯 would mean sending 德雷蒙德·格林 out the door, which is a big step culturally.",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-203608778.html",
+      "publish_time": "2026-12-16T20:36:08+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d1b9a6d4bc55",
+      "title": "NBA Week 9 Injury Report: 达米安·利拉德's status up in the air due to calf injury",
+      "summary": "达米安·利拉德 has already missed eight games with a right calf injury.",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-week-9-injury-report-192728837.html",
+      "publish_time": "2026-12-16T19:27:28+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-bd0800d75251",
+      "title": "斯蒂芬·库里 officially ruled out vs. Pacers with right elbow issue",
+      "summary": "斯蒂芬·库里 has been ruled out for Wednesday's game against the Pacers.",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-officially-ruled-out-vs-pacers-with-right-elbow-issue-213553866.html",
+      "publish_time": "2026-12-16T15:41:40+00:00",
+      "category": "nba",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-d4f4dc67513d",
       "title": "尼古拉·约基奇、贾·莫兰特在激烈的掘金队与开拓者队比赛中被驱逐出场",
       "summary": "当尼古拉·约基奇（Nikola Jokić）和贾·莫兰特（贾·莫兰特）发生冲突时，掘金队与开拓者队之间的肢体对抗达到了白热化，迫使波特兰替补席介入。",
       "source_url": "https://sports.yahoo.com/nba/articles/nikola-joki-ja-morant-ejected-121858321.html",
       "publish_time": "2026-12-16T12:18:58+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-0d83596477d0",
+      "title": "Why Warriors' 吉米·巴特勒 is confident in his undisclosed target return date",
+      "summary": "Golden State Warriors star 吉米·巴特勒 shared why he is confident that he can make his 2026-27 NBA season debut by his…",
+      "source_url": "https://sports.yahoo.com/nba/articles/why-warriors-jimmy-butler-confident-111718007.html",
+      "publish_time": "2026-12-16T11:17:18+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-12140964ed60",
+      "title": "Why Warriors' 吉米·巴特勒 is confident in his undisclosed target return date",
+      "summary": "Golden State Warriors star 吉米·巴特勒 shared why he is confident that he can make his 2026-27 NBA season debut by his…",
+      "source_url": "https://sports.yahoo.com/nba/articles/why-warriors-jimmy-butler-confident-111718928.html",
+      "publish_time": "2026-12-16T11:17:18+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -5779,66 +5841,6 @@
       "summary": "其中一个人就能带来很大的改变",
       "source_url": "https://sports.yahoo.com/nba/articles/sb-reacts-injured-dallas-mavericks-142721639.html",
       "publish_time": "2026-12-09T14:27:21+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-e8bb457ea6a9",
-      "title": "凯尔特人队和马刺队在进入NBA杯总决赛时的实力对比",
-      "summary": "凯尔特人和马刺队都是联盟中最好的球队，他们都将参加周五的NBA杯比赛。以下是两队的实力对比。",
-      "source_url": "https://sports.yahoo.com/nba/articles/celtics-spurs-stack-entering-nba-141019910.html",
-      "publish_time": "2026-12-09T14:10:19+00:00",
-      "category": "nba",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-ed88cf0efa10",
-      "title": "灰熊队老将以赛亚·斯图尔特在紧张的场面中因冲撞裁判而被驱逐出场",
-      "summary": "这不是我们第一次看到这位运动员被脾气所左右。",
-      "source_url": "https://sports.yahoo.com/nba/articles/grizzlies-veteran-isaiah-stewart-ejected-140708089.html",
-      "publish_time": "2026-12-09T14:07:08+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-e65931519124",
-      "title": "关注NBA中的北卡罗来纳大学球员",
-      "summary": "我们的Heels在职业赛场上表现如何？",
-      "source_url": "https://sports.yahoo.com/nba/articles/checking-tar-heels-nba-140000472.html",
-      "publish_time": "2026-12-09T14:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-973cb37911ab",
-      "title": "对于雄鹿队来说，一个乐观（但仍切合实际）的两年计划会是什么样的？",
-      "summary": "密尔沃基的未来可能黯淡无光，但也可能并非如此！",
-      "source_url": "https://sports.yahoo.com/nba/articles/could-optimistic-yet-still-realistic-130000195.html",
-      "publish_time": "2026-12-09T13:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-321a099c1c80",
-      "title": "NBA实力排名：尼克斯队和其他传统强队开局不顺",
-      "summary": "尼克斯队打得杂乱无章，已遭遇五连败。卫冕冠军在《今日美国》体育版的NBA实力排名中下滑了多少？",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-other-124956482.html",
-      "publish_time": "2026-12-09T12:49:56+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
