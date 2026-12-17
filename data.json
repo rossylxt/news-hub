@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-16T22:11:11.797050+00:00",
+  "generated_at": "2026-12-17T05:06:13.427897+00:00",
   "news": [
+    {
+      "id": "ai_cn-c505a1c34edb",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+      "source_url": "https://www.qbitai.com/2026/12/517675.html",
+      "publish_time": "2026-12-17T03:24:00+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-4b8da56110fa",
+      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "summary": "（原文暂无摘要，点击查看详情）",
+      "source_url": "https://www.qbitai.com/2026/12/517659.html",
+      "publish_time": "2026-12-17T01:59:08+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-ba724caf0ddb",
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "summary": "任务时间跨度提升10倍",
+      "source_url": "https://www.qbitai.com/2026/12/517636.html",
+      "publish_time": "2026-12-16T23:59:06+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-b1a250de0f64",
       "title": "李连杰，已经在用Seedance 2.6了！",
@@ -919,42 +955,6 @@
       "summary": "做出“影像云平台+大模型”长期运营新模式",
       "source_url": "https://www.qbitai.com/2026/12/515891.html",
       "publish_time": "2026-12-08T01:01:02+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-463d5e70a277",
-      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "summary": "MiniMax M4还在发力",
-      "source_url": "https://www.qbitai.com/2026/12/515883.html",
-      "publish_time": "2026-12-08T00:50:07+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-b917ae507e35",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "summary": "20万用户验证、覆盖29省招录库",
-      "source_url": "https://www.qbitai.com/2026/12/515849.html",
-      "publish_time": "2026-12-07T10:21:18+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-f8136b8b9a6f",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "source_url": "https://www.qbitai.com/2026/12/515845.html",
-      "publish_time": "2026-12-07T09:22:45+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,20 @@
       ]
     },
     {
+      "id": "jp_football_euro-cb373e7a8193",
+      "title": "国王杯冠军皇家社会在乙级联赛中苦战，但凭借逆转获胜晋级首轮……久保建英替补出场",
+      "summary": "[12月16日 国王杯第三轮 皇家社会 2-1 雷乌斯] 12月16日，国王杯（西班牙国王杯）第三轮（32强）的比赛在各地举行，卫冕冠军皇家社会以 2-1 击败了雷乌斯女足（第四级别）。中场球员久保建英在下半场第 27 分钟作为右边前卫替补…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465348-465348-fl",
+      "publish_time": "2026-12-16T22:28:05+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "国王杯覇者ソシエダ、4部に苦戦も逆転勝利で初戦突破…久保建英は途中出場",
+      "_raw_summary": "[12.16 コパ・デル・レイ3回戦 レウス 1-2 ソシエダ] コパ・デル・レイ(スペイン国王杯)は16日、3回戦(ラウンド32)を各地で行い、前回王者のソシエダがレウスFCレディス(4部)を2-1で破った。MF久保建英は後半27分から右サイドハーフで途中出場した。 昨季王者のソシエダはラウンド32からの登場。昨季2回戦(◯2-0)に続いてレウスFCレディスとアウェーで対戦した。 ソシ"
+    },
+    {
       "id": "jp_football_euro-ea703d3a18dc",
       "title": "与考文垂的现有合同将于本赛季结束……据报道，阿斯顿维拉将日本国家队中场坂元达裕“列为首选引援目标”",
       "summary": "日本国家队门将铃木彩艳所在的阿斯顿维拉似乎对考文垂的日本国家队中场坂元达裕表现出了兴趣。英国《足球内幕》报道了这一消息。 本赛季将征战舞台移至英超的考文垂队中，坂元已成为不可或缺的存在。他深得主教练弗兰克·兰帕德的信任，自英超第7轮对阵托特…",
@@ -2936,6 +2950,20 @@
       ],
       "_raw_title": "クリスタル・パレスvsマンチェスター・U 試合記録",
       "_raw_summary": "【プレミアリーグ第15節】(シェルハースト パーク)クリスタル・パレス 2-1(前半1-0)マンチェスター・U[ク]ジャン・フィリップ・マテタ2(35分、59分)[マ]ブライアン・ムベウモ(81分)[ク]ジェレミ・ピノ(14分)、鎌田大地(90分+6)[マ]ブライアン・ムベウモ(61分)└最下位クリスタル・パレス、19位マンUとの“裏天王山”制して"
+    },
+    {
+      "id": "jp_football_euro-5f879a7b61c6",
+      "title": "复出的蔡斯·亨利在加盟萨尔茨堡后打入首球！！ 北野飒太也时隔 7 周从伤病中复出",
+      "summary": "萨尔茨堡的后卫蔡斯·亨利于 13 日在奥地利联赛第 16 轮对阵沃尔夫斯贝格的比赛中打入了加盟后的首粒进球。比赛以 2-2 的平局告终。 比赛的进程十分艰难，萨尔茨堡队一度落后 2 球。然而，在上半场第 43 分钟，亨利对右侧角球做出了反应…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465192-465192-fl",
+      "publish_time": "2026-12-14T02:49:46+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "復活のチェイス・アンリがザルツブルク加入後初ゴール!! 北野颯太も怪我から7週間ぶり復帰",
+      "_raw_summary": "ザルツブルクのDFチェイス・アンリが13日、オーストリアリーグ第16節のボルフスベルガー戦で加入後初ゴールを決めた。試合は2-2の引き分けに終わっている。 試合は2点ビハインドの苦しい展開になった。それでも前半43分、右CKにアンリが反応。高い打点でヘディングシュートを放つと、GKの手を弾いたボールはゴールに吸い込まれた。チームは後半に追いつき、勝ち点1を獲得した。 現地メディア『クロ"
     },
     {
       "id": "jp_football_euro-a0a6533d0dd6",
@@ -3900,34 +3928,6 @@
       "_raw_summary": "[12.5 ラ・リーガ第15節 ビジャレアル 3-1 ソシエダ] ラ・リーガは5日、第15節を各地で行い、MF久保建英所属のソシエダはビジャレアルに1-3で敗れた。リーグワースト2位の34失点を記録しているソシエダは公式戦5連敗。久保は今月2日のR・マドリー戦(●0-4)に続き、2試合連続で出番がなかった。 現在6位ながらも11月以降の公式戦1勝1分5敗と大きく調子を落としているソシエダ"
     },
     {
-      "id": "jp_football_euro-f57ed4732755",
-      "title": "镰田大地所在的水晶宫队和铃木彩艳所在的阿斯顿维拉队在上半场均以3-0领先，但在下半场均失3球，最终打成平局……避免了8连败，但仍未能摆脱垫底的位置。",
-      "summary": "[12月5日 英超联赛第14轮 阿斯顿维拉 3-3 水晶宫] 12月5日，英超联赛第14轮的比赛在各地举行，门将铃木彩艳所在的阿斯顿维拉与中场球员镰田大地和后卫富安健洋所在的水晶宫交锋。上半场水晶宫以 3 球领先，但阿斯顿维拉在下半场追平，…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464663-464663-fl",
-      "publish_time": "2026-12-05T19:37:43+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "鎌田大地クリスタル・パレス、鈴木彩艶アストン・ビラに前半3-0リードも終盤3失点ドロー…8連敗回避も最下位脱出ならず",
-      "_raw_summary": "[12.5 プレミアリーグ第14節 アストン・ビラ 3-3 クリスタル・パレス] プレミアリーグは5日、第14節を各地で行い、GK鈴木彩艶所属のアストン・ビラと、MF鎌田大地とDF冨安健洋所属のクリスタル・パレスが対戦した。前半にクリスタル・パレスが3点を先行したが、アストン・ビラが後半に追いついて3-3のドロー。鈴木と鎌田はいずれも先発出場した。 試合は前半3分、いきなり見せ場が訪れた"
-    },
-    {
-      "id": "jp_football_euro-63feeb8883c7",
-      "title": "阿斯顿维拉对阵水晶宫首发阵容公布",
-      "summary": "[12月5日英超联赛第14轮]（维拉公园球场）※24:00开球[阿斯顿维拉]首发阵容：门将 1 铃木彩艳；后卫 2 马蒂·卡什、3 维克托·林德洛夫、14 帕乌·托雷斯、22 伊恩·马特森；中场 4 泰勒·哈伍德-贝利斯、7 约翰·麦金、1…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464640-464640-fl",
-      "publish_time": "2026-12-05T13:56:01+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "アストン・ビラvsクリスタル・パレス スタメン発表",
-      "_raw_summary": "[12.5 プレミアリーグ第14節](ヴィラ・パーク)※24:00開始[アストン・ビラ]先発GK 1 鈴木彩艶DF 2 マティ・キャッシュDF 3 ビクトル・リンデロフDF 14 パウ・トーレスDF 22 イアン・マートセンMF 4 テイラー・ハーウッド・ベリスMF 7 ジョン・マッギンMF 10 エミリアーノ・ブエンディアMF 35 ジョアン"
-    },
-    {
       "id": "football_intl-e6b3a923e629",
       "title": "纽卡斯尔联队宣布计划新建体育场",
       "summary": "纽卡斯尔联队宣布，建造一座新体育场是俱乐部未来的“首选方向”。",
@@ -4888,6 +4888,174 @@
       ]
     },
     {
+      "id": "nba-84cccec2cfde",
+      "title": "据报道，掘金队大动作，将戈登、恩纳吉和选秀权交易至快船队，换来八村塁、琼斯二世和邓恩。",
+      "summary": "多年来，亚伦·戈登一直是尼古拉·约基奇的完美搭档，无人能撼动他的地位，但本赛季的低迷表现改变了这一切。",
+      "source_url": "https://sports.yahoo.com/nba/articles/nuggets-shake-things-reportedly-trade-044841676.html",
+      "publish_time": "2026-12-17T04:48:41+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-812c65b7e0bf",
+      "title": "八村塁与两位前冈萨加大学队友联手",
+      "summary": "现在是位于“高里一英里城”的冈萨加东部校区。",
+      "source_url": "https://sports.yahoo.com/nba/articles/rui-hachimura-teams-two-former-044208530.html",
+      "publish_time": "2026-12-17T04:42:08+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-917db05ae6d7",
+      "title": "贾伦·布伦森 的关键时刻基因再次发威，帮助尼克斯队以激动人心的方式战胜鹈鹕队",
+      "summary": "关键先生回来了，尼克斯队在最后一刻惊险过关。",
+      "source_url": "https://sports.yahoo.com/nba/articles/jalen-brunson-clutch-gene-returns-041800466.html",
+      "publish_time": "2026-12-17T04:18:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-d79f8f92aac1",
+      "title": "勇士队错过了克里斯塔普斯·波尔津吉斯的重要截止日期",
+      "summary": "克里斯塔普斯·波尔津吉斯仍留在金州勇士队阵容中的事实，在周三变得更加引人注目。",
+      "source_url": "https://sports.yahoo.com/nba/articles/warriors-let-important-kristaps-porzingis-041723193.html",
+      "publish_time": "2026-12-17T04:17:23+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-e9d3a9566734",
+      "title": "泰雷斯·哈利伯顿在对阵勇士队的比赛中受伤离场，伤情进一步恶化：我们所了解的情况",
+      "summary": "泰雷斯·哈利伯顿在印第安纳步行者队与金州勇士队的比赛中提前离场。以下是球队对他受伤的说法。",
+      "source_url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-gets-more-bad-041658867.html",
+      "publish_time": "2026-12-17T04:16:58+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-60fb483f0dc0",
+      "title": "深入分析骑士队以130-112战胜魔术队的比赛：骑士队随詹姆斯·哈登的节奏前进",
+      "summary": "哈登不是骑士队的问题所在。",
+      "source_url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-130-112-041500195.html",
+      "publish_time": "2026-12-17T04:15:00+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-0f08a523c9a2",
+      "title": "卢卡·东契奇 makes Lakers history with hot start against Timberwolves",
+      "summary": "MINNEAPOLIS — 卢卡·东契奇 showed no signs of rust in his return to the court Wednesday night. The Slovenian superstar se…",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-makes-lakers-history-035833813.html",
+      "publish_time": "2026-12-17T03:58:33+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-e16964027073",
+      "title": "Chris Finch makes his feelings about 卢卡·东契奇’s MVP case clear",
+      "summary": "Chris Finch has had an opportunity to closely evaluate 卢卡·东契奇 over the years. Especially when Doncic led the Maveri…",
+      "source_url": "https://sports.yahoo.com/nba/articles/chris-finch-makes-feelings-luka-035253861.html",
+      "publish_time": "2026-12-17T03:52:53+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-0e149e9c6b4b",
+      "title": "Lakers unveil giant banner outside of arena to celebrate 卢卡·东契奇",
+      "summary": "The Lakers unveiled a giant banner outside of Crypto.com Arena on Wednesday in honor of 卢卡·东契奇 to celebrate his his…",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-unveil-giant-banner-outside-035114052.html",
+      "publish_time": "2026-12-17T03:51:14+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2ca3ca2ab193",
+      "title": "凯里·欧文 injury update: What we know after Mavs star exits game vs. Nets",
+      "summary": "凯里·欧文 hobbled off the court when he checked out of the Dallas Mavericks matchup against the Brooklyn Nets. Here's…",
+      "source_url": "https://sports.yahoo.com/nba/articles/kyrie-irving-injury-know-mavs-030741814.html",
+      "publish_time": "2026-12-17T03:07:41+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-74f83e00ec59",
+      "title": "吉米·巴特勒, nearing return, rejoins Warriors on road trip in Indiana",
+      "summary": "吉米·巴特勒 is getting closer and closer to returning to the basketball court.",
+      "source_url": "https://sports.yahoo.com/nba/articles/jimmy-butler-nearing-return-rejoins-025109916.html",
+      "publish_time": "2026-12-17T02:51:09+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-f736b2bf212d",
+      "title": "Pacers star 泰瑞斯·哈利伯顿 suddenly leaves win over Warriors early with left leg injury",
+      "summary": "泰瑞斯·哈利伯顿 suddenly left the court on Wednesday night after apparently tweaking his left leg.",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/pacers-star-tyrese-haliburton-suddenly-leaves-win-over-warriors-early-with-left-leg-injury-022512102.html",
+      "publish_time": "2026-12-17T01:42:22+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-98b7ae647107",
+      "title": "Warriors fans will be fired up with 吉米·巴特勒’s personal injury update",
+      "summary": "吉米·巴特勒 aims to return to NBA superstardom.At 37 years old and coming off an ACL tear in his right knee, Jimmy Butl…",
+      "source_url": "https://sports.yahoo.com/nba/articles/warriors-fans-fired-jimmy-butler-001236102.html",
+      "publish_time": "2026-12-17T00:12:36+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-8af6ab5a455b",
+      "title": "Nick Nurse addresses 乔尔·恩比德 trade rumors amid 76ers' struggles",
+      "summary": "Philadelphia 76ers coach Nick Nurse was asked about 乔尔·恩比德's future after a report mentioned him as a trade possibi…",
+      "source_url": "https://sports.yahoo.com/nba/articles/nick-nurse-addresses-joel-embiid-232533614.html",
+      "publish_time": "2026-12-16T23:25:33+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-71e9f80cdcea",
       "title": "NBA trade rumors 2026-27: Dallas not talking 凯里·欧文 trade, Warriors eyeing 安东尼·戴维斯",
       "summary": "For the Warriors to get 安东尼·戴维斯 would mean sending 德雷蒙德·格林 out the door, which is a big step culturally.",
@@ -5673,174 +5841,6 @@
       "summary": "Is 卢卡·东契奇 playing tonight for the Lakers against the Jazz?",
       "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-playing-tonight-latest-130124128.html",
       "publish_time": "2026-12-10T13:01:24+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-f44afd5ca4d2",
-      "title": "Why Lakers’ J·J·雷迪克 doesn’t think about Coach of Year considerations",
-      "summary": "Lakers coach J·J·雷迪克 explains why he'd rather not give the eventual voting for Coach of the Year award any thoughts.",
-      "source_url": "https://sports.yahoo.com/nba/articles/why-lakers-jj-redick-doesn-014636909.html",
-      "publish_time": "2026-12-10T01:46:36+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-455217800dc9",
-      "title": "NBA Insider hints Kings’ interest in All-Star forward that would signal the end of 多曼塔斯·萨博尼斯",
-      "summary": "Julius Randle of the New York Knicks is considered a potential trade target for 多曼塔斯·萨博尼斯 of the Indiana Pacers.W…",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-insider-hints-kings-interest-010058411.html",
-      "publish_time": "2026-12-10T01:00:58+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-4e0f98fa4ead",
-      "title": "Seven-time NBA champ says Lakers fans never fully embraced 勒布朗·詹姆斯 over impaired relationship with Kobe",
-      "summary": "Former NBA player Robert Horry speaks about Los Angeles Lakers fans and 勒布朗·詹姆斯.Robert Horry, a former Laker and se…",
-      "source_url": "https://sports.yahoo.com/nba/articles/seven-time-nba-champ-says-225841416.html",
-      "publish_time": "2026-12-09T22:58:41+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-53295aafa06c",
-      "title": "杰伦·布朗 remains out vs. Pistons after being full participant in practice",
-      "summary": "The Sixers will remain without 杰伦·布朗 and Dean Wade against a Detroit Pistons team nursing several injuries.",
-      "source_url": "https://sports.yahoo.com/nba/articles/jaylen-brown-remains-vs-pistons-221251436.html",
-      "publish_time": "2026-12-09T22:12:51+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-8b498de9d69a",
-      "title": "卢卡·东契奇 misses Lakers practice with injury as J·J·雷迪克 leaves status vs. Jazz open",
-      "summary": "卢卡·东契奇, who suffered a right calf contusion in the first half of Sunday’s 117-113 win over the Oklahoma City Thunde…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-leaves-lakers-204449960.html",
-      "publish_time": "2026-12-09T20:44:49+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-41c659735a0d",
-      "title": "如何观看2026年NBA杯决赛：在哪里观看直播、赛程安排等",
-      "summary": "本周五如何观看2026年NBA杯决赛。",
-      "source_url": "https://sports.yahoo.com/nba/article/how-to-watch-the-2026-nba-cup-finals-where-to-stream-schedule-and-more-170645123.html",
-      "publish_time": "2026-12-09T17:06:45+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-bfb6994f9ee5",
-      "title": "1 30支NBA球队的梦幻篮球惊喜（和失望）",
-      "summary": "随着NBA杯赛的结束，梦幻篮球分析师Dan Titus对每支NBA球队的现状进行了分析。",
-      "source_url": "https://sports.yahoo.com/fantasy/article/1-fantasy-basketball-surprise-and-disappointment-for-all-30-nba-teams-170155002.html",
-      "publish_time": "2026-12-09T17:01:55+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-673023a132db",
-      "title": "狄龙·哈珀在马刺队赢得 NBA 杯半决赛后脚踝严重扭伤，X 光检查结果呈阴性",
-      "summary": "这还不是官方消息，但感觉他不太可能在周五的NBA杯决赛中对阵波士顿。",
-      "source_url": "https://sports.yahoo.com/nba/articles/dylan-harper-leaves-spurs-nba-164844699.html",
-      "publish_time": "2026-12-09T16:48:44+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3552d7499f78",
-      "title": "亚当·西尔弗表示，他正在思考《GTA6》的成功将如何影响未来的NBA转播",
-      "summary": "亚当·西尔弗（Adam Silver）不能忽视《侠盗猎车手6》（Grand Theft Auto VI）所创造的近40亿美元的利润。",
-      "source_url": "https://sports.yahoo.com/nba/article/adam-silver-says-hes-thinking-about-how-gta6s-success-could-influence-future-nba-broadcasts-163125956.html",
-      "publish_time": "2026-12-09T16:31:25+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-9b0dd17cfe1e",
-      "title": "尼克斯公告：“不幸的是，我见他们的次数比见我孩子的次数还多。”",
-      "summary": "各位，再睡一觉就到了。再睡一觉，尼克斯队要么自感恩节以来的首次获胜，要么将连败势头至少延续到周六晚上。以下是您最喜爱的纽约人的一些言论。迈克·布朗谈到他在球队五连败期间向球员传达的信息：“专注于…… […]",
-      "source_url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-see-them-more-153122841.html",
-      "publish_time": "2026-12-09T15:31:22+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c085582fbaed",
-      "title": "在帮助尼克斯队结束了 53 年的 NBA 冠军荒后，贾伦·布伦森 被《时代》杂志评为 2026 年度运动员。",
-      "summary": "在尼克斯队冲击 2026 年 NBA 总冠军的征程中，布伦森在关键时刻一次次挺身而出。",
-      "source_url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html",
-      "publish_time": "2026-12-09T15:19:32+00:00",
-      "category": "nba",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-593107b43942",
-      "title": "76人队平庸的净胜分到底有多令人担忧？",
-      "summary": "76人队在东部战绩最佳，但他们的净胜分表明他们应该更接近50%的胜率。",
-      "source_url": "https://sports.yahoo.com/nba/articles/much-actual-concern-sixers-mediocre-145815866.html",
-      "publish_time": "2026-12-09T14:58:15+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-bd7697c417a6",
-      "title": "2026 年 NBA 杯凯尔特人队对阵马刺队决赛前瞻与预测",
-      "summary": "联盟迎来了理想的NBA杯决赛，由马刺对阵凯尔特人。",
-      "source_url": "https://sports.yahoo.com/nba/articles/celtics-vs-spurs-nba-cup-144333698.html",
-      "publish_time": "2026-12-09T14:43:33+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-bc7ef1b54022",
-      "title": "SB 反应：达拉斯独行侠队受伤",
-      "summary": "其中一个人就能带来很大的改变",
-      "source_url": "https://sports.yahoo.com/nba/articles/sb-reacts-injured-dallas-mavericks-142721639.html",
-      "publish_time": "2026-12-09T14:27:21+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7330,36 +7330,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-nba-ec15bd8e3e02",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "印第安纳步行者",
-      "away_team": "波特兰开拓者",
-      "match_time": "2026-12-17T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718291",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-00bb7fd81d70",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "费城76人",
-      "away_team": "达拉斯独行侠",
-      "match_time": "2026-12-17T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718292",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-106075a68920",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "丹佛掘金",
-      "away_team": "亚特兰大老鹰",
-      "match_time": "2026-12-17T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718293",
-      "tags": []
-    },
-    {
       "id": "mp-nba-afbd56bcb64f",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7517,6 +7487,36 @@
       "away_team": "奥兰多魔术",
       "match_time": "2026-12-19T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/21718308",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-707c52836e10",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "达拉斯独行侠",
+      "away_team": "芝加哥公牛",
+      "match_time": "2026-12-19T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718309",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-bcd42aba9b09",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "丹佛掘金",
+      "away_team": "洛杉矶湖人",
+      "match_time": "2026-12-19T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718310",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-e598fe3a2cc1",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "布伦特福德",
+      "away_team": "纽卡斯尔联",
+      "match_time": "2026-12-19T12:30:00Z",
+      "source_url": "https://www.football-data.org/",
       "tags": []
     }
   ]
