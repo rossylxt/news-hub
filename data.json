@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:46:20.018904+00:00",
+  "generated_at": "2026-12-18T23:27:51.123547+00:00",
   "news": [
     {
       "id": "ai_cn-0403b236ec97",
@@ -962,6 +962,30 @@
       ]
     },
     {
+      "id": "ai_intl-d4585979f444",
+      "title": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
+      "summary": "该数字权利组织还推出了一款免费浏览器扩展程序，可从Google和Bing中移除由人工智能生成的摘要。",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "publish_time": "2026-12-18T22:19:44+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-0e0621b8ee3c",
+      "title": "Anthropic 希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
+      "summary": "华尔街预计Anthropic的收入将达到万亿美元，即使这家人工智能公司、安全研究人员和立法者正在推动限制日益强大的人工智能模型的发展速度。",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "publish_time": "2026-12-18T20:48:26+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
       "id": "ai_intl-036af853acab",
       "title": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
       "summary": "这意味着用户可以通过手机摄像头向ChatGPT展示周围环境，从而根据所看到的内容获得答案。",
@@ -1891,30 +1915,6 @@
       "summary": "Cohere 的转录模型具有一种清理语音的模式，适合听写",
       "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "publish_time": "2026-12-07T14:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-65a1f3ff5d73",
-      "title": "QIZ Security完成1900万美元A轮融资，承诺在网络焦虑时代提供更好的加密技术",
-      "summary": "QIZ Security 正在专注于一个无处不在但却经常被忽视的在线安全领域：加密。",
-      "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "publish_time": "2026-12-07T13:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-f8e458ce7bab",
-      "title": "Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭其AI应用生成器",
-      "summary": "Anything建议其应用开发客户迁移至竞争对手Replit。",
-      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "publish_time": "2026-12-06T21:42:49+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,20 @@
       ]
     },
     {
+      "id": "jp_football_euro-8e2e70aea41c",
+      "title": "拜仁对不来梅比赛记录",
+      "summary": "【德甲第14轮】（安联球场）拜仁 2-0（上半场1-0）不来梅【不来梅】路易斯·迪亚斯（第13分钟）、达约·乌帕梅卡诺（第66分钟）【拜仁】首发门将 40 约纳斯·乌尔比希后卫 2 达约·乌帕梅卡诺后卫 3 金玟哉后卫 19 阿方索·戴维斯…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465432-465432-fl",
+      "publish_time": "2026-12-18T21:30:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "バイエルンvsブレーメン 試合記録",
+      "_raw_summary": "【ブンデスリーガ第14節】(アリアンツ・アレーナ)バイエルン 2-0(前半1-0)ブレーメン[バ]ルイス・ディアス(13分)、ダヨ・ウパメカノ(66分)[バイエルン]先発GK 40 ヨナス・ウルビッヒDF 2 ダヨ・ウパメカノDF 3 キム・ミンジェDF 19 アルフォンソ・デイビス(85分→DF 21 伊藤洋輝)DF 44 ヨシ"
+    },
+    {
       "id": "jp_football_euro-cb373e7a8193",
       "title": "国王杯冠军皇家社会在乙级联赛中苦战，但凭借逆转获胜晋级首轮……久保建英替补出场",
       "summary": "[12月16日 国王杯第三轮 皇家社会 2-1 雷乌斯] 12月16日，国王杯（西班牙国王杯）第三轮（32强）的比赛在各地举行，卫冕冠军皇家社会以 2-1 击败了雷乌斯女足（第四级别）。中场球员久保建英在下半场第 27 分钟作为右边前卫替补…",
@@ -3034,6 +3048,20 @@
       ],
       "_raw_title": "ソシエダvsヘタフェ スタメン発表",
       "_raw_summary": "[12.13 ラ・リーガ第16節](アノエタ)※26:30開始[ソシエダ]先発GK 1 アレックス・レミロDF 2 ジョン・アランブルDF 3 アイエン・ムニョスDF 6 ジョン・マルティンDF 19 ママドゥ・サールMF 4 ジョン・ゴロチャテギMF 10 ミケル・オヤルサバルMF 12 ジョブ・オチェンMF 14 久保建英MF 18 カルロス"
+    },
+    {
+      "id": "jp_football_euro-b0bb3106ece7",
+      "title": "里尔主帅谈到“摆脱对上田的依赖”的必要性：“我们必须找到其他解决方案。”",
+      "summary": "里尔的主教练卡洛·安切洛蒂承认球队目前对前锋上田绮世的依赖。该俱乐部的专业媒体《小里尔人报》报道了这一消息。 上田在 11 月的国家队比赛周结束后伤愈复出，在最近的 4 场正式比赛中连续进球，状态良好。在这 4 场比赛中，除了 1 个乌龙球…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465133-465133-fl",
+      "publish_time": "2026-12-13T11:01:45+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "リール指揮官が“脱・上田依存”の必要性を語る「別の解決策を見つけなければ」",
+      "_raw_summary": "リールのダビデ・アンチェロッティ監督がFW上田綺世に依存している現状を認めた。同クラブの専門メディア『ル・プティ・リロワ』が伝えている。 上田は11月の代表ウィーク明けに負傷から復帰し、公式戦で直近4試合連続ゴールと好調を維持。この4試合はオウンゴールによる1点を除くと、リールの得点者は全て日本代表ストライカーとなっている。 アンチェロッティ監督は13日のフランス・リーグアン第14節ロ"
     },
     {
       "id": "jp_football_euro-410b0547daae",
@@ -3900,32 +3928,28 @@
       "_raw_summary": "【ラ・リーガ第15節】(ラ・セラミカ)ビジャレアル 3-1(前半0-0)ソシエダ[ビ]カルロス・ロメロ(57分)、ジョージズ・ミカウタゼ(67分)、アジョセ・ペレス(89分)[ソ]ルカ・スチッチ(78分)[ビ]ローガン・コスタ(19分)[ソ]イゴール・スベルディア(53分)観衆:17,577人└守備崩壊続くソシエダ、公式戦5連敗…久保建英はま"
     },
     {
-      "id": "jp_football_euro-3872f0a142d9",
-      "title": "田中碧创下惊人的主场首发31场不败纪录！ 利兹联队在下半场补时阶段上演戏剧性进球，击败了前田大然效力的伊普斯维奇队",
-      "summary": "[12月5日 英超联赛第14轮 利兹联 2-1 伊普斯维奇] 英超联赛于5日进行了第14轮的比赛。中场田中碧所在的利兹联与前锋前田大然所在的伊普斯维奇的对决中，利兹联以2-1获胜。 利兹联在上轮客场以 0-2 输给了曼城，联赛三连胜就此终结…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464665-464665-fl",
-      "publish_time": "2026-12-05T20:13:27+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-525b6d3f7878",
+      "title": "Andoni Iraola provides 范戴克 update ahead of Liverpool vs Spurs",
+      "summary": "范戴克 Injury Update Leaves Liverpool Sweating Before Tottenham ClashLiverpool head into the Tottenham game wit…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/andoni-iraola-provides-virgil-van-215000684.html",
+      "publish_time": "2026-12-18T21:50:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "田中碧が驚異のホーム先発31戦無敗! リーズが後半AT劇的弾で前田大然所属のイプスウィッチ撃破",
-      "_raw_summary": "[12.5 プレミアリーグ第14節 リーズ 2-1 イプスウィッチ] プレミアリーグは5日に第14節を行った。MF田中碧が所属するリーズとFW前田大然が所属するイプスウィッチの対戦は、リーズが2-1で勝利した。 リーズは前節、敵地でマンチェスター・シティに0-2で敗れ、リーグ戦の連勝が3でストップ。勝ち点20の7位につけている。今季ホームでは3勝3分と無敗で、昨季から10試合連続で黒星が"
+        "Yahoo Sports"
+      ]
     },
     {
-      "id": "jp_football_euro-ab0d75801f9b",
-      "title": "皇家社会防线持续崩溃，官方赛事五连败……久保建英再次未获上场机会",
-      "summary": "[12月5日 西甲联赛第15轮 比利亚雷亚尔 3-1 皇家索西埃达] 西甲联赛第15轮于5日在多地举行，中场球员久保建英所在的皇家索西埃达以1-3不敌比利亚雷亚尔。皇家社会以 34 个失球数排名联赛倒数第二，在正式比赛中已遭遇五连败。继本月…",
-      "source_url": "https://web.gekisaka.jp/news/world/detail/?464664-464664-fl",
-      "publish_time": "2026-12-05T20:00:51+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-07afd6b6a547",
+      "title": "Mikel Arteta drops 布卡约·萨卡 hint ahead of Manchester United clash",
+      "summary": "布卡约·萨卡 Return Nears as Arsenal Weigh Careful Comeback PlanArsenal are getting closer to having 布卡约·萨卡 back on…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-drops-bukayo-saka-195000690.html",
+      "publish_time": "2026-12-18T19:50:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "守備崩壊続くソシエダ、公式戦5連敗…久保建英はまたも出番なし",
-      "_raw_summary": "[12.5 ラ・リーガ第15節 ビジャレアル 3-1 ソシエダ] ラ・リーガは5日、第15節を各地で行い、MF久保建英所属のソシエダはビジャレアルに1-3で敗れた。リーグワースト2位の34失点を記録しているソシエダは公式戦5連敗。久保は今月2日のR・マドリー戦(●0-4)に続き、2試合連続で出番がなかった。 現在6位ながらも11月以降の公式戦1勝1分5敗と大きく調子を落としているソシエダ"
+        "Yahoo Sports"
+      ]
     },
     {
       "id": "football_intl-ea59c660d34c",
@@ -4864,24 +4888,12 @@
       ]
     },
     {
-      "id": "football_intl-19215f36000d",
-      "title": "“我们代表着一家大俱乐部”——恩佐·马雷斯卡赞扬曼城的职业精神，球队已晋级卡拉宝杯半决赛",
-      "summary": "曼城主教练恩佐·马雷斯卡（Enzo Maresca）对球员们的态度感到满意。凭借对布拉德福德的全面胜利，伊蒂哈德球场的球队轻松晋级又一轮卡拉宝杯半决赛……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/represent-big-club-enzo-maresca-183000645.html",
-      "publish_time": "2026-12-17T18:30:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-1ffe17bdd2a6",
-      "title": "记者：利物浦不是签下超值中场球员的热门球队",
-      "summary": "利物浦转会新闻：大卫·林奇评估对洛里昂中场球员亚瑟·阿沃姆的兴趣利物浦与洛里昂中场球员亚瑟·阿沃姆传出绯闻，与此同时，有关该俱乐部……的猜测仍在继续。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/journalist-liverpool-aren-t-favourites-182000960.html",
-      "publish_time": "2026-12-17T18:20:00+00:00",
-      "category": "football_intl",
+      "id": "nba-7da5d002e11b",
+      "title": "泰瑞斯·哈利伯顿 will miss extended time as Pacers get bad news on injury",
+      "summary": "Indiana Pacers star 泰瑞斯·哈利伯顿 reaggravated his left hamstring injury and is headed for another extended period o…",
+      "source_url": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-miss-extended-time-205343330.html",
+      "publish_time": "2026-12-18T20:53:43+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -5829,18 +5841,6 @@
       "summary": "吉米·巴特勒 is getting closer and closer to returning to the basketball court.",
       "source_url": "https://sports.yahoo.com/nba/articles/jimmy-butler-nearing-return-rejoins-025109916.html",
       "publish_time": "2026-12-17T02:51:09+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-f736b2bf212d",
-      "title": "Pacers star 泰瑞斯·哈利伯顿 suddenly leaves win over Warriors early with left leg injury",
-      "summary": "泰瑞斯·哈利伯顿 suddenly left the court on Wednesday night after apparently tweaking his left leg.",
-      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/pacers-star-tyrese-haliburton-suddenly-leaves-win-over-warriors-early-with-left-leg-injury-022512102.html",
-      "publish_time": "2026-12-17T01:42:22+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7330,26 +7330,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-34d58c6c0139",
-      "sport": "football",
-      "competition": "德甲",
-      "home_team": "拜仁慕尼黑",
-      "away_team": "云达不来梅",
-      "match_time": "2026-12-18T19:30:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
-      "id": "mp-fb-72f3eb929e58",
-      "sport": "football",
-      "competition": "意甲",
-      "home_team": "莱切",
-      "away_team": "国际米兰",
-      "match_time": "2026-12-18T19:45:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-nba-a29aae0a2c3e",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7496,6 +7476,26 @@
       "home_team": "奥萨苏纳",
       "away_team": "比利亚雷亚尔",
       "match_time": "2026-12-19T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b2cfd617448c",
+      "sport": "football",
+      "competition": "德甲",
+      "home_team": "莱比锡红牛",
+      "away_team": "多特蒙德",
+      "match_time": "2026-12-19T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b5d1c3f398dc",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "罗马",
+      "away_team": "尤文图斯",
+      "match_time": "2026-12-19T19:45:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     }
