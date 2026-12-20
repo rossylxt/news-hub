@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:04:08.699269+00:00",
+  "generated_at": "2026-12-20T00:34:03.916522+00:00",
   "news": [
     {
       "id": "ai_cn-4ae20b512511",
@@ -4888,6 +4888,18 @@
       ]
     },
     {
+      "id": "nba-4f6a9feec843",
+      "title": "安东尼·爱德华兹 takes ‘crybaby’ shot at 卢卡·东契奇 after Lakers-Timberwolves game",
+      "summary": "Timberwolves star 安东尼·爱德华兹 did not approve of Luka Dončić’s antics during Friday night’s NBA game and used his do…",
+      "source_url": "https://sports.yahoo.com/nba/articles/anthony-edwards-takes-crybaby-shot-000327411.html",
+      "publish_time": "2026-12-20T00:03:27+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-d2a6b602c401",
       "title": "Lakers reveal surprising status for 卢卡·东契奇 vs Nuggets",
       "summary": "DENVER — 卢卡·东契奇 wasn’t available for Saturday’s game against the Nuggets. The Lakers ruled out the MVP candidate be…",
@@ -5829,18 +5841,6 @@
       "summary": "Toronto's 科怀·伦纳德 underwent an arthroscopic procedure on his left knee and will be re-evaluated in two months, the…",
       "source_url": "https://sports.yahoo.com/nba/breaking-news/article/kawhi-leonard-undergoes-left-knee-surgery-out-at-least-two-months-raptors-announce-204209067.html",
       "publish_time": "2026-12-17T19:26:21+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-edd9a2266092",
-      "title": "Lakers’ NBA Finals hero drops controversial stance on 勒布朗·詹姆斯 statue debate",
-      "summary": "The Lakers seem to be doing just fine without 勒布朗·詹姆斯. As one of the top teams in the Western Conference, Los Angel…",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-nba-finals-hero-drops-183228088.html",
-      "publish_time": "2026-12-17T18:32:28+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7330,106 +7330,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-nba-91191a7b393c",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "布鲁克林篮网",
-      "away_team": "华盛顿奇才",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718311",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-ad413b50c23b",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "多伦多猛龙",
-      "away_team": "休斯顿火箭",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718312",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-80fdd632ace1",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "孟菲斯灰熊",
-      "away_team": "菲尼克斯太阳",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718313",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-b2d25a615e0f",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "克利夫兰骑士",
-      "away_team": "犹他爵士",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718314",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-deb411b7b931",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "迈阿密热火",
-      "away_team": "萨克拉门托国王",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718315",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-80eea42644fe",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "亚特兰大老鹰",
-      "away_team": "俄克拉荷马城雷霆",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718316",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-0a679aac95b5",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "新奥尔良鹈鹕",
-      "away_team": "圣安东尼奥马刺",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718317",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-25c7bda48f86",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "波士顿凯尔特人",
-      "away_team": "底特律活塞",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718318",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-6eeaa2423931",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "密尔沃基雄鹿",
-      "away_team": "金州勇士",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718319",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-3ee45314669f",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "洛杉矶快船",
-      "away_team": "印第安纳步行者",
-      "match_time": "2026-12-20T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718320",
-      "tags": []
-    },
-    {
       "id": "mp-fb-cd79ee617b34",
       "sport": "football",
       "competition": "意甲",
@@ -7517,6 +7417,96 @@
       "away_team": "曼联",
       "match_time": "2026-12-20T16:30:00Z",
       "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b0f831093f12",
+      "sport": "football",
+      "competition": "德甲",
+      "home_team": "柏林联合",
+      "away_team": "霍芬海姆",
+      "match_time": "2026-12-20T16:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-601a17fa8a2c",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "热那亚",
+      "away_team": "乌迪内斯",
+      "match_time": "2026-12-20T17:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-eeb39536cbd2",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "赫塔费",
+      "away_team": "莱万特",
+      "match_time": "2026-12-20T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-f8364ec32cae",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "阿拉维斯",
+      "away_team": "埃尔切",
+      "match_time": "2026-12-20T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-a7c166475537",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "亚特兰大",
+      "away_team": "那不勒斯",
+      "match_time": "2026-12-20T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-a9514a83a8ec",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "拉科鲁尼亚",
+      "away_team": "皇家马德里",
+      "match_time": "2026-12-20T20:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-a2317c0c8b92",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "夏洛特黄蜂",
+      "away_team": "费城76人",
+      "match_time": "2026-12-21T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718321",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-eb0daa131a28",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "克利夫兰骑士",
+      "away_team": "纽约尼克斯",
+      "match_time": "2026-12-21T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718322",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-7ca960980d4a",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "奥兰多魔术",
+      "away_team": "萨克拉门托国王",
+      "match_time": "2026-12-21T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718324",
       "tags": []
     }
   ]
