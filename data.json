@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:50:50.629774+00:00",
+  "generated_at": "2026-12-20T23:15:34.795750+00:00",
   "news": [
     {
       "id": "ai_cn-6f15f2caf2ce",
@@ -962,6 +962,54 @@
       ]
     },
     {
+      "id": "ai_intl-6c602677ac5d",
+      "title": "《沙丘》导演表示“电影中没有人工智能”",
+      "summary": "“如果它取代了人类的创造力，那就有问题了。”",
+      "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publish_time": "2026-12-20T21:48:42+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-938a0448a04e",
+      "title": "美国参议院通过新的芯片出口管制法案",
+      "summary": "众议院可能在周一审议该法案。",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "publish_time": "2026-12-20T21:05:06+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-adaeaf42616b",
+      "title": "蒂莫西·查拉梅在《周六夜现场》节目结束时呼吁建立人工智能防护机制",
+      "summary": "蒂莫西·查拉梅在第四次主持《周六夜现场》时，以一句脏话和一个对人工智能行业的呼吁结束了节目。",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "publish_time": "2026-12-20T17:26:34+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-1ff1f6219ebb",
+      "title": "a16z的Martin Casado在人工智能领域取得了巨大成功，他正在打造自己的“西部世界”",
+      "summary": "Martin Casado 对人工智能的投入如此之大，以至于他正在打造一个灵感源自《西部世界》的持久性世界，他还将自己的房子交给 Grokbot，让它打造一个“怪诞科学”的家。",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "publish_time": "2026-12-20T16:10:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
       "id": "ai_intl-d833a9899808",
       "title": "美国联邦航空管理局（FAA）的举报人表示，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
       "summary": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
@@ -1867,54 +1915,6 @@
       "summary": "Bites 致力于颠覆在线订餐和送餐市场，通过其应用程序和 ChatGPT 等人工智能助手将消费者直接与餐厅联系起来，而不是依赖 DoorDash 和 Uber Eats 等第三方平台。",
       "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "publish_time": "2026-12-08T14:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-658230268b4f",
-      "title": "Inco AI 希望使用 AI 代理（没错，您猜对了）来加速 AI 推理",
-      "summary": "Inco是一家成立仅六个月的初创公司，刚刚筹集了4500万美元的资金。该公司使用AI代理来使其他AI运行得更快、成本更低。但由于它所需的芯片价格昂贵，且其研究成果可供任何人免费使用，因此该公司押注其来之不易的工程诀窍将使其保持领先地位。",
-      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "publish_time": "2026-12-08T11:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-370113a70837",
-      "title": "Instinct 与 DoorDash 合作，推出由派送员负责的派送服务",
-      "summary": "想让人工智能为您点一份墨西哥卷饼吗？Instinct与DoorDash之间的新合作关系有望将餐饮外卖的自动化提升到一个新的水平。",
-      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "publish_time": "2026-12-07T23:21:34+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-c6fab0bbe29f",
-      "title": "英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上",
-      "summary": "DeepSeek表示，它使用了受Nvidia与中国政府之间秘密协议约束的技术，于2024年训练了一个前沿大语言模型。",
-      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "publish_time": "2026-12-07T21:23:35+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-677b73aa45b5",
-      "title": "Suno 希望通过新标签重新定义什么是 AI 生成的音乐",
-      "summary": "新标签并不表示在创作过程中没有使用或很少使用人工智能。",
-      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "publish_time": "2026-12-07T20:00:00+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2880,6 +2880,48 @@
       "tags": [
         "Yahoo Finance"
       ]
+    },
+    {
+      "id": "jp_football_euro-7ce8d0704afd",
+      "title": "布莱顿vs伊普斯维奇 比赛记录",
+      "summary": "【英超联赛第16轮】（美国运通社区球场）布莱顿 4-0（上半场1-0）伊普斯维奇【布】迭戈·戈麦斯2（第36分钟、第59分钟）、帕斯卡尔·格罗斯（第68分钟）、扬库巴·明特（第82分钟）【布】杰克·欣谢尔伍德（第49分钟）【伊】雅各布·格里…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465557-465557-fl",
+      "publish_time": "2026-12-20T22:20:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "ブライトンvsイプスウィッチ 試合記録",
+      "_raw_summary": "【プレミアリーグ第16節】(AMEXスタジアム)ブライトン 4-0(前半1-0)イプスウィッチ[ブ]ディエゴ・ゴメス2(36分、59分)、パスカル・グロス(68分)、ヤンクバ・ミンテ(82分)[ブ]ジャック・ヒンシェルウッド(49分)[イ]ジェイコブ・グリーブス(7分)、クリスティアン・ウォルトン(86分)観衆:31,660人└前田大然が"
+    },
+    {
+      "id": "jp_football_euro-4d227e14ad1b",
+      "title": "水晶宫再次未能守住两球领先优势，痛失好局……虽然暂时超越曼联摆脱垫底位置，但仍未脱离降级区",
+      "summary": "[12月20日 英超联赛第16轮 桑德兰 2-2 水晶宫] 12月20日，英超联赛第16轮在各地举行，中场球员镰田大地和后卫富安健洋效力的水晶宫与桑德兰以2-2战平。在下半场补时阶段被戏剧性地进球，错失了胜利，在保级大战的直接对决中未能取得…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465559-465559-fl",
+      "publish_time": "2026-12-20T16:06:30+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "クリスタル・パレス、またも2点リード守れず痛恨ドロー…マンU抜いて暫定最下位脱出も降格圏抜け出せず",
+      "_raw_summary": "[12.20 プレミアリーグ第16節 サンダーランド 2-2 クリスタル・パレス] プレミアリーグは20日、第16節を各地で行い、MF鎌田大地とDF冨安健洋所属のクリスタル・パレスはサンダーランドと2ー2で引き分けた。後半アディショナルタイムの劇的被弾で勝利を逃し、残留争い直接対決で連勝ならず。鎌田はボランチでフル出場し、冨安はベンチ外だった。 今月16日のカラバオ杯に続き、中3日で実現"
+    },
+    {
+      "id": "jp_football_euro-3f0433a45e01",
+      "title": "尽管前田大然时隔约一个月再次首发并担任3个位置，但……伊普斯维奇仍被布莱顿完胜，在英超联赛中已10场不胜。",
+      "summary": "[12月20日 英超联赛第16轮 布莱顿 4-0 伊普斯维奇] 12月20日，英超联赛第16轮在各地举行。布莱顿以 4-0 击败伊普斯维奇，在正式比赛中已6场不败。伊普斯维奇的前锋前田大然自11月21日第11轮对阵托特纳姆的比赛以来首次首发…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465556-465556-fl",
+      "publish_time": "2026-12-20T16:00:03+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "前田大然が約1か月ぶり先発で3ポジション務めるも…イプスウィッチはブライトンに完敗、プレミア10戦未勝利",
+      "_raw_summary": "[12.20 プレミアリーグ第16節 ブライトン 4-0 イプスウィッチ] プレミアリーグは20日、各地で第16節を開催した。ブライトンはイプスウィッチを4-0で破って公式戦6試合負けなし。イプスウィッチのFW前田大然は11月21日の第11節・トッテナム戦以来の先発出場で右シャドー、右ウイングバック、左サイドハーフを担当したが、チームとしてチャンスが少なく見せ場は作れなかった。 立ち上が"
     },
     {
       "id": "jp_football_euro-77b23edfb8a7",
@@ -3892,42 +3934,6 @@
       ]
     },
     {
-      "id": "jp_football_euro-037caf71b791",
-      "title": "对阵巴西攻入2球的谷川萌萌子：“很高兴能为球队做出贡献”（37张）",
-      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464697-464697-pn",
-      "publish_time": "2026-12-06T07:25:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-51d041ea2b0c",
-      "title": "日本女足在世界杯东道主巴西以4-3获胜！：第2期（20张）",
-      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464692-464692-pn",
-      "publish_time": "2026-12-06T07:25:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-e5bf9da2cdbe",
-      "title": "日本女足4-3战胜世界杯东道主巴西！：第1期（85张）",
-      "summary": "日本女足国家队（日本铿锵玫瑰）于5日在国际友谊赛中以4-3的比分战胜巴西女足国家队。",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464691-464691-pn",
-      "publish_time": "2026-12-06T07:25:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
       "id": "football_intl-95f93a7e5bfd",
       "title": "Former Barcelona defender explains 安托万·格里兹曼’s departure – “He wasn’t the star”",
       "summary": "Retired Barcelona defender Samuel Umtiti has recently shared his experience of his former teammate 安托万·格里兹曼 at…",
@@ -4888,6 +4894,18 @@
       ]
     },
     {
+      "id": "nba-06f088730a58",
+      "title": "乔尔·恩比德 misses Sunday practice due to rolled ankle in win over Mavs",
+      "summary": "乔尔·恩比德’s status for Sixers-Hornets may be up in the air after the big man missed practice on Sunday due to rolling…",
+      "source_url": "https://sports.yahoo.com/nba/articles/joel-embiid-misses-sunday-practice-191718001.html",
+      "publish_time": "2026-12-20T19:17:18+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-039c9d97b010",
       "title": "No 卢卡·东契奇, no problem; Lakers beat Nuggets for fourth straight win",
       "summary": "No 卢卡·东契奇, no problem for the Lakers in Denver.",
@@ -5829,18 +5847,6 @@
       "summary": "Following a lengthy absence due to swelling in his left knee, seven-time NBA All-Star 科怀·伦纳德 has opted for arthro…",
       "source_url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-miss-least-two-201534220.html",
       "publish_time": "2026-12-17T20:15:34+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-c3f24ae2f695",
-      "title": "卢卡·东契奇 Magic on full display in historic night: ‘I saw the rim [get] pretty wide’",
-      "summary": "MINNEAPOLIS — Austin Reaves couldn’t help himself. 卢卡·东契奇 had just made history. So Reaves took it upon himself to…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-magic-full-display-195820033.html",
-      "publish_time": "2026-12-17T19:58:20+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7330,16 +7336,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-a9514a83a8ec",
-      "sport": "football",
-      "competition": "西甲",
-      "home_team": "拉科鲁尼亚",
-      "away_team": "皇家马德里",
-      "match_time": "2026-12-20T20:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-nba-a2317c0c8b92",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7527,6 +7523,16 @@
       "away_team": "波特兰开拓者",
       "match_time": "2026-12-23T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/21718338",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-10006b2db9b1",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "布鲁克林篮网",
+      "away_team": "圣安东尼奥马刺",
+      "match_time": "2026-12-23T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718339",
       "tags": []
     }
   ]
