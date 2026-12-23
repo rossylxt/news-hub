@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-23T08:44:29.851343+00:00",
+  "generated_at": "2026-12-23T17:10:23.335927+00:00",
   "news": [
+    {
+      "id": "ai_cn-d7141b098c8e",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "source_url": "https://www.qbitai.com/2026/12/519073.html",
+      "publish_time": "2026-12-23T14:10:35+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-3ec07d0194f3",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "source_url": "https://www.qbitai.com/2026/12/519067.html",
+      "publish_time": "2026-12-23T10:32:35+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-634aa562b406",
       "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -931,30 +955,6 @@
       "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
       "source_url": "https://www.qbitai.com/2026/12/517377.html",
       "publish_time": "2026-12-15T09:41:45+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-56ea739ab7d5",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/12/517350.html",
-      "publish_time": "2026-12-15T08:49:21+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-5bfb4b2e06dc",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "summary": "真机闭环决策迈入亚秒级",
-      "source_url": "https://www.qbitai.com/2026/12/517336.html",
-      "publish_time": "2026-12-15T08:30:13+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -2882,6 +2882,18 @@
       ]
     },
     {
+      "id": "jp_football_euro-744ccc699e1a",
+      "title": "U-17世界杯失利两周后……突然收到追加征召的通知，和田武士（浦和）“跳级”参加U-19日本国家队的比赛",
+      "summary": "22日上午接到了电话。浦和红钻的中场和田武士正躺在床上玩游戏，这时屏幕上显示有来电。“这该怎么办……”他表示，自己曾有一瞬间犹豫是否要中断游戏，但还是觉得“电话毕竟更重要”，于是接起了电话。电话的内容是通知他立即加入U-19日本国家队。 由…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?465670-465670-fl",
+      "publish_time": "2026-12-23T08:00:53+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
       "id": "jp_football_euro-903931f1cf22",
       "title": "伯恩利中场旗手怜央因腿筋受伤将缺席数周……本赛季联赛出场18次，打入2球，助攻3次",
       "summary": "伯恩利中场旗手怜央似乎被迫退出征战。当地报纸《伯恩利快报》报道了此事。 本赛季，旗手从凯尔特人队转会至伯恩利队，在英格兰冠军联赛（英格兰二级联赛）中出场 18 场，攻入 2 球，送出 3 次助攻。在这支排名第 23 位、处于降级区的球队中，…",
@@ -2894,6 +2906,30 @@
       ],
       "_raw_title": "バーンリーMF旗手怜央がハムストリング負傷、数週間の離脱へ…今季リーグ戦18試合2得点3アシスト",
       "_raw_summary": "バーンリーMF旗手怜央が戦線離脱を余儀なくされたようだ。地元紙『バーンリー・エクスプレス』が伝えている。 今季、セルティックからバーンリーに加入した旗手はチャンピオンシップ(イングランド2部)18試合2得点3アシストを記録。降格圏の23位に沈むチームにおいて、主軸としてさらなる奮起が期待されていた。 しかし、19日に行われた第22節ストーク・シティ戦に先発出場した際に負傷。前半18分に"
+    },
+    {
+      "id": "jp_football_euro-e05da8a59063",
+      "title": "从英格兰各年龄段国家队到日本U-19国家队……罗林斯·卢克（狼队）吐露对“日本国旗”的感受",
+      "summary": "他曾作为英格兰各年龄段国家队的成员开启职业生涯，但他说，代表日本队出战也是他从小以来的梦想。“在母亲的影响下，我在一个相当日本化的环境中长大。从小我就支持日本国家队。”中场球员罗林斯·卢克（狼队）在 11 月的美国拉练中首次入选日本 U-1…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?465646-465646-fl",
+      "publish_time": "2026-12-23T00:21:19+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
+    },
+    {
+      "id": "jp_football_euro-c1d57103f323",
+      "title": "神村学园前队长、U-19日本国家队后卫中野阳斗（磐城）将迎来以夺得锦标赛冠军为开端的“波澜壮阔的一年”的收官之战",
+      "summary": "他不断从最后一道防线发出声音，指挥着防守阵容。U-19日本国家队后卫中野阳斗（磐城）于22日在千叶市举行的国内集训第二天训练中担任三后卫的一角，展现了精准的防守。这位中后卫自高中毕业后的第一年起就在J联赛积累实战经验，目前正以明年的U20亚…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?465647-465647-fl",
+      "publish_time": "2026-12-22T23:08:48+00:00",
+      "category": "jp_football_euro",
+      "is_important": true,
+      "tags": [
+        "ゲキサカ 日本代表"
+      ]
     },
     {
       "id": "jp_football_euro-f9255f791fc1",
@@ -3910,39 +3946,15 @@
       ]
     },
     {
-      "id": "jp_football_euro-23015fb147c2",
-      "title": "争夺首次晋级四强的比赛将于今晚 22 点开打！！ U-17日本队在对阵法国队前一天的训练：中场和前锋阵容第1辑（24张）",
-      "summary": "6日，日本U-17国家队进行了U-17世界杯四分之一决赛对阵法国队的前一天训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464738-464738-pn",
-      "publish_time": "2026-12-06T22:57:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
+      "id": "football_intl-1a33dce12b69",
+      "title": "基利安·姆巴佩 only two goals away from beating 克里斯蒂亚诺·罗纳尔多’s milestone in Champions League",
+      "summary": "基利安·姆巴佩 recently made headlines by becoming the player with the highest number of goals in the Champions League be…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-only-two-goals-155400577.html",
+      "publish_time": "2026-12-23T15:54:00+00:00",
+      "category": "football_intl",
+      "is_important": true,
       "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-c06071283279",
-      "title": "争夺首次晋级四强的关键一战将于今晚 22 点打响！！ U-17日本队在对阵法国队的前一天进行训练：后卫阵容（24张照片）",
-      "summary": "6日，日本U-17国家队进行了U-17世界杯四分之一决赛对阵法国队的前一天训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464737-464737-pn",
-      "publish_time": "2026-12-06T22:56:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
-      "id": "jp_football_euro-8d02442e06f7",
-      "title": "争夺首次晋级四强的比赛将于今晚 22 点开打！！ U-17日本队在对阵法国队的前一天进行训练：三名守门员（12张照片）",
-      "summary": "6日，日本U-17国家队进行了U-17世界杯四分之一决赛对阵法国队的前一天训练。●2026年U-17世界杯专题",
-      "source_url": "https://web.gekisaka.jp/photonews/japan/detail/?464736-464736-pn",
-      "publish_time": "2026-12-06T22:55:00+00:00",
-      "category": "jp_football_euro",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
@@ -4887,18 +4899,6 @@
       "summary": "皇家马德里主教练何塞·穆里尼奥坚持认为，对于恩德里克来说，“如果以前大门是关着的，现在更是如此”，即使在球员要求转会之后，他仍旧如此认为，并抨击米兰“不道德”……",
       "source_url": "https://sports.yahoo.com/soccer/articles/mourinho-endrick-door-closed-milan-153600702.html",
       "publish_time": "2026-12-19T15:36:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-50aea095a6a3",
-      "title": "据报道，巴塞罗那的夏季签约球员因缺乏出场机会，正在考虑于 1 月离队",
-      "summary": "据《体育报》援引克罗地亚媒体的报道，多米尼克·利瓦科维奇正在考虑在1月转会窗口期间离开巴塞罗那，因为他对缺乏上场时间感到越来越沮丧……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-summer-signing-considering-january-153400095.html",
-      "publish_time": "2026-12-19T15:34:00+00:00",
       "category": "football_intl",
       "is_important": false,
       "tags": [
