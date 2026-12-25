@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-25T00:03:10.000834+00:00",
+  "generated_at": "2026-12-25T05:46:12.349246+00:00",
   "news": [
+    {
+      "id": "ai_cn-de87152e73a7",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "source_url": "https://www.qbitai.com/2026/12/519396.html",
+      "publish_time": "2026-12-25T03:44:33+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-f3a3f0040048",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "summary": "方言也没问题",
+      "source_url": "https://www.qbitai.com/2026/12/519374.html",
+      "publish_time": "2026-12-25T03:37:53+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-7f55bb613670",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "summary": "17个Agent，自己把婚结了、娃养了",
+      "source_url": "https://www.qbitai.com/2026/12/519354.html",
+      "publish_time": "2026-12-25T01:13:15+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-5534836c5cc9",
       "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -926,39 +962,39 @@
       ]
     },
     {
-      "id": "ai_cn-b1a250de0f64",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "summary": "用上了5年前的芯片",
-      "source_url": "https://www.qbitai.com/2026/12/517567.html",
-      "publish_time": "2026-12-16T10:43:47+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-f723da147028",
+      "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
+      "summary": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publish_time": "2026-12-24T22:32:42+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-0ca916e714ec",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "source_url": "https://www.qbitai.com/2026/12/517585.html",
-      "publish_time": "2026-12-16T10:42:32+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-92405b384c61",
+      "title": "为什么今年科技让我们感到抓狂",
+      "summary": "科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在线下变得越来越普遍。",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "publish_time": "2026-12-24T16:01:28+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
-      "id": "ai_cn-6d3153d80450",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "source_url": "https://www.qbitai.com/2026/12/517538.html",
-      "publish_time": "2026-12-16T09:43:28+00:00",
-      "category": "ai_cn",
+      "id": "ai_intl-92a407871bad",
+      "title": "热门待办事项应用程序Things现已与ChatGPT和Claude兼容",
+      "summary": "用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "publish_time": "2026-12-24T15:00:00+00:00",
+      "category": "ai_intl",
       "is_important": false,
       "tags": [
-        "量子位"
+        "TechCrunch"
       ]
     },
     {
@@ -979,6 +1015,18 @@
       "summary": "据员工以及来自嵌入Frontier实验室的独立研究人员的两份新报告称，第一家上市的人工智能公司Anthropic由数万名代理人运营，而人类则在努力追赶。",
       "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "publish_time": "2026-12-23T18:51:10+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-800bb5dd8a5e",
+      "title": "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
+      "summary": "Palo Alto Networks表示，此次收购将帮助各组织在人工智能攻击者利用安全漏洞之前修补这些漏洞。",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publish_time": "2026-12-23T18:12:10+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -1867,54 +1915,6 @@
       "summary": "Citadel Securities和企业支出平台Ramp的一项新研究表明，为人工智能基础设施支出热潮提供合理性的“杰文斯悖论”正开始显现裂痕。",
       "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "publish_time": "2026-12-09T20:04:30+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-bfbcae96ae4c",
-      "title": "Claude 的新“探索”页面将让您找到同事创建的构件",
-      "summary": "Anthropic还将发布一个精心策划的公共制品页面。",
-      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "publish_time": "2026-12-09T19:00:00+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-b88e36a4de53",
-      "title": "随着谷歌推出其AI代理“minis”，Meta的Muse也登陆Messenger",
-      "summary": "此次扩展将以一种人们已经熟悉的形式——即时通讯应用——让更多人接触到Muse，而不是要求他们下载一个单独的应用来运行这款AI助手。",
-      "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "publish_time": "2026-12-09T17:50:19+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-a9db8aea93b7",
-      "title": "ChatGPT再次成为苹果在美国最受欢迎的免费iPhone应用程序",
-      "summary": "ChatGPT 之后是 Google Gemini、TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail 和 CapCut。",
-      "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "publish_time": "2026-12-09T17:47:47+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-f5ab0709f551",
-      "title": "曾将Fig出售给亚马逊的创始人筹集了4100万美元，用于将Vibe Coding引入企业",
-      "summary": "Hercules 得到了 General Catalyst 和 a16z 的支持，旨在帮助企业用 AI 生成的定制应用程序取代现成软件。",
-      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "publish_time": "2026-12-09T17:00:00+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2879,6 +2879,18 @@
       "is_important": false,
       "tags": [
         "Yahoo Finance"
+      ]
+    },
+    {
+      "id": "jp_football_euro-6e9797174cab",
+      "title": "U-19日本国家队前锋大西利都（早稻田大学）在下半场替补上场为球队注入活力，表示将在明年的国际赛场上“全力以赴”",
+      "summary": "[12月24日 茨城下一代杯2026 U-19日本国家队 0-1（点球6-5）U-21关东大学选拔队 Ks体育场] 他从前场果断地发动逼抢，为球队带来了气势。U-19日本国家队前锋大西利都（早稻田大学一年级）在下半场开始时上场，通过积极的跑…",
+      "source_url": "https://web.gekisaka.jp/news/japan/detail/?465771-465771-fl",
+      "publish_time": "2026-12-24T21:40:00+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ 日本代表"
       ]
     },
     {
@@ -3936,15 +3948,15 @@
       ]
     },
     {
-      "id": "jp_football_euro-ba6568162d45",
-      "title": "U-17日本队在与法国队的中2日之战的备战期优先考虑恢复，对于首次晋级四强表示“希望带着‘这面墙是可以翻越的’的认识进入比赛”。",
-      "summary": "日本U-17国家队将于7日进行U-17世界杯四分之一决赛，对阵法国队。虽然在U-17世界杯的历史交锋中，日本队对阵法国队1平3负，但对于以2009年出生的球员为主的这一代来说，在过去的4场友谊赛中取得了3胜1负的战绩。尽管不是一个令球队感到…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464733-464733-fl",
-      "publish_time": "2026-12-07T00:39:24+00:00",
-      "category": "jp_football_euro",
+      "id": "football_intl-a7ef67f3c303",
+      "title": "人物简介 | 雷恩的“飞毛腿”穆萨·塔马里是瓦利德·雷格拉吉不应错过的宝贵财富",
+      "summary": "2025年2月，雷恩以800万欧元的价格从蒙彼利埃签下穆萨·阿尔-塔马里，原因很简单：在马丁·特里耶和本雅明·布里若德于2024年离队后，球队的进攻变得过于乏味。……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/profile-rennes-roadrunner-musa-al-034000385.html",
+      "publish_time": "2026-12-25T03:40:00+00:00",
+      "category": "football_intl",
       "is_important": false,
       "tags": [
-        "ゲキサカ 日本代表"
+        "Yahoo Sports"
       ]
     },
     {
@@ -4224,11 +4236,311 @@
       ]
     },
     {
+      "id": "football_intl-ab25befa480d",
+      "title": "利兹联面临关于29岁门将的重大抉择：他们应该召回他吗？",
+      "summary": "利兹联可能原本预计他们租借到意大利的这位门将本赛季会表现平平，但这次租借正开始看起来像一笔划算的交易。Sport Witness援引《都灵体育报》的报道称，这位29岁的……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/leeds-united-face-big-call-194000054.html",
+      "publish_time": "2026-12-24T19:40:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-e7185c94c8f5",
+      "title": "拉菲尼亚谈论欧冠梦想，追平梅西的 50 球纪录：“如果我继续这样踢下去……”",
+      "summary": "在接受《世界体育报》独家采访时，巴塞罗那队长拉菲尼亚毫不掩饰自己对2027年的雄心壮志，他表示欧冠是他最大的梦想，并坚持认为他……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/raphinha-talks-champions-league-dream-192200624.html",
+      "publish_time": "2026-12-24T19:22:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-67792609c4d0",
+      "title": "🎄 嚯、嚯、嚯！今年圣诞节送给巴西俱乐部的礼物🎅",
+      "summary": "各位，圣诞节到了！OneFootball又一次延续传统，为巴西的每一家俱乐部推荐礼物。这份名单囊括了2027年巴甲联赛的所有20支球队，以及两支巴乙豪门：博塔弗戈……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/ho-ho-ho-gift-brazils-192100784.html",
+      "publish_time": "2026-12-24T19:21:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-77c5721ce9b6",
+      "title": "埃弗顿5000万英镑前锋计划出现变数：他们是否应该在1月份出更高的价？",
+      "summary": "据《体育见证报》援引德国媒体《西部报》和《图片报》的报道，埃弗顿为克里斯蒂安·科瓦内（Christian Kofane）开出的约 5000 万英镑（6000 万欧元）的报价被勒沃库森拒绝。太妃糖曾与……",
+      "source_url": "https://sports.yahoo.com/sports-business/articles/everton-50m-striker-plan-hits-192000781.html",
+      "publish_time": "2026-12-24T19:20:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-82281e4b6338",
+      "title": "国际米兰加入争夺马德里竞技后卫罗宾·勒诺尔曼的行列",
+      "summary": "国际米兰已加入对马德里竞技弃将罗宾·勒诺尔芒的争夺，他们希望在1月份的转会市场上签下一名中后卫。记者马泰奥·莫雷托通过TMW报道称，西班牙……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/inter-enter-race-ateltico-madrid-191100157.html",
+      "publish_time": "2026-12-24T19:11:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f0859a4a3685",
+      "title": "皇家马德里前锋拒绝放弃1月离队，AC米兰仍抱有希望",
+      "summary": "据《阿斯报》报道，尽管恩德里克越来越清楚地认识到转会AC米兰将很难成行，但他仍未放弃在1月转会窗口离开皇家马德里的希望。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-forward-refuses-january-190600859.html",
+      "publish_time": "2026-12-24T19:06:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "football_intl-1a86a28a5f27",
       "title": "Arsenal back in for 维尼修斯 - Friday's gossip",
       "summary": "Arsenal targeting January move for 维尼修斯 after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Man…",
       "source_url": "https://sports.yahoo.com/soccer/articles/arsenal-back-vinicius-jr-fridays-190132677.html",
       "publish_time": "2026-12-24T19:01:32+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-6450c896b1fa",
+      "title": "即将加盟阿森纳的 17 岁中场球员自 5 月以来一直无法上场比赛",
+      "summary": "维克托·奥吉安武纳将于1月完成转会阿森纳的交易，但这位备受瞩目的爱尔兰中场球员在加盟前经历了几个月的挫折。这位即将加盟阿森纳的少年……",
+      "source_url": "https://sports.yahoo.com/college-sports/articles/incoming-arsenal-17yo-midfielder-unable-190100377.html",
+      "publish_time": "2026-12-24T19:01:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-43bd102b3e56",
+      "title": "阿斯顿维拉22岁边锋面临1月转会新变数：埃梅里该让他走吗？",
+      "summary": "一条通往土耳其的逃生路线已为这位在维拉公园被遗忘的球员敞开，但要走上这条路绝非易事。阿斯顿维拉带着高昂的士气迎接圣诞节的到来，但有一位今夏新援却鲜有机会分享球队的成功……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/aston-villa-22-old-winger-190000721.html",
+      "publish_time": "2026-12-24T19:00:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-4e43a85e5677",
+      "title": "🏅 2026年OneFootball金球奖：巴甲明星夺得榜首",
+      "summary": "萨穆埃尔·利诺在弗拉门戈夺得巴西冠军的过程中表现出色，荣获2026年OneFootball金球奖第一名。该奖项由OneFootball的巴西记者评选，旨在评出表现最佳的……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/ballon-donefootball-2026-brasileir-o-185200048.html",
+      "publish_time": "2026-12-24T18:52:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-8022ad0303a7",
+      "title": "伊普斯维奇新主帅签约告吹",
+      "summary": "随着与安东尼·巴里的谈判破裂，伊普斯维奇主教练的选聘工作陷入停滞。伊普斯维奇镇希望在节礼日前得到明确结果。然而，他们面临着新的不确定性，教练席上坐着一位临时主帅，还有一系列的比赛……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/ipswich-manager-deal-falls-185000547.html",
+      "publish_time": "2026-12-24T18:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f90b28036156",
+      "title": "独家：前利物浦中场揭示弗洛里安·维尔茨崛起的真相",
+      "summary": "独家：弗洛里安·维尔茨在利物浦的处境到底发生了什么变化？在过去的18个月里，没有多少球员像弗洛里安·维尔茨那样受到如此多的关注。但鉴于1亿英镑的身价，这也在情理之中……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/exclusive-former-liverpool-midfielder-reveals-185000305.html",
+      "publish_time": "2026-12-24T18:50:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-94d0f5b7a360",
+      "title": "巴塞罗那不太可能将这名 18 岁的前锋外租，因为弗里克正准备让他在一线队上演首秀",
+      "summary": "据《马卡报》报道，杰西·比西乌终于有望迎来他期待已久的巴塞罗那首秀，目前俱乐部倾向于让这位比利时边锋留在诺坎普球场，而不是让他……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-unlikely-loan-18-old-184000791.html",
+      "publish_time": "2026-12-24T18:40:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-64915dae37e4",
+      "title": "🥇 OneFootball 2026 年度奖项：最佳球员、最佳进球等……",
+      "summary": "2026 年是足球界精彩纷呈的一年！为了全面回顾这一辉煌的年份，我们将颁发各项奖项。话不多说，是时候评选 2026 年的最佳球员了……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/onefootballs-2026-awards-best-player-183900244.html",
+      "publish_time": "2026-12-24T18:39:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-6cda80b6f2e5",
+      "title": "😅 格雷米奥球员身穿红色球衣，不得不“P图”圣诞照片",
+      "summary": "巴西足球界最激烈的德比之一刚刚又“吞噬”了一名“受害者”。“周四（24日），最近与格雷米奥签约的前锋布鲁诺·罗德里格斯亲身感受到了格雷米奥与国际德比战的激烈程度……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/gr-mio-player-wears-red-182700719.html",
+      "publish_time": "2026-12-24T18:27:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-f7370bc2af9c",
+      "title": "利物浦正考虑行使对巴塞罗那租借球员的永久买断条款",
+      "summary": "近几周来，罗纳德·阿劳霍的未来一直是人们热议的话题，这位后卫在英超联赛中继续给人留下深刻印象。自租借以来，阿劳霍一直表现出色……",
+      "source_url": "https://sports.yahoo.com/soccer/articles/liverpool-considering-triggering-permanent-buy-181500037.html",
+      "publish_time": "2026-12-24T18:15:00+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-8b52386f3559",
+      "title": "托特纳姆热刺对阵伯恩茅斯：关键数据和热点话题",
+      "summary": "热刺将力争在对阵已六轮不胜的伯恩茅斯时扭转连败颓势。BBC体育将分析周六（格林尼治标准时间15:00）在北伦敦举行的这场比赛的一些关键看点。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/tottenham-v-bournemouth-key-stats-181253257.html",
+      "publish_time": "2026-12-24T18:12:53+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-8e2ae162197a",
+      "title": "纽卡斯尔对曼城：关键数据和热点话题",
+      "summary": "BBC体育在周六（格林尼治标准时间20:00）的比赛前分析了关键看点，届时状态正佳的纽卡斯尔联队将迎战排名第二的曼城。喜鹊能否结束主场不胜的颓势？",
+      "source_url": "https://sports.yahoo.com/soccer/articles/newcastle-v-man-city-key-181241778.html",
+      "publish_time": "2026-12-24T18:12:41+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-0ffa263c8f93",
+      "title": "曼联对阵诺丁汉森林：关键数据和热点话题",
+      "summary": "状态正佳的诺丁汉森林将客场挑战迫切需要积分的曼联。BBC体育将探讨这场比赛的一些关键看点。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/man-utd-v-nottingham-forest-181229263.html",
+      "publish_time": "2026-12-24T18:12:29+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-b31bc78cc036",
+      "title": "伊普斯维奇对布伦特福德：关键数据和热点话题",
+      "summary": "BBC体育将分析周六比赛（格林尼治标准时间15:00）前的关键看点。在这场比赛中，伊普斯维奇队将在主场迎战布伦特福德队，这是主教练加里·奥尼尔离任后的首场比赛。拖拉机男孩迫切希望在节日期间振作起来。在布莱顿的失利使伊普斯维奇的不胜场次达到两…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/ipswich-v-brentford-key-stats-181218482.html",
+      "publish_time": "2026-12-24T18:12:18+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-5abc08f97468",
+      "title": "赫尔城对阵利物浦：关键数据和热点话题",
+      "summary": "自 3 月以来，赫尔城在 MKM 体育场保持不败，并将在周六（格林尼治标准时间 17:30）对阵利物浦的比赛中力争取得英超联赛四连胜。自 2010 年至 2013 年的曼联以来，还没有哪支球队能在对阵红军时做到这一点。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/hull-city-v-liverpool-key-181207251.html",
+      "publish_time": "2026-12-24T18:12:07+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-590c6ba218a5",
+      "title": "富勒姆对阵布莱顿：关键数据和热点话题",
+      "summary": "距离富勒姆在任何赛事中赢得一场比赛已经过去了两个多月，随着即将与劲旅布莱顿和阿森纳的节日赛事，阿尔瓦罗·阿尔贝洛亚的球队可能会在 2026 年迎来艰难的收官。富勒姆陷入了英超联赛八场不胜的困境（5平3负），这是他们自2020-21赛季以来在…",
+      "source_url": "https://sports.yahoo.com/soccer/articles/fulham-v-brighton-key-stats-181157176.html",
+      "publish_time": "2026-12-24T18:11:57+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-65ea387f4b38",
+      "title": "埃弗顿对阵桑德兰：关键数据和热点话题",
+      "summary": "埃弗顿将力争终结联赛六轮不胜的颓势，而他们的对手桑德兰则正处于三轮不败的势头中。BBC体育将分析他们在周六（格林尼治标准时间15:00）于希尔·迪金森体育场交锋前的一些关键看点。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/everton-v-sunderland-key-stats-181145775.html",
+      "publish_time": "2026-12-24T18:11:45+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-cdcd7152046b",
+      "title": "水晶宫对阵阿森纳：关键数据和热点话题",
+      "summary": "水晶宫将力争将不败纪录延续至四场比赛，而阿森纳则希望扩大他们在英超联赛榜首的领先优势。BBC体育将分析他们在周日（格林尼治标准时间19:00）于塞尔赫斯特公园球场交锋前的一些关键看点。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/crystal-palace-v-arsenal-key-181129969.html",
+      "publish_time": "2026-12-24T18:11:29+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-98f6f171e19f",
+      "title": "考文垂对阵切尔西：关键数据和热点话题",
+      "summary": "在英超赛季的前四场比赛中失利后，考文垂城凭借出色的主场表现，成功摆脱了降级区。他们在CBS竞技场进行的过去六场比赛中赢得了四场胜利，而这四场胜利至少是圣诞节当天积分榜上排名低于他们的五支球队中任何一支球队主场胜利总数的两倍。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/coventry-v-chelsea-key-stats-181109295.html",
+      "publish_time": "2026-12-24T18:11:09+00:00",
+      "category": "football_intl",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "football_intl-7b0307a50ad4",
+      "title": "阿斯顿维拉对阵利兹联：关键数据和热点话题",
+      "summary": "英超联赛的两支状态正佳的球队将在节礼日早场（格林尼治标准时间 12:30）交锋。阿斯顿维拉有望追平俱乐部在 2008-09 赛季创下的英超联赛 13 场不败纪录。",
+      "source_url": "https://sports.yahoo.com/soccer/articles/aston-villa-v-leeds-united-181053193.html",
+      "publish_time": "2026-12-24T18:10:53+00:00",
       "category": "football_intl",
       "is_important": false,
       "tags": [
@@ -4596,312 +4908,72 @@
       ]
     },
     {
-      "id": "football_intl-c2e3ced15a1b",
-      "title": "纽卡斯尔联队对一名15岁的中场球员采取行动：他们能让曼城望尘莫及吗？",
-      "summary": "一名少年球员的崛起在曼彻斯特引起了关注，但泰恩赛德的一个关键日期比许多球迷想象的要近得多。纽卡斯尔联似乎已提前采取行动，以留住……",
-      "source_url": "https://sports.yahoo.com/college-sports/articles/newcastle-united-act-15-old-191500834.html",
-      "publish_time": "2026-12-23T19:15:00+00:00",
-      "category": "football_intl",
+      "id": "nba-a4816e72d76b",
+      "title": "Lakers vs. Sixers Preview: Welcome home, 勒布朗·詹姆斯",
+      "summary": "The Lakers look to make Christmas merry with a win over 勒布朗·詹姆斯 and the Sixers on Friday.",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-vs-sixers-preview-welcome-015630908.html",
+      "publish_time": "2026-12-25T01:56:30+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-0059aecbc419",
-      "title": "马斯坦图诺的担忧促使佛罗伦萨和皇家马德里召开危机会议",
-      "summary": "有报道称，弗朗哥·马斯坦图诺在佛罗伦萨的表现并不尽如人意，因此将与皇家马德里举行会晤，讨论如何处理他的一个赛季租借事宜。这位阿根廷国脚……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/mastantuono-worry-sees-fiorentina-real-190600732.html",
-      "publish_time": "2026-12-23T19:06:00+00:00",
-      "category": "football_intl",
+      "id": "nba-1b3740151ad5",
+      "title": "卢卡·东契奇 injury deals crushing blow to 勒布朗·詹姆斯’ Lakers homecoming",
+      "summary": "The Lakers revealed 卢卡·东契奇's status for when they host the 76ers and 勒布朗·詹姆斯 on Friday at Crypto.com Arena.",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-deals-crushing-012144100.html",
+      "publish_time": "2026-12-25T01:21:44+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-5b1b7ba24920",
-      "title": "已确认：皇家马德里三将入围12月西甲联赛奖项提名",
-      "summary": "皇马以西甲联赛第二名的身份进入赛季中期休赛期，落后领头羊兼宿敌巴塞罗那8分。11月下旬对阵阿拉维斯和毕尔巴鄂竞技时丢分……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-trio-nominated-190600437.html",
-      "publish_time": "2026-12-23T19:06:00+00:00",
-      "category": "football_intl",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-29d631cc7f0f",
-      "title": "🏅 2026年OneFootball金球奖：淘汰赛之王排名榜单第2位",
-      "summary": "帕尔梅拉斯的优秀前锋弗拉科·洛佩斯在2026年OneFootball金球奖评选中位列第二。该奖项由OneFootball的巴西记者投票评选，对整个赛季表现最佳的球员进行排名……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/ballon-donefootball-2026-knockout-king-190500230.html",
-      "publish_time": "2026-12-23T19:05:00+00:00",
-      "category": "football_intl",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-56f44add1fde",
-      "title": "英超球队盯上了国米前锋马库斯·图拉姆",
-      "summary": "多家英超俱乐部正在将国米前锋马库斯·图拉姆视为锋线引援的潜在人选。据FcInterNews援引天空体育的报道，几家英格兰俱乐部正在密切关注……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/premier-league-sides-earmarking-inter-190200929.html",
-      "publish_time": "2026-12-23T19:02:00+00:00",
-      "category": "football_intl",
+      "id": "nba-243331673fa6",
+      "title": "Lakers star 卢卡·东契奇 will not play in Christmas game vs. 76ers",
+      "summary": "Lakers star 卢卡·东契奇 will not play against 勒布朗·詹姆斯 and the Philadelphia 76ers on Christmas because of a quad con…",
+      "source_url": "https://sports.yahoo.com/nba/articles/lakers-star-luka-doncic-not-010847424.html",
+      "publish_time": "2026-12-25T01:08:47+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-fcda2aa05c01",
-      "title": "利兹联28岁前锋和1月的转折：法尔克该让他离开吗？",
-      "summary": "在埃兰路球场，进球寥寥无几，而一支缺少前锋的德甲球队正在关注此事。据《体育见证报》援引德国媒体《踢球者》的报道，利兹联前锋卢卡斯·恩梅查渴望在1月份离队。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/leeds-united-28-old-forward-190100284.html",
-      "publish_time": "2026-12-23T19:01:00+00:00",
-      "category": "football_intl",
+      "id": "nba-e03ca47ceab9",
+      "title": "Austin Reaves reveals how 勒布朗·詹姆斯 changed everything — ‘I owe him a lot’",
+      "summary": "Something happened early in Austin Reaves’ career that changed everything. 勒布朗·詹姆斯 took him under his wing. “I defi…",
+      "source_url": "https://sports.yahoo.com/nba/articles/austin-reaves-reveals-lebron-james-004321937.html",
+      "publish_time": "2026-12-25T00:43:21+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-d0691518fab6",
-      "title": "已确认：巴塞罗那三人组入围 12 月西甲联赛奖项提名",
-      "summary": "巴塞罗那以西甲联赛无可争议的领头羊身份进入赛季中期休赛期，领先排名第二的皇家马德里八分。12月份对巴塞罗那来说简直太棒了……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-trio-nominated-la-184600795.html",
-      "publish_time": "2026-12-23T18:46:00+00:00",
-      "category": "football_intl",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-7bd9a3f66d4f",
-      "title": "据报道，AC米兰再次将目光投向马克西·阿拉乌霍，转会费低于4000万欧元",
-      "summary": "米兰希望主教练鲁本·阿莫林（Ruben Amorim）的到来能帮助他们在1月份将里斯本竞技后卫马克西·阿拉乌霍（Maxi Araujo）的要价压低到4000万欧元以下。红黑军团需要专注于加强他们的……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/report-maxi-araujo-back-milan-184100127.html",
-      "publish_time": "2026-12-23T18:41:00+00:00",
-      "category": "football_intl",
+      "id": "nba-d0a2fce1edf7",
+      "title": "Knicks and 卡尔-安东尼·唐斯 agree to 4-year, $220 million extension, AP source says",
+      "summary": "A person with knowledge of the details says 卡尔-安东尼·唐斯 has agreed to a four-year, $220 million contract with the…",
+      "source_url": "https://sports.yahoo.com/nba/articles/knicks-karl-anthony-towns-agree-003207028.html",
+      "publish_time": "2026-12-25T00:32:07+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
       ]
     },
     {
-      "id": "football_intl-fb8322239db0",
-      "title": "兰帕德谈论转会窗口之际，考文垂正在“关注”鲁多尼的体能状况",
-      "summary": "主教练弗兰克·兰帕德表示，考文垂城正在“密切关注”杰克·鲁多尼的身体状况。这位中场球员在上周末与伯恩茅斯的1-1平局中受伤，目前尚不确定他能否在周日（格林尼治标准时间14:00开球）对阵切尔西的比赛中出场。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/coventry-monitoring-rudoni-fitness-lampard-155235763.html",
-      "publish_time": "2026-12-23T18:33:27+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-fb71fe0e74ed",
-      "title": "穆里尼奥代表皇家马德里向球迷送上圣诞祝福：“2027年，我们将共同为一切而战”",
-      "summary": "皇家马德里主教练何塞·穆里尼奥呼吁球迷与俱乐部团结一心，共同迎接成功的 2027 年，并在俱乐部的年度圣诞节活动中传递团结的信息……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/mourinho-leads-real-madrid-christmas-182900551.html",
-      "publish_time": "2026-12-23T18:29:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-8b701b2a10ca",
-      "title": "格拉斯纳在恩多耶身上看到了什么别人看不到的特质？",
-      "summary": "[Getty Images]尽管遭到球迷的批评，诺丁汉森林主帅奥利弗·格拉斯纳仍为自己让丹·恩多耶继续上场的决定辩护。这位26岁的球员在过去两场英超联赛中直接参与了三粒进球，这比他在该项赛事的前13场比赛中参与的进球还要多。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/does-glasner-see-ndoye-others-172509554.html",
-      "publish_time": "2026-12-23T18:28:02+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-b6b912bffbf5",
-      "title": "马泰塔受伤后，弗兰克对斯特兰德·拉森和恩凯蒂亚寄予厚望",
-      "summary": "[Getty Images] 水晶宫主帅托马斯·弗兰克有信心，即使没有前锋让-菲利普·马特塔，他的球队仍能进球。在周日（格林尼治标准时间19:00）主场迎战阿森纳之前，弗兰克确认，这位法国国脚将缺席本周末的比赛以及此后的几场比赛。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/frank-puts-faith-strand-larsen-182005844.html",
-      "publish_time": "2026-12-23T18:20:05+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-f3fb2e583c5f",
-      "title": "拉齐奥夺得意大利超级杯后，洛蒂托炮轰拉齐奥球迷、萨里和媒体",
-      "summary": "在拉齐奥队赢得意大利超级杯后，俱乐部主席克劳迪奥·洛蒂托（Claudio Lotito）抨击了球迷的抵制行为，并批评了前主教练毛里齐奥·萨里（Maurizio Sarri）和前球员。“这些球员甚至没有得到……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/lotito-lashes-lazio-fans-sarri-181300534.html",
-      "publish_time": "2026-12-23T18:13:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-0c2043c0a7d3",
-      "title": "伊拉奥拉谈范戴克的体能状况和恩古莫哈的未来",
-      "summary": "在周六于MKM体育场举行的英超联赛对阵赫尔城的比赛（格林尼治标准时间17:30开球）之前，利物浦主教练安多尼·伊拉奥拉接受了媒体采访。以下是他新闻发布会的要点： * 队长维吉尔·范戴克仍存在伤情疑虑，本周未参加训练。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/iraola-van-dijks-fitness-ngumohas-145103014.html",
-      "publish_time": "2026-12-23T18:06:06+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-14e08cf4c8e6",
-      "title": "“我没有足够的钱买球员”——恩佐·马雷斯卡解释1月转会的作用，因为曼城计划让埃尔林·哈兰德休息",
-      "summary": "本周，马雷斯卡比往常更早面对媒体，因为节日赛程密集，他的赛前新闻发布会提前到周三上午，以便为节礼日前往圣詹姆斯公园的客场比赛做好准备。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/dont-enough-money-buy-players-180000093.html",
-      "publish_time": "2026-12-23T18:00:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-11c11ab3a2ba",
-      "title": "已确认：巴塞罗那后卫在对阵皇家社会的比赛中被出示红牌，因此被禁赛一场",
-      "summary": "在对阵皇家社会的比赛中被直接红牌罚下后，巴塞罗那后卫热拉尔·马丁被处以停赛一场的处罚。因此，这位 24 岁的全能球星现在将无缘出战加泰罗尼亚……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-defender-handed-one-180000574.html",
-      "publish_time": "2026-12-23T18:00:00+00:00",
-      "category": "football_intl",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-4fddb9f0c92d",
-      "title": "还剩8场比赛！C罗罚球得分，利雅得胜利队赢得沙特超级杯📹",
-      "summary": "克里斯蒂亚诺·罗纳尔多正越来越接近他的职业生涯第 1000 个进球。周三，他在点球点破门得分，为利雅得胜利队攻入第二粒进球，球队以 3-1 战胜吉达国民队，夺得沙特超级……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/8-cr7-scores-penalty-al-175600344.html",
-      "publish_time": "2026-12-23T17:56:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-85b18f0fbe8f",
-      "title": "据报道，在与贝纳尔续约后，巴塞罗那又着手确保另外两名新星的未来",
-      "summary": "据《世界体育报》报道，在完成与马克·贝纳尔的续约至2031年后，巴塞罗那正准备锁定热拉尔·马丁和布莱恩·法里尼亚斯的未来。这家加泰罗尼亚豪门目前正在努力……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/barcelona-move-secure-futures-two-174600671.html",
-      "publish_time": "2026-12-23T17:46:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-ace7c1637a27",
-      "title": "在赛季过半时，谁是金球奖的有力争夺者？",
-      "summary": "本赛季才过了一半，但有些人已经在猜测谁可能成为 2027 年金球奖的候选人。BBC体育将对候选人进行分析。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/ballon-dor-contention-halfway-point-174533677.html",
-      "publish_time": "2026-12-23T17:45:33+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-ecee02092744",
-      "title": "“最糟糕的感觉”——麦克罗伊回忆1974年的降级",
-      "summary": "[Getty Images]“曼联不会发生这样的事情。这发生在其他球队身上，但不会发生在我们的身上。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/worst-feeling-mcilroy-recalls-1974-174121440.html",
-      "publish_time": "2026-12-23T17:41:21+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-80152272db78",
-      "title": "加利亚尼给曼奇尼的寄语：“意大利必须在2028年欧洲杯上力争胜利”",
-      "summary": "新任意大利足球协会主席阿德里亚诺·加利亚尼希望“增加可能入选意大利国家队的年轻球员的上场时间”，并叮嘱罗伯托·曼奇尼“专注于赢得2028年欧洲杯”。还有……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/galliani-message-mancini-italy-must-173900679.html",
-      "publish_time": "2026-12-23T17:39:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-5a09040968c1",
-      "title": "中场球员理查兹离开铁人队，重返波士顿队",
-      "summary": "波士顿联队以自由转会的方式签下中场球员乔丹·理查兹，他来自英格兰足球全国联赛的对手斯肯索普联队。",
-      "source_url": "https://sports.yahoo.com/soccer/articles/midfielder-richards-leaves-iron-rejoin-173413239.html",
-      "publish_time": "2026-12-23T17:34:13+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-1a33dce12b69",
-      "title": "基利安·姆巴佩 only two goals away from beating 克里斯蒂亚诺·罗纳尔多’s milestone in Champions League",
-      "summary": "基利安·姆巴佩 recently made headlines by becoming the player with the highest number of goals in the Champions League be…",
-      "source_url": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-only-two-goals-155400577.html",
-      "publish_time": "2026-12-23T15:54:00+00:00",
-      "category": "football_intl",
-      "is_important": true,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-c76c6b16f2af",
-      "title": "据报道，皇家马德里已着手与中场超级巨星商谈续约至 2033 年事宜",
-      "summary": "何塞·穆里尼奥重回皇家马德里执教的半个赛季中，最大的成功之一就是朱德·贝林厄姆的复苏。这位英格兰中场球员在多特蒙德度过了一个不堪回首的赛季……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/real-madrid-initiate-talks-renew-083000290.html",
-      "publish_time": "2026-12-23T08:30:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-5445a91d09c6",
-      "title": "观点 | 拜仁慕尼黑在 2026 年结束时面临着需要解答的问题和乐观的理由",
-      "summary": "对于拜仁慕尼黑来说，2026年底的表现远非理想。在欧冠联赛中，拜仁慕尼黑接连输给了里尔和布拉格斯拉维亚，失去了榜首位置……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/opinion-bayern-munich-end-2026-081100723.html",
-      "publish_time": "2026-12-23T08:11:00+00:00",
-      "category": "football_intl",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "football_intl-37417eff2766",
-      "title": "视频：皇马受伤前锋在圣诞假期继续训练，期待已久的复出越来越近",
-      "summary": "皇家马德里以 3-0 的大比分完胜拉科鲁尼亚，结束了 2026 年的征程，将与巴塞罗那的积分差距保持在 8 分。何塞·穆里尼奥现已为球员们安排了他们当之无愧的圣诞假期……",
-      "source_url": "https://sports.yahoo.com/soccer/articles/watch-injured-real-madrid-forward-081000240.html",
-      "publish_time": "2026-12-23T08:10:00+00:00",
-      "category": "football_intl",
+      "id": "nba-343d6216ba8c",
+      "title": "卡尔-安东尼·唐斯, New York Knicks agree to 4-year, $220 million extension",
+      "summary": "卡尔-安东尼·唐斯 has agreed to a contract extension with the New York Knicks, ending a months-long stalemate on Christ…",
+      "source_url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-york-knicks-002222333.html",
+      "publish_time": "2026-12-25T00:22:22+00:00",
+      "category": "nba",
       "is_important": false,
       "tags": [
         "Yahoo Sports"
@@ -5791,78 +5863,6 @@
       "publish_time": "2026-12-24T04:51:51+00:00",
       "category": "nba",
       "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-79f8667e769d",
-      "title": "卢卡·东契奇 injury update: Lakers star suffers right quad contusion in collision",
-      "summary": "卢卡·东契奇 exited the Lakers' game in the third quarter after colliding with former teammate Rui Hachimura.",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-lakers-star-045119040.html",
-      "publish_time": "2026-12-24T04:51:19+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-2deeb48fc749",
-      "title": "随着事态愈演愈烈，Spectrum SportsNet起诉湖人队",
-      "summary": "湖人队和Spectrum Sportsnet即将展开一场法律大战。",
-      "source_url": "https://sports.yahoo.com/sports-business/articles/spectrum-sportsnet-sues-lakers-things-044952017.html",
-      "publish_time": "2026-12-24T04:49:52+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-868976156f4f",
-      "title": "76人队钟声敲响者：对阵休斯敦，76人队遇到了麻烦",
-      "summary": "76人队在最近的八场比赛中输掉了七场，在以27分之差不敌火箭队的比赛中再次显得毫无生气。",
-      "source_url": "https://sports.yahoo.com/nba/articles/sixers-bell-ringer-against-houston-044942643.html",
-      "publish_time": "2026-12-24T04:49:42+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-515f2721119e",
-      "title": "比赛回顾：太阳队在以 111-82 输给步行者的比赛中遭遇进攻崩盘",
-      "summary": "菲尼克斯队在对阵印第安纳队的比赛中错失了 19 分的领先优势，并以本赛季最低的 82 分惨败。",
-      "source_url": "https://sports.yahoo.com/nba/articles/game-recap-suns-suffer-brutal-044502379.html",
-      "publish_time": "2026-12-24T04:45:02+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d82eb3bfaeef",
-      "title": "球员评分：骑士对奇才——詹姆斯·哈登创造历史",
-      "summary": "哈登再次在NBA的纪录册上留下了自己的印记。",
-      "source_url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-wizards-james-043903389.html",
-      "publish_time": "2026-12-24T04:39:03+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-fd6d7e8e5d36",
-      "title": "迈阿密热火啦啦队队员在球场上突发医疗紧急情况，场面令人揪心",
-      "summary": "周三晚上，迈阿密热火队的啦啦队正在表演一场圣诞主题的中场秀，这时情况变得非常糟糕。其中一名舞者似乎在表演中途癫痫发作，并被……",
-      "source_url": "https://sports.yahoo.com/general/articles/miami-heat-dancer-suffers-medical-043859407.html",
-      "publish_time": "2026-12-24T04:38:59+00:00",
-      "category": "nba",
-      "is_important": true,
       "tags": [
         "Yahoo Sports"
       ]
