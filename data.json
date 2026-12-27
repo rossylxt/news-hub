@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:49:16.544946+00:00",
+  "generated_at": "2026-12-27T23:37:56.096860+00:00",
   "news": [
     {
       "id": "ai_cn-01e6fea51b0b",
@@ -962,6 +962,30 @@
       ]
     },
     {
+      "id": "ai_intl-f1be339b1404",
+      "title": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”",
+      "summary": "据报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“最终可能会引发第三次世界大战”。",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publish_time": "2026-12-27T22:15:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-9cf3196e7a8f",
+      "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
+      "summary": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publish_time": "2026-12-27T19:32:22+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
       "id": "ai_intl-f25f5346bd83",
       "title": "亚太地区在高度网络警备中结束2026年",
       "summary": "2026年即将结束之际，亚洲处于高度网络警戒状态，因为一起疑似由人工智能辅助的攻击事件袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
@@ -1891,30 +1915,6 @@
       "summary": "英伟达的官方10-Q报告中充满了警告和对自身业务问题的承认，内容涉及出口合规、对华销售以及新云业务的困境等。",
       "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "publish_time": "2026-12-10T00:38:14+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-1b0fb1c74eff",
-      "title": "X的前产品总监创立了名为Foil的信任基础设施初创公司",
-      "summary": "随着智能体日益融入数字生活，一家新成立的初创公司正致力于帮助企业区分有益的智能体和有害的智能体。",
-      "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "publish_time": "2026-12-09T22:26:39+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-417ee2cd32e6",
-      "title": "人工智能药物研发初创公司Valkai在获得红杉资本、Index Ventures和a16z的投资后，估值达到15亿美元",
-      "summary": "由29岁的Vignesh Rajendran经营的初创公司Valkai于周三宣布完成B轮融资，使这家成立近两年的公司的估值达到15亿美元。",
-      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "publish_time": "2026-12-09T22:19:32+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -2880,6 +2880,20 @@
       "tags": [
         "Yahoo Finance"
       ]
+    },
+    {
+      "id": "jp_football_euro-7d7b3905a218",
+      "title": "水晶宫对阵阿森纳首发阵容公布",
+      "summary": "[12月27日 英超联赛第17轮]（塞尔赫斯特公园球场）※28:00开球[水晶宫]首发阵容：门将 1 迪恩·亨德森；后卫 5 阿克塞尔·迪萨西、6 杰迪·卡姆博、26 克里斯·理查兹；中场 3 泰里克·米切尔、10 杰雷米·皮诺、18 镰田…",
+      "source_url": "https://web.gekisaka.jp/news/world/detail/?465966-465966-fl",
+      "publish_time": "2026-12-27T19:13:02+00:00",
+      "category": "jp_football_euro",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "クリスタル・パレスvsアーセナル スタメン発表",
+      "_raw_summary": "[12.27 プレミアリーグ第17節](シェルハースト パーク)※28:00開始[クリスタル・パレス]先発GK 1 ディーン・ヘンダーソンDF 5 アクセル・ディサシDF 6 ジェイディー・カンボDF 26 クリス・リチャーズMF 3 タイリック・ミッチェルMF 10 ジェレミ・ピノMF 18 鎌田大地MF 20 アダム・ウォートンMF 24"
     },
     {
       "id": "jp_football_euro-201317d2e7a2",
@@ -3948,18 +3962,6 @@
       ]
     },
     {
-      "id": "jp_football_euro-a78315aca319",
-      "title": "连续多次精彩扑救，却在第85分钟送出绝杀球……门将大下幸诚（鹿岛青年队）对比赛尾声的“糟糕走势”感到懊悔",
-      "summary": "[12月7日 U-17世界杯四分之一决赛 日本 0-1 法国 多哈] 面对攻势越来越猛的法国队，门将大下幸诚（鹿岛青年队）用精彩的扑救与之对抗，但在下半场第40分钟，球还是进了球门。在谈到最后时刻的失球时，他流露出遗憾之情，表示：“如果不是…",
-      "source_url": "https://web.gekisaka.jp/news/japan/detail/?464779-464779-fl",
-      "publish_time": "2026-12-07T22:29:28+00:00",
-      "category": "jp_football_euro",
-      "is_important": true,
-      "tags": [
-        "ゲキサカ 日本代表"
-      ]
-    },
-    {
       "id": "football_intl-02f8f8e3f101",
       "title": "英超联赛：曼联取得罕见胜利后，领头羊阿森纳将客场挑战水晶宫",
       "summary": "在曼联和切尔西获胜后，观看水晶宫主场迎战英超领头羊阿森纳的直播。",
@@ -4920,6 +4922,30 @@
       ]
     },
     {
+      "id": "nba-0377d9dd67c5",
+      "title": "Two young Lakers deserve a bigger role as J·J·雷迪克 weighs rotation shakeup",
+      "summary": "J·J·雷迪克 alluded to potential rotation and playing time changes coming for the Lakers. “Clearly, we’ve got to improve i…",
+      "source_url": "https://sports.yahoo.com/nba/articles/two-young-lakers-deserve-bigger-230114277.html",
+      "publish_time": "2026-12-27T23:01:14+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-76fadbaff118",
+      "title": "Is 维克托·文班亚马 playing tonight? Latest on Spurs star's injury",
+      "summary": "维克托·文班亚马 will miss San Antonio's home game against Atlanta with a sprained ankle. Here's who could replace him…",
+      "source_url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-200604651.html",
+      "publish_time": "2026-12-27T20:06:04+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-f958c9176f6c",
       "title": "76人队在对阵快船队时迎来保持连胜势头的绝佳机会",
       "summary": "76人队西海岸之旅将在周日继续，他们有机会在与战绩不佳的快船队交锋中再添一场胜利。",
@@ -5849,30 +5875,6 @@
       "summary": "在迈阿密和波士顿圣诞节下午的对决中，东部联盟的两支顶级球队首次交锋，比赛开始一分钟后，扬尼斯·安特托昆博做出了一个熟悉的动作。在保罗·乔治早早投失三分球后，迈阿密热火队发动快攻，将球传给过了中线的扬尼斯，后者向前冲刺，准备打一次快攻……",
       "source_url": "https://sports.yahoo.com/nba/articles/celtics-turned-giannis-halfcourt-player-130000991.html",
       "publish_time": "2026-12-26T13:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-d6b0d444efe5",
-      "title": "圆桌会议：同病相怜（第二部分）",
-      "summary": "笑是最好的良药。",
-      "source_url": "https://sports.yahoo.com/nba/articles/roundtable-misery-loves-company-part-130000917.html",
-      "publish_time": "2026-12-26T13:00:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-17bbd90cb5fe",
-      "title": "前瞻：犹他爵士队回到主场迎战步行者队",
-      "summary": "如果爵士队想避免在主场被淘汰，他们需要加快步伐。",
-      "source_url": "https://sports.yahoo.com/nba/articles/preview-utah-jazz-return-home-123853135.html",
-      "publish_time": "2026-12-26T12:38:53+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7362,16 +7364,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-46313da066b6",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "水晶宫",
-      "away_team": "阿森纳",
-      "match_time": "2026-12-27T19:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-nba-b45da64ae118",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7559,6 +7551,16 @@
       "away_team": "波士顿凯尔特人",
       "match_time": "2026-12-30T00:00:00+00:00",
       "source_url": "https://www.nba.com/game/21718393",
+      "tags": []
+    },
+    {
+      "id": "mp-nba-c31c4edcfea0",
+      "sport": "basketball",
+      "competition": "NBA常规赛",
+      "home_team": "菲尼克斯太阳",
+      "away_team": "费城76人",
+      "match_time": "2026-12-30T00:00:00+00:00",
+      "source_url": "https://www.nba.com/game/21718394",
       "tags": []
     }
   ]
