@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:58:20.210041+00:00",
+  "generated_at": "2027-01-01T23:34:19.570511+00:00",
   "news": [
     {
       "id": "ai_cn-f79763c5531d",
@@ -962,6 +962,54 @@
       ]
     },
     {
+      "id": "ai_intl-406938666ecd",
+      "title": "如果您坚持使用社交媒体，如何重新掌控您的信息流",
+      "summary": "戒掉社交媒体说起来容易，做起来难。但是，如果您对自己的信息流感到厌倦，但又不想完全放弃社交媒体，您可以采取一些措施来重塑信息流，让它再次为您所用。",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publish_time": "2027-01-01T18:00:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-6399d2c29093",
+      "title": "人工智能正在提出连专家都觉得奇怪的数学方法",
+      "summary": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publish_time": "2026-12-31T19:27:58+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-cc29d2aa4a16",
+      "title": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
+      "summary": "从苹果公司一再推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将带您了解那些夭折或未达预期的AI项目。",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publish_time": "2026-12-31T18:30:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "ai_intl-524361ee2908",
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "summary": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的步骤。",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publish_time": "2026-12-30T15:27:00+00:00",
+      "category": "ai_intl",
+      "is_important": false,
+      "tags": [
+        "TechCrunch"
+      ]
+    },
+    {
       "id": "ai_intl-1113fa956d80",
       "title": "Meta 一直在宣传有关人工智能的乐观前景，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
       "summary": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。",
@@ -1867,54 +1915,6 @@
       "summary": "“我不知道这是犯罪行为，还是纯粹的严重疏忽。”众议员帕特·法伦（Pat Fallon）对记者表示。“总之不是什么好事。”",
       "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "publish_time": "2026-12-11T15:59:27+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-e3da2b1cc78f",
-      "title": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
-      "summary": "Instinct并不是唯一被WhatsApp踢走的AI代理；Twin等初创公司也被踢走了。",
-      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "publish_time": "2026-12-11T07:41:20+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-4d2695f2692d",
-      "title": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅",
-      "summary": "11月23日，黄仁勋受到了英雄般的欢迎。不到三周后，英伟达的股价几乎回吐了当时带来的所有涨幅。",
-      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "publish_time": "2026-12-11T00:55:42+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-136128ebb1ee",
-      "title": "这是黄仁勋阻止Nvidia芯片转售的计划",
-      "summary": "本月，深陷困境的英伟达首席执行官第三次在国会作证。",
-      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "publish_time": "2026-12-10T21:20:03+00:00",
-      "category": "ai_intl",
-      "is_important": false,
-      "tags": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "ai_intl-45455fdaf1b0",
-      "title": "谷歌工程师因“人工智能发展的鲁莽步伐”而辞职",
-      "summary": "在谷歌工作了14年后，工程师杰夫·克林纳（Jeff Klingner）公开宣布辞职，原因是该公司背离了其在研发人工智能武器方面的立场，以及“人工智能发展的鲁莽步伐”。",
-      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "publish_time": "2026-12-10T21:14:59+00:00",
       "category": "ai_intl",
       "is_important": false,
       "tags": [
@@ -4934,11 +4934,59 @@
       ]
     },
     {
+      "id": "nba-353ec287b62c",
+      "title": "卢卡·东契奇 left the NBA in the dust in one staggering scoring category",
+      "summary": "卢卡·东契奇 scored a lot of points in 2026.",
+      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-left-nba-dust-212244820.html",
+      "publish_time": "2027-01-01T21:22:44+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2eaba8da9def",
+      "title": "Steph Curry’s wife Ayesha has emotional reaction to his 德雷蒙德·格林 farewell",
+      "summary": "Steph Curry waited several days to address the Golden State Warriors trading his longtime teammate, 德雷蒙德·格林. But…",
+      "source_url": "https://sports.yahoo.com/nba/articles/steph-curry-wife-ayesha-emotional-195750330.html",
+      "publish_time": "2027-01-01T19:57:50+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-df91512c8f89",
       "title": "Is a 德雷蒙德·格林 buyout imminent? What to know following the 安东尼·戴维斯 trade",
       "summary": "The trade is complete. 安东尼·戴维斯 is a Golden State Warrior. 德雷蒙德·格林, Kristaps Porzingis and Moses Moody are W…",
       "source_url": "https://sports.yahoo.com/nba/articles/draymond-green-buyout-imminent-know-150637624.html",
       "publish_time": "2027-01-01T15:06:37+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-9d0c5bfd9d51",
+      "title": "安东尼·戴维斯, Mike Dunleavy both hoping for ‘long-term' Warriors partnership",
+      "summary": "Warriors GM Mike Dunleavy doesn't view Golden State's trade for 安东尼·戴维斯 as a rental, and the star big man is seeki…",
+      "source_url": "https://sports.yahoo.com/nba/articles/anthony-davis-mike-dunleavy-both-145750461.html",
+      "publish_time": "2027-01-01T14:57:50+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-6d2dec2d4cc6",
+      "title": "安东尼·戴维斯 shuts down Warriors injury concerns with two-word declaration",
+      "summary": "安东尼·戴维斯 is feeling good health-wise as he transitions from the Washington Wizards to his new home with the Golden…",
+      "source_url": "https://sports.yahoo.com/nba/articles/anthony-davis-shuts-down-warriors-140719536.html",
+      "publish_time": "2027-01-01T14:07:19+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -5846,52 +5894,18 @@
       ]
     },
     {
-      "id": "nba-1c2d223a75f8",
-      "title": "What are the next steps in the 安东尼·戴维斯 trade?",
-      "summary": "ESPN’s Shams Charania reported Tuesday that the Washington Wizards have agreed to trade 安东尼·戴维斯 to the Golden Stat…",
-      "source_url": "https://sports.yahoo.com/nba/articles/next-steps-anthony-davis-trade-130000797.html",
-      "publish_time": "2026-12-30T13:00:00+00:00",
-      "category": "nba",
+      "id": "jp_football_highschool-f6a889c33ff5",
+      "title": "静冈学园在首轮以 10-0 大胜后势头不减，成功晋级第二轮！！ 守护最后一道防线的后卫林奏汰：“所有人都能够专注于今天的比赛。”",
+      "summary": "[12月31日 锦标赛第二轮 德岛市立高中 0-2 静冈学园高中 福田多目的球场] 在大胜之后的这场比赛中，他们也没有放松。12月31日，在第105届全国高中足球锦标赛的第二轮比赛中，静冈学园高中以2-0的比分击败了德岛市立高中（德岛县），…",
+      "source_url": "https://web.gekisaka.jp/news/highschool/detail/?466340-466340-fl",
+      "publish_time": "2027-01-01T17:01:06+00:00",
+      "category": "jp_football_highschool",
       "is_important": false,
       "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-7c96c05e776d",
-      "title": "NBA实力排名：凯尔特人势不可挡，勇士蓄势待发，马刺稳居榜首",
-      "summary": "在NBA中，没有哪支球队的当前连胜纪录比凯尔特人更长。禁区防守和外线投篮是球队势头强劲的动力。",
-      "source_url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-celtics-cant-124950346.html",
-      "publish_time": "2026-12-30T12:49:50+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-3d0002ec7374",
-      "title": "库珀·弗拉格几乎每晚都在彰显自己的卓越表现",
-      "summary": "库珀·弗拉格正在将他的比赛带入电子游戏的领域。",
-      "source_url": "https://sports.yahoo.com/nba/articles/cooper-flagg-staking-claim-greatness-123500736.html",
-      "publish_time": "2026-12-30T12:35:00+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-23bd9647ffd7",
-      "title": "Stats show 德雷蒙德·格林-Steph Curry Warriors duo was one of NBA's best",
-      "summary": "Statistics show just how dominant 德雷蒙德·格林 and Steph Curry were as a duo on the Golden State Warriors.",
-      "source_url": "https://sports.yahoo.com/nba/articles/stats-show-draymond-green-steph-122313014.html",
-      "publish_time": "2026-12-30T12:23:13+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
+        "ゲキサカ"
+      ],
+      "_raw_title": "静岡学園は初戦の10-0にも緩まず2回戦突破!! 最終ラインを支えるDF林奏汰「全員が今日の試合に集中できた」",
+      "_raw_summary": "[12.31 選手権2回戦 徳島市立高 0-2 静岡学園高 フクアリ] 大勝後の一戦でも緩みはなかった。静岡学園高は31日、第105回全国高校サッカー選手権2回戦で徳島市立高(徳島)を2-0で破って初戦に続く完封勝利を飾った。 1回戦では興南高(沖縄)をシュート0本に抑えながら、静岡学園は25本のシュートを放って大会記録タイの10ゴールを奪った。そうした完勝後は油断や甘さが出ることも珍し"
     },
     {
       "id": "jp_football_highschool-75b75be87b01",
@@ -5962,6 +5976,20 @@
       ],
       "_raw_title": "[選手権]流経大柏が1年生MF岡崎とDFメンディーのゴールで初戦突破。高川学園は果敢な戦いも涙(8枚)",
       "_raw_summary": "31日、第105回全国高校サッカー選手権2回戦で高川学園高(山口)と流通経済大柏高(千葉)が対戦。前回3位の流経大柏が2-0で勝った。(写真協力=高校サッカー年鑑)●第105回全国高校サッカー選手権特集▶M-1グランプリ4年連続決勝進出!ヤーレンズのサッカー番組「ボケサカ」は毎週金曜配信中"
+    },
+    {
+      "id": "jp_football_highschool-71eda37a3188",
+      "title": "三重高中守住1分领先优势，击败圣和学园，历史性地晋级第三轮。“让三重县的足球再多走一天。”",
+      "summary": "[12月31日 锦标赛第二轮 圣和学园高中 0-1 三重高中 日产体育场] 第105届全国高中足球锦标赛于12月31日在各地举行了第二轮比赛。圣和学园高中（宫城）与三重高中（三重）的对决中，三重以1-0获胜。这是该校有史以来首次晋级第三轮。…",
+      "source_url": "https://web.gekisaka.jp/news/highschool/detail/?466300-466300-fl",
+      "publish_time": "2026-12-31T23:10:55+00:00",
+      "category": "jp_football_highschool",
+      "is_important": false,
+      "tags": [
+        "ゲキサカ"
+      ],
+      "_raw_title": "三重が虎の子1点を守り切り聖和学園を破る、史上初の3回戦へ「三重県のサッカーを一日でも長く」",
+      "_raw_summary": "[12.31 選手権2回戦 聖和学園高 0-1 三重高 ニッパツ] 第105回全国高校サッカー選手権は12月31日に各地で2回戦を行った。聖和学園高(宮城)と三重高(三重)の対戦は、三重が1-0で勝利。学校史上初の3回戦進出を果たした。 加見成司監督が率いる聖和学園は2年連続7回目の出場。今季はプリンスリーグ東北を3位で終え、プレミアリーグ参入プレーオフにも出場した。29日の1回戦では高"
     },
     {
       "id": "jp_football_highschool-e0ff9f0bc413",
@@ -6986,34 +7014,6 @@
       "_raw_summary": "西武台高は11月15日、第105回全国高校サッカー選手権・埼玉県予選決勝で武蔵越生高と対戦して3-0で勝利した。●第105回全国高校サッカー選手権特集"
     },
     {
-      "id": "jp_football_highschool-6f5332ae297c",
-      "title": "[锦标赛预选赛]西武台高中DF唐崎将开场58秒闪电般射门（9张）",
-      "summary": "11月15日，西武台高中在第105届全国高中足球锦标赛埼玉县预选赛决赛中对阵武藏越生高中，以3-0获胜。●第105届全国高中足球锦标赛专题",
-      "source_url": "https://web.gekisaka.jp/photonews/highschool/detail/?465224-465224-pn",
-      "publish_time": "2026-12-14T13:38:13+00:00",
-      "category": "jp_football_highschool",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "[選手権予選]西武台DF唐崎将が開始58秒の電光石火弾(9枚)",
-      "_raw_summary": "西武台高は11月15日、第105回全国高校サッカー選手権・埼玉県予選決勝で武蔵越生高と対戦して3-0で勝利した。●第105回全国高校サッカー選手権特集"
-    },
-    {
-      "id": "jp_football_highschool-7abd68c08d16",
-      "title": "【锦标赛预选赛】仅靠角球就实现了4场比赛3粒进球1次助攻！！ 西武台后卫远藤阳在决赛中也攻入1球（9张）",
-      "summary": "11月15日，西武台高中在第105届全国高中足球锦标赛埼玉县预选赛决赛中对阵武藏越生高中，以3-0获胜。●第105届全国高中足球锦标赛专题",
-      "source_url": "https://web.gekisaka.jp/photonews/highschool/detail/?465226-465226-pn",
-      "publish_time": "2026-12-14T13:34:33+00:00",
-      "category": "jp_football_highschool",
-      "is_important": false,
-      "tags": [
-        "ゲキサカ"
-      ],
-      "_raw_title": "[選手権予選]CKだけで4戦3ゴール1アシスト!! 西武台DF遠藤陽は決勝でも1得点(9枚)",
-      "_raw_summary": "西武台高は11月15日、第105回全国高校サッカー選手権・埼玉県予選決勝で武蔵越生高と対戦して3-0で勝利した。●第105回全国高校サッカー選手権特集"
-    },
-    {
       "id": "biz_cn-a55ff337ca05",
       "title": "苹果确认：这类iPhone 18 Pro Max有问题，只能换机",
       "summary": "市场消息，美版iPhone 18 Pro Max出现断网问题，苹果公司确认，只能通过换机解决。（中新经纬）",
@@ -7376,16 +7376,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-fb-ce7f51d223b3",
-      "sport": "football",
-      "competition": "英超",
-      "home_team": "利兹联",
-      "away_team": "埃弗顿",
-      "match_time": "2027-01-01T20:00:00Z",
-      "source_url": "https://www.football-data.org/",
-      "tags": []
-    },
-    {
       "id": "mp-nba-c3e6d8483c33",
       "sport": "basketball",
       "competition": "NBA常规赛",
@@ -7561,6 +7551,16 @@
       "competition": "英超",
       "home_team": "桑德兰",
       "away_team": "赫尔城",
+      "match_time": "2027-01-02T15:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b86ed1c6fe55",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "诺丁汉森林",
+      "away_team": "富勒姆",
       "match_time": "2027-01-02T15:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
