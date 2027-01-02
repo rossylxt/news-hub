@@ -1,6 +1,90 @@
 {
-  "generated_at": "2027-01-01T23:34:19.570511+00:00",
+  "generated_at": "2027-01-02T05:22:12.055875+00:00",
   "news": [
+    {
+      "id": "ai_cn-9dbacbf350b4",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "source_url": "https://www.qbitai.com/2027/01/520632.html",
+      "publish_time": "2027-01-01T14:33:22+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-8b8ad3d37adc",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "source_url": "https://www.qbitai.com/2027/01/520618.html",
+      "publish_time": "2027-01-01T08:24:00+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-93f4d3fe4340",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "summary": "16张卡单月抠出10万利润",
+      "source_url": "https://www.qbitai.com/2027/01/520603.html",
+      "publish_time": "2027-01-01T08:22:55+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-756ff0263d08",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "summary": "刚道歉又翻车了……",
+      "source_url": "https://www.qbitai.com/2027/01/520542.html",
+      "publish_time": "2027-01-01T07:36:24+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-5d7a79ead6e4",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "source_url": "https://www.qbitai.com/2027/01/520518.html",
+      "publish_time": "2027-01-01T07:35:00+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-0ef905cb3ceb",
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "summary": "每天摄入的热量少了，身体里的什么变了？",
+      "source_url": "https://www.qbitai.com/2027/01/520502.html",
+      "publish_time": "2027-01-01T07:33:15+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
+    {
+      "id": "ai_cn-4af293debc91",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "summary": "Siri这下怕是真要提前退休了。",
+      "source_url": "https://www.qbitai.com/2027/01/520456.html",
+      "publish_time": "2027-01-01T07:31:09+00:00",
+      "category": "ai_cn",
+      "is_important": false,
+      "tags": [
+        "量子位"
+      ]
+    },
     {
       "id": "ai_cn-f79763c5531d",
       "title": "这年头具身大模型的就业面，属实有点广了啊…",
@@ -871,90 +955,6 @@
       "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
       "source_url": "https://www.qbitai.com/2026/12/518952.html",
       "publish_time": "2026-12-23T05:21:23+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-939d3568c63c",
-      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
-      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
-      "source_url": "https://www.qbitai.com/2026/12/518946.html",
-      "publish_time": "2026-12-23T04:53:46+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-84d2509dd4e9",
-      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
-      "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
-      "source_url": "https://www.qbitai.com/2026/12/518942.html",
-      "publish_time": "2026-12-23T04:46:10+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-e86d914cd18b",
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "summary": "“已经一年没手写代码了”",
-      "source_url": "https://www.qbitai.com/2026/12/518900.html",
-      "publish_time": "2026-12-23T00:07:51+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-fd1bb1ce6505",
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-      "summary": "目标将入轨成本打下99%",
-      "source_url": "https://www.qbitai.com/2026/12/518892.html",
-      "publish_time": "2026-12-22T23:38:47+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-37e2b647b3c0",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "允悲！",
-      "source_url": "https://www.qbitai.com/2026/12/518871.html",
-      "publish_time": "2026-12-22T14:06:26+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-a50e54aef2a7",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "summary": "（原文暂无摘要，点击查看详情）",
-      "source_url": "https://www.qbitai.com/2026/12/518852.html",
-      "publish_time": "2026-12-22T12:54:47+00:00",
-      "category": "ai_cn",
-      "is_important": false,
-      "tags": [
-        "量子位"
-      ]
-    },
-    {
-      "id": "ai_cn-8d2e4db176b8",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "summary": "WALL-B具身通用模型撑起复杂任务",
-      "source_url": "https://www.qbitai.com/2026/12/518834.html",
-      "publish_time": "2026-12-22T11:40:54+00:00",
       "category": "ai_cn",
       "is_important": false,
       "tags": [
@@ -4934,6 +4934,54 @@
       ]
     },
     {
+      "id": "nba-e7acb2b87ea5",
+      "title": "NBA suspends Kris Dunn for 'forcibly shoving' 鲁迪·戈贝尔 in the face",
+      "summary": "Nuggets guard Kris Dunn has been suspended for \"forcibly shoving\" Timberwolves center 鲁迪·戈贝尔 in the face.",
+      "source_url": "https://sports.yahoo.com/nba/articles/nba-suspends-kris-dunn-forcibly-022205956.html",
+      "publish_time": "2027-01-02T02:22:05+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-80745abf671f",
+      "title": "Nuggets guard Kris Dunn suspended 1 game for shoving Timberwolves' 鲁迪·戈贝尔",
+      "summary": "Nuggets guard Kris Dunn has been given a one-game suspension from the league for shoving Minnesota's 鲁迪·戈贝尔 in the…",
+      "source_url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-guard-kris-dunn-suspended-1-game-for-shoving-timberwolves-rudy-gobert-030923922.html",
+      "publish_time": "2027-01-02T02:15:50+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-f0a93e1fe652",
+      "title": "勒布朗·詹姆斯 records second straight triple-double after becoming eighth player to appear in NBA game at age 42",
+      "summary": "No NBA player has ever performed like 勒布朗·詹姆斯 at this age.",
+      "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/lebron-james-records-second-straight-triple-double-after-becoming-eighth-player-to-appear-in-nba-game-at-age-42-032555466.html",
+      "publish_time": "2027-01-02T01:12:03+00:00",
+      "category": "nba",
+      "is_important": true,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
+      "id": "nba-2ae4e092ead6",
+      "title": "德雷蒙德·格林 breaks silence on Warriors trade with 2-words for Steph Curry",
+      "summary": "德雷蒙德·格林 has finally addressed the Golden State Warriors trading him for 安东尼·戴维斯. And he did so by respondin…",
+      "source_url": "https://sports.yahoo.com/nba/articles/draymond-green-breaks-silence-warriors-010729871.html",
+      "publish_time": "2027-01-02T01:07:29+00:00",
+      "category": "nba",
+      "is_important": false,
+      "tags": [
+        "Yahoo Sports"
+      ]
+    },
+    {
       "id": "nba-353ec287b62c",
       "title": "卢卡·东契奇 left the NBA in the dust in one staggering scoring category",
       "summary": "卢卡·东契奇 scored a lot of points in 2026.",
@@ -5839,54 +5887,6 @@
       "summary": "The Rockets’ interest in 德雷蒙德·格林 is complicated.",
       "source_url": "https://sports.yahoo.com/nba/articles/draymond-green-fit-rockets-161233600.html",
       "publish_time": "2026-12-30T16:12:33+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-08f31afcf5a3",
-      "title": "卢卡·东契奇 has cheeky response to Austin Reaves’ viral middle finger",
-      "summary": "The stage was set. 卢卡·东契奇 made his grand return against the Rockets on Tuesday after missing two games because of a…",
-      "source_url": "https://sports.yahoo.com/nba/articles/luka-doncic-cheeky-response-austin-154225162.html",
-      "publish_time": "2026-12-30T15:42:25+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-14b3bfc585ef",
-      "title": "勒布朗·詹姆斯 asked the 德雷蒙德·格林 question everyone is wondering about",
-      "summary": "勒布朗·詹姆斯 addressed rumors of 德雷蒙德·格林 joining the 76ers after Green was traded to Washington in a blockbuster…",
-      "source_url": "https://sports.yahoo.com/nba/articles/lebron-james-asked-draymond-green-153946698.html",
-      "publish_time": "2026-12-30T15:39:46+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-5eb1815eadaf",
-      "title": "勒布朗·詹姆斯在传出他可能在被奇才队交易后再次被交易的传闻之际，称赞德雷蒙德·格林：“不可思议的竞争对手”",
-      "summary": "勒布朗·詹姆斯认为，德雷蒙德·格林可以帮助任何希望在本赛季夺冠的球队。",
-      "source_url": "https://sports.yahoo.com/nba/article/lebron-james-praises-draymond-green-amid-rumors-he-could-get-moved-again-after-wizards-trade-unbelievable-competitor-134339332.html",
-      "publish_time": "2026-12-30T13:43:39+00:00",
-      "category": "nba",
-      "is_important": false,
-      "tags": [
-        "Yahoo Sports"
-      ]
-    },
-    {
-      "id": "nba-403ea6b3c5ca",
-      "title": "湖人必须签下德雷蒙德·格林",
-      "summary": "你知道湖人队的问题出在哪里吗？他们有点太友善了。你知道谁能解决这个问题吗？德雷蒙德·格林。想象一下，如果湖人队能有一点……他们能有多棒。",
-      "source_url": "https://sports.yahoo.com/nba/articles/lakers-must-acquire-draymond-green-130000247.html",
-      "publish_time": "2026-12-30T13:00:00+00:00",
       "category": "nba",
       "is_important": false,
       "tags": [
@@ -7376,106 +7376,6 @@
   ],
   "matchPreviews": [
     {
-      "id": "mp-nba-c3e6d8483c33",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "夏洛特黄蜂",
-      "away_team": "克利夫兰骑士",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718413",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-aa23315b8adf",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "丹佛掘金",
-      "away_team": "纽约尼克斯",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718415",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-f9165e8336d3",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "印第安纳步行者",
-      "away_team": "明尼苏达森林狼",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718416",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-e007e3e655b3",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "新奥尔良鹈鹕",
-      "away_team": "迈阿密热火",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718417",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-da3640ea7b53",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "亚特兰大老鹰",
-      "away_team": "达拉斯独行侠",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718418",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-c6510a308d1e",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "芝加哥公牛",
-      "away_team": "洛杉矶湖人",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718420",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-dd5129e412a8",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "俄克拉荷马城雷霆",
-      "away_team": "犹他爵士",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718421",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-17fdfe167d8d",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "金州勇士",
-      "away_team": "布鲁克林篮网",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718422",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-7731d2598277",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "菲尼克斯太阳",
-      "away_team": "萨克拉门托国王",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718423",
-      "tags": []
-    },
-    {
-      "id": "mp-nba-c532cc025e26",
-      "sport": "basketball",
-      "competition": "NBA常规赛",
-      "home_team": "波特兰开拓者",
-      "away_team": "波士顿凯尔特人",
-      "match_time": "2027-01-02T00:00:00+00:00",
-      "source_url": "https://www.nba.com/game/21718424",
-      "tags": []
-    },
-    {
       "id": "mp-fb-a73f3e7f1448",
       "sport": "football",
       "competition": "意甲",
@@ -7562,6 +7462,86 @@
       "home_team": "诺丁汉森林",
       "away_team": "富勒姆",
       "match_time": "2027-01-02T15:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-62dd4143b80a",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "莱万特",
+      "away_team": "瓦伦西亚",
+      "match_time": "2027-01-02T15:15:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-36b54ecfd2d3",
+      "sport": "football",
+      "competition": "法甲",
+      "home_team": "布雷斯特",
+      "away_team": "马赛",
+      "match_time": "2027-01-02T16:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-b71b5a218ee7",
+      "sport": "football",
+      "competition": "英超",
+      "home_team": "伯恩茅斯",
+      "away_team": "阿斯顿维拉",
+      "match_time": "2027-01-02T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-dc8a6c9d5b1e",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "皇家社会",
+      "away_team": "奥萨苏纳",
+      "match_time": "2027-01-02T17:30:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-4e6fbfd1572b",
+      "sport": "football",
+      "competition": "意甲",
+      "home_team": "蒙扎",
+      "away_team": "AC米兰",
+      "match_time": "2027-01-02T19:45:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-3091b6db1994",
+      "sport": "football",
+      "competition": "西甲",
+      "home_team": "西班牙人",
+      "away_team": "巴塞罗那",
+      "match_time": "2027-01-02T20:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-a89e82787a72",
+      "sport": "football",
+      "competition": "法甲",
+      "home_team": "图卢兹",
+      "away_team": "昂热",
+      "match_time": "2027-01-02T20:00:00Z",
+      "source_url": "https://www.football-data.org/",
+      "tags": []
+    },
+    {
+      "id": "mp-fb-dfdc3d5b3435",
+      "sport": "football",
+      "competition": "法甲",
+      "home_team": "摩纳哥",
+      "away_team": "尼斯",
+      "match_time": "2027-01-02T20:00:00Z",
       "source_url": "https://www.football-data.org/",
       "tags": []
     }
